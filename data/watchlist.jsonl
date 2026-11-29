@@ -1041,7 +1041,7 @@
 {"added": "2026-10-28", "gate": {"night_utilization": 0.415, "nights_covered": 5}, "gate_passed": "2026-10-28", "repo": "cavaleirobrancopensante/PocketRTS", "source": "gharchive", "status": "active", "status_since": "2026-10-28"}
 {"added": "2026-10-26", "gate": {"night_utilization": 0.584, "nights_covered": 5}, "gate_passed": "2026-10-26", "repo": "cb6brooklyn/bkcb6", "source": "gharchive", "status": "active", "status_since": "2026-10-26"}
 {"added": "2026-10-10", "gate_passed": "seeded: known factory", "repo": "CBirkbeck/tauceti-explorer", "source": "manual", "status": "active", "status_since": "2026-10-10"}
-{"added": "2026-10-26", "gate": {"night_utilization": 0.655, "nights_covered": 6}, "gate_passed": "2026-10-26", "repo": "cbundy/dev-system", "source": "gharchive", "status": "dormant", "status_since": "2026-11-29"}
+{"added": "2026-10-26", "dormant_checked": "2026-11-29", "gate": {"night_utilization": 0.655, "nights_covered": 6}, "gate_passed": "2026-10-26", "repo": "cbundy/dev-system", "source": "gharchive", "status": "dormant", "status_since": "2026-11-29"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.441, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "cbusillo/codex-skills", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-11", "gate": {"night_utilization": 0.867, "nights_covered": 7}, "gate_passed": "2026-10-11", "repo": "ccheever/exact2", "source": "gharchive", "status": "active", "status_since": "2026-10-11"}
 {"added": "2026-10-15", "gate": {"night_utilization": 0.88, "nights_covered": 5}, "gate_passed": "2026-10-15", "repo": "cchx0000/primemother", "source": "gharchive", "status": "active", "status_since": "2026-10-15"}
