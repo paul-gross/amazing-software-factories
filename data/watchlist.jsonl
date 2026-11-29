@@ -1321,7 +1321,7 @@
 {"added": "2026-11-23", "gate": {"night_utilization": 0.784, "nights_covered": 6}, "gate_passed": "2026-11-23", "repo": "cslib-community/cslib-frontier", "source": "gharchive", "status": "active", "status_since": "2026-11-23"}
 {"added": "2026-10-21", "gate": {"night_utilization": 0.48, "nights_covered": 5}, "gate_passed": "2026-10-21", "repo": "csramarketing/csra-marketing-site", "source": "gharchive", "status": "active", "status_since": "2026-10-21"}
 {"added": "2026-10-11", "gate": {"night_utilization": 0.749, "nights_covered": 5}, "gate_passed": "2026-10-11", "repo": "ctadros1/The-Civilization-Engine", "source": "gharchive", "status": "active", "status_since": "2026-10-11"}
-{"added": "2026-10-10", "gate": {"night_utilization": 0.44, "nights_covered": 7}, "gate_passed": "2026-10-10", "repo": "Cuarroc/ProjectA", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
+{"added": "2026-10-10", "gate": {"night_utilization": 0.44, "nights_covered": 7}, "gate_passed": "2026-10-10", "repo": "Cuarroc/ProjectA", "source": "gharchive", "status": "dormant", "status_since": "2026-11-29"}
 {"added": "2026-10-20", "gate": {"night_utilization": 0.836, "nights_covered": 5}, "gate_passed": "2026-10-20", "repo": "Cube-27/CrawlerAIv2", "source": "gharchive", "status": "active", "status_since": "2026-10-20"}
 {"added": "2026-10-25", "gate": {"night_utilization": 0.427, "nights_covered": 5}, "gate_passed": "2026-10-25", "repo": "cubepals/cubepals", "source": "gharchive", "status": "active", "status_since": "2026-10-25"}
 {"added": "2026-10-25", "gate": {"night_utilization": 0.709, "nights_covered": 5}, "gate_passed": "2026-10-25", "repo": "cubic1M/Jane", "source": "gharchive", "status": "active", "status_since": "2026-10-25"}
