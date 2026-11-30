@@ -5517,7 +5517,7 @@
 {"added": "2026-10-14", "gate": {"night_utilization": 0.418, "nights_covered": 6}, "gate_passed": "2026-10-14", "repo": "SaarShai/king-down-chess", "source": "gharchive", "status": "active", "status_since": "2026-10-14"}
 {"added": "2026-10-17", "gate": {"night_utilization": 0.406, "nights_covered": 7}, "gate_passed": "2026-10-17", "repo": "saasdavi/40maisblog", "source": "gharchive", "status": "active", "status_since": "2026-10-17"}
 {"added": "2026-10-15", "gate": {"night_utilization": 0.431, "nights_covered": 5}, "gate_passed": "2026-10-15", "repo": "sab-api/sab-scripts", "source": "gharchive", "status": "active", "status_since": "2026-10-15"}
-{"added": "2026-10-10", "gate": {"night_utilization": 0.754, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "sabbour/agentweaver", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
+{"added": "2026-10-10", "gate": {"night_utilization": 0.754, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "sabbour/agentweaver", "source": "gharchive", "status": "dormant", "status_since": "2026-11-30"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.503, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "saberbadri24-tech/city-of-eternity", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-19", "gate": {"night_utilization": 0.403, "nights_covered": 6}, "gate_passed": "2026-10-19", "repo": "sabinejoseph8/AI-Stylist", "source": "gharchive", "status": "active", "status_since": "2026-10-19"}
 {"added": "2026-10-23", "gate": {"night_utilization": 0.643, "nights_covered": 7}, "gate_passed": "2026-10-23", "repo": "sadolayn/SadoDepo", "source": "gharchive", "status": "active", "status_since": "2026-10-23"}
