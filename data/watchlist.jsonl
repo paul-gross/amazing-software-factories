@@ -537,6 +537,7 @@
 {"added": "2026-10-10", "gate": {"night_utilization": 0.715, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "ArtVsMark/Engineering-Pipeline-Mechanisms", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-15", "gate": {"night_utilization": 0.542, "nights_covered": 7}, "gate_passed": "2026-10-15", "repo": "arugula-salad/arugula", "source": "gharchive", "status": "active", "status_since": "2026-10-15"}
 {"added": "2026-10-10", "gate_passed": "seeded: known factory", "repo": "arul28/ADE", "source": "manual", "status": "active", "status_since": "2026-10-10"}
+{"added": "2026-12-01", "gate": {"night_utilization": 0.578, "nights_covered": 7}, "gate_passed": "2026-12-01", "repo": "arul28/DAEX", "source": "source-list", "status": "active", "status_since": "2026-12-01"}
 {"added": "2026-10-24", "gate": {"night_utilization": 0.511, "nights_covered": 7}, "gate_passed": "2026-10-24", "repo": "arvinkil2/news", "source": "gharchive", "status": "active", "status_since": "2026-10-24"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.416, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "as20394569/dawn-adventure", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.437, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "asadarafat/streamskope", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
@@ -3013,7 +3014,7 @@
 {"added": "2026-10-10", "gate": {"night_utilization": 0.508, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "jbseo-commits/lost-dreams-novel", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-26", "gate": {"night_utilization": 0.672, "nights_covered": 5}, "gate_passed": "2026-10-26", "repo": "jcdavis131/groundtruth", "source": "gharchive", "status": "active", "status_since": "2026-10-26"}
 {"added": "2026-10-17", "gate": {"night_utilization": 0.67, "nights_covered": 5}, "gate_passed": "2026-10-17", "repo": "jcdigitalsolutions/jcdigitalsolutions-ios-rust-framework", "source": "gharchive", "status": "active", "status_since": "2026-10-17"}
-{"added": "2026-10-17", "gate": {"night_utilization": 0.742, "nights_covered": 5}, "gate_passed": "2026-10-17", "repo": "jcoble/mac-command-bar", "source": "gharchive", "status": "active", "status_since": "2026-10-17"}
+{"added": "2026-10-17", "gate": {"night_utilization": 0.742, "nights_covered": 5}, "gate_passed": "2026-10-17", "repo": "jcoble/mac-command-bar", "source": "gharchive", "status": "dormant", "status_since": "2026-12-01"}
 {"added": "2026-10-19", "gate": {"night_utilization": 0.704, "nights_covered": 5}, "gate_passed": "2026-10-19", "repo": "jCondeData/minecraft-alive-workplace", "source": "gharchive", "status": "active", "status_since": "2026-10-19"}
 {"added": "2026-10-12", "gate": {"night_utilization": 0.8, "nights_covered": 5}, "gate_passed": "2026-10-12", "repo": "jcosta33/sourdaw", "source": "gharchive", "status": "active", "status_since": "2026-10-12"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.544, "nights_covered": 7}, "gate_passed": "2026-10-10", "repo": "jcraig949jfi/Prometheus", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
@@ -6311,6 +6312,7 @@
 {"added": "2026-11-23", "gate": {"night_utilization": 0.633, "nights_covered": 6}, "gate_passed": "2026-11-23", "repo": "the-omega-institute/trureturing-books", "source": "gharchive", "status": "active", "status_since": "2026-11-23"}
 {"added": "2026-10-13", "gate": {"night_utilization": 0.586, "nights_covered": 7}, "gate_passed": "2026-10-13", "repo": "The-Omni-Compass-LLC/The-Omni-Compass", "source": "gharchive", "status": "active", "status_since": "2026-10-13"}
 {"added": "2026-11-16", "gate": {"night_utilization": 0.635, "nights_covered": 5}, "gate_passed": "2026-11-16", "repo": "The-Vibe-Company/armada", "source": "gharchive", "status": "active", "status_since": "2026-11-16"}
+{"added": "2026-12-01", "gate": {"night_utilization": 0.977, "nights_covered": 7}, "gate_passed": "2026-12-01", "repo": "thealliancedao/tla-core", "source": "gharchive", "status": "active", "status_since": "2026-12-01"}
 {"added": "2026-10-18", "gate": {"night_utilization": 0.423, "nights_covered": 5}, "gate_passed": "2026-10-18", "repo": "TheAxiomFoundation/axiom-corpus", "source": "gharchive", "status": "active", "status_since": "2026-10-18"}
 {"added": "2026-11-17", "gate": {"night_utilization": 0.487, "nights_covered": 7}, "gate_passed": "2026-11-17", "repo": "thebadman7824/wodx", "source": "gharchive", "status": "active", "status_since": "2026-11-17"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.41, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "thebusinessflowtv/thebusinessflow", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
