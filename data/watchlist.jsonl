@@ -4979,7 +4979,7 @@
 {"added": "2026-10-30", "gate": {"night_utilization": 0.8, "nights_covered": 6}, "gate_passed": "2026-10-30", "repo": "pgoell/kasten", "source": "gharchive", "status": "active", "status_since": "2026-10-30"}
 {"added": "2026-10-17", "gate": {"night_utilization": 0.476, "nights_covered": 5}, "gate_passed": "2026-10-17", "repo": "pH14/harmony", "source": "gharchive", "status": "active", "status_since": "2026-10-17"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.789, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "Phala-Network/phala-pay", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
-{"added": "2026-10-16", "gate": {"night_utilization": 0.47, "nights_covered": 5}, "gate_passed": "2026-10-16", "repo": "phanlemanh/acceptance-gate-kit", "source": "gharchive", "status": "active", "status_since": "2026-10-16"}
+{"added": "2026-10-16", "gate": {"night_utilization": 0.47, "nights_covered": 5}, "gate_passed": "2026-10-16", "repo": "phanlemanh/acceptance-gate-kit", "source": "gharchive", "status": "archived", "status_since": "2026-12-01"}
 {"added": "2026-10-13", "gate": {"night_utilization": 0.61, "nights_covered": 6}, "gate_passed": "2026-10-13", "repo": "phi9t/sureal", "source": "gharchive", "status": "active", "status_since": "2026-10-13"}
 {"added": "2026-10-25", "gate": {"night_utilization": 0.648, "nights_covered": 6}, "gate_passed": "2026-10-25", "repo": "philabella/tropebrawl-play", "source": "gharchive", "status": "active", "status_since": "2026-10-25"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.526, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "philippesic/binary-eagle-decoding", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
