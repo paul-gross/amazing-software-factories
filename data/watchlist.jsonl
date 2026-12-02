@@ -3875,6 +3875,7 @@
 {"added": "2026-10-30", "gate": {"night_utilization": 0.833, "nights_covered": 7}, "gate_passed": "2026-10-30", "repo": "m-shogo/memories-project", "source": "gharchive", "status": "active", "status_since": "2026-10-30"}
 {"added": "2026-10-24", "gate": {"night_utilization": 0.583, "nights_covered": 5}, "gate_passed": "2026-10-24", "repo": "m03dev/loki", "source": "gharchive", "status": "active", "status_since": "2026-10-24"}
 {"added": "2026-10-24", "gate": {"night_utilization": 0.423, "nights_covered": 5}, "gate_passed": "2026-10-24", "repo": "M33CH1384/bid-wit-me", "source": "gharchive", "status": "active", "status_since": "2026-10-24"}
+{"added": "2026-12-02", "gate": {"night_utilization": 0.545, "nights_covered": 5}, "gate_passed": "2026-12-02", "repo": "m4tk0n/kf", "source": "gharchive", "status": "active", "status_since": "2026-12-02"}
 {"added": "2026-10-12", "gate": {"night_utilization": 0.548, "nights_covered": 5}, "gate_passed": "2026-10-12", "repo": "m5c586444w-blip/Jeu-AOT-V2", "source": "gharchive", "status": "active", "status_since": "2026-10-12"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.565, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "M7MMAD-OMAR/sbar-orbit", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.445, "nights_covered": 7}, "gate_passed": "2026-10-10", "repo": "ma-gilles/relax", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
