@@ -127,7 +127,7 @@ _333 repos, last measured 2026-12-02. Sorted by code lines on the median day. Th
 | [Small-Tale/hotsheet2](https://github.com/Small-Tale/hotsheet2) | B F D | 24,948 | 35,216 | 0.0 | 41% | 18% | 22% | 439 KB | 0 (+0) |
 | [BlackBeltTechnology/pi-agent-dashboard](https://github.com/BlackBeltTechnology/pi-agent-dashboard) | B F C | 23,854 | 36,022 | 3.1 | 22% | 0% | 61% | 3,327 KB | 357 (+0) |
 | [leodearden/dark-factory](https://github.com/leodearden/dark-factory) | B C D | 23,732 | 37,042 | 0.0 | 78% | 48% | – | 1,028 KB | 2 (+0) |
-| [yotamleo-org/Himmel](https://github.com/yotamleo-org/Himmel) | B C C | 23,615 | 28,745 | 0.0 | 76% | 72% | 100% | 4,357 KB | 15 (+0) |
+| [yotamleo-org/Himmel](https://github.com/yotamleo-org/Himmel) | B C C | 23,284 | 28,323 | 24.0 | 73% | 72% | 100% | 4,357 KB | 15 (+0) |
 | [preloop/preloop](https://github.com/preloop/preloop) | B F B | 22,874 | 29,500 | 12.1 | 25% | 14% | 100% | 582 KB | 98 (+1) |
 | [bllshttng/footnote](https://github.com/bllshttng/footnote) | B C B | 22,596 | 27,897 | 44.1 | 77% | 40% | 97% | 552 KB | 2 (+0) |
 | [devbasex/ai-plugins](https://github.com/devbasex/ai-plugins) | B C B | 22,448 | 59,817 | 47.0 | 82% | 17% | 100% | 617 KB | 1 (+0) |
@@ -187,7 +187,7 @@ _333 repos, last measured 2026-12-02. Sorted by code lines on the median day. Th
 | [ottojung/viche](https://github.com/ottojung/viche) | D F D | 7,534 | 20,575 | 0.2 | 33% | 37% | 0% | 236 KB | 0 (+0) |
 | [taneliang/farcooler](https://github.com/taneliang/farcooler) | D E B | 7,466 | 15,245 | 0.0 | 68% | 20% | 91% | 590 KB | 1 (+0) |
 | [dmlguq456/hearting](https://github.com/dmlguq456/hearting) | D F C | 7,426 | 13,504 | 33.9 | 55% | 0% | 100% | 499 KB | 10 (+0) |
-| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | D E B | 7,291 | 11,156 | 0.0 | 42% | 0% | 97% | 720 KB | 0 (+0) |
+| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | D E B | 7,291 | 10,874 | 0.0 | 43% | 0% | 97% | 720 KB | 0 (+0) |
 | [vantt/forgent](https://github.com/vantt/forgent) | D E D | 7,015 | 29,591 | 0.1 | 44% | 26% | 0% | 255 KB | 0 (+0) |
 | [CartagoGit/DelendAI](https://github.com/CartagoGit/DelendAI) | D C A | 6,986 | 12,743 | 61.0 | 74% | 0% | 100% | 59 KB | 1 (+0) |
 | [tdduydev/xdev-hive](https://github.com/tdduydev/xdev-hive) | D F B | 6,903 | 84,844 | 21.0 | 1% | 0% | 84% | 213 KB | 0 (+0) |
@@ -300,6 +300,7 @@ _333 repos, last measured 2026-12-02. Sorted by code lines on the median day. Th
 | [kinoko34077/devflow](https://github.com/kinoko34077/devflow) | F F C | 392 | 995 | 7.1 | 23% | 0% | 100% | 119 KB | 0 (+0) |
 | [vamseeachanta/workspace-hub](https://github.com/vamseeachanta/workspace-hub) | F F D | 386 | 2,768 | 1.8 | 0% | 0% | 47% | 7,014 KB | 21 (+0) |
 | [euron8/ai-dlc](https://github.com/euron8/ai-dlc) | F F E | 372 | 1,961 | 11.6 | 29% | 0% | 100% | 963 KB | 0 (+0) |
+| [popcre/ai-devops](https://github.com/popcre/ai-devops) | F F B | 364 | 2,283 | 12.2 | 0% | 0% | 100% | 126 KB | 0 (+0) |
 | [gilcambe/nexia](https://github.com/gilcambe/nexia) | F E C | 345 | 1,000 | 21.5 | 60% | 16% | 100% | 512 KB | 0 (+0) |
 | [david-engelmann/maidan](https://github.com/david-engelmann/maidan) | F F A | 323 | 3,223 | 13.4 | 0% | 0% | 99% | 262 KB | 11 (+0) |
 | [AviGopal/substrate](https://github.com/AviGopal/substrate) | F F C | 293 | 885 | 0.0 | 13% | 0% | 100% | 339 KB | 0 (+0) |
@@ -310,7 +311,6 @@ _333 repos, last measured 2026-12-02. Sorted by code lines on the median day. Th
 | [KelpCoin/DreamLedger](https://github.com/KelpCoin/DreamLedger) | F F E | 238 | 1,363 | 3.8 | 11% | 0% | 21% | 115 KB | 0 (+0) |
 | [on-par/software-factory](https://github.com/on-par/software-factory) | F F A | 227 | 914 | 8.0 | 0% | 0% | 100% | 161 KB | 7 (+0) |
 | [newsdayads/tigeriq-ai-lab](https://github.com/newsdayads/tigeriq-ai-lab) | F F C | 217 | 1,250 | 7.6 | 46% | 0% | 99% | 578 KB | 2 (+0) |
-| [popcre/ai-devops](https://github.com/popcre/ai-devops) | F F B | 197 | 1,974 | 12.9 | 10% | 0% | 100% | 126 KB | 0 (+0) |
 | [kurone-kito/idd-skill](https://github.com/kurone-kito/idd-skill) | F F E | 185 | 2,046 | 8.3 | 10% | 0% | 98% | 635 KB | 11 (+0) |
 | [JKershaw/LinearViewer](https://github.com/JKershaw/LinearViewer) | F F B | 171 | 7,896 | 11.2 | 77% | 0% | 100% | 1,180 KB | 2 (+0) |
 | [gvergnaud/bise](https://github.com/gvergnaud/bise) | F F C | 166 | 365 | 0.0 | 27% | 0% | 76% | 1,175 KB | 55 (+0) |
@@ -343,7 +343,7 @@ _333 repos, last measured 2026-12-02. Sorted by code lines on the median day. Th
 | [Zennay/zCloud](https://github.com/Zennay/zCloud) | F F D | 0 | 0 | 16.2 | 10% | 0% | 12% | 279 KB | 0 (+0) |
 | [griffinwork40/agent-afk](https://github.com/griffinwork40/agent-afk) | F F A | 0 | 199 | 16.1 | 0% | 0% | 86% | 68 KB | 67 (+0) |
 | [Simple-With-Us/BotFleet](https://github.com/Simple-With-Us/BotFleet) | F F B | – | – | 15.7 | 53% | 18% | 97% | 1,050 KB | 4 (+0) |
-| [gustavomhss/hugr-orchestra](https://github.com/gustavomhss/hugr-orchestra) | F F B | 0 | 65,900 | 15.2 | 0% | 0% | 98% | 202 KB | 0 (+0) |
+| [gustavomhss/hugr-orchestra](https://github.com/gustavomhss/hugr-orchestra) | F F B | 0 | 69,330 | 15.6 | 0% | 0% | 98% | 202 KB | 0 (+0) |
 | [alexwaumann/code-foundry](https://github.com/alexwaumann/code-foundry) | F F B | 0 | 3,745 | 14.7 | 0% | 0% | 82% | 340 KB | 0 (+0) |
 | [buildd-ai/buildd](https://github.com/buildd-ai/buildd) | F F B | 0 | 20,717 | 11.0 | 0% | 0% | 98% | 640 KB | 2 (+0) |
 | [Sharper-Flow/concord](https://github.com/Sharper-Flow/concord) | F F A | 0 | 963 | 9.8 | 19% | 0% | 97% | 319 KB | 2 (+0) |
@@ -414,7 +414,7 @@ _333 repos, last measured 2026-12-02. Sorted by code lines on the median day. Th
 | [alfianisnan26/claudepilot](https://github.com/alfianisnan26/claudepilot) | F F C | – | – | 0.1 | – | – | 100% | 472 KB | 0 (+0) |
 | [ArtVsMark/Engineering-Pipeline-Mechanisms](https://github.com/ArtVsMark/Engineering-Pipeline-Mechanisms) | F F A | – | – | 0.1 | – | – | 100% | 160 KB | 2 (+0) |
 | [bajoicheg/g-cdc](https://github.com/bajoicheg/g-cdc) | F F D | – | – | 0.1 | – | – | 20% | 154 KB | 0 (+0) |
-| [dronrider/devkit](https://github.com/dronrider/devkit) | F F D | 0 | 30,906 | 0.1 | 0% | 0% | 0% | 1,317 KB | 0 (+0) |
+| [dronrider/devkit](https://github.com/dronrider/devkit) | F F D | 0 | 18,624 | 0.1 | 0% | 0% | 0% | 1,317 KB | 0 (+0) |
 | [marwanvx/dovet](https://github.com/marwanvx/dovet) | F F B | – | – | 0.1 | – | – | 80% | 83 KB | 0 (+0) |
 | [nexus-substrate/nexus-agents](https://github.com/nexus-substrate/nexus-agents) | F F A | – | – | 0.1 | – | – | 100% | 127 KB | 26 (+0) |
 | [AnEntrypoint/rs-plugkit](https://github.com/AnEntrypoint/rs-plugkit) | F F E | – | – | 0.0 | – | – | 99% | 509 KB | 0 (+0) |
