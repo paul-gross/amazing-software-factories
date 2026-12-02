@@ -535,7 +535,7 @@
 {"added": "2026-10-10", "gate": {"night_utilization": 0.568, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "Artistlvelup/Artist-level-up", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-14", "gate": {"night_utilization": 0.543, "nights_covered": 5}, "gate_passed": "2026-10-14", "repo": "artoriaschan/rukie", "source": "gharchive", "status": "active", "status_since": "2026-10-14"}
 {"added": "2026-10-26", "gate": {"night_utilization": 0.605, "nights_covered": 5}, "gate_passed": "2026-10-26", "repo": "artsafro/AGR-DigitalTwin-pilot", "source": "gharchive", "status": "active", "status_since": "2026-10-26"}
-{"added": "2026-10-10", "gate": {"night_utilization": 0.715, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "ArtVsMark/Engineering-Pipeline-Mechanisms", "source": "gharchive", "status": "dormant", "status_since": "2026-12-02"}
+{"added": "2026-10-10", "dormant_checked": "2026-12-02", "gate": {"night_utilization": 0.715, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "ArtVsMark/Engineering-Pipeline-Mechanisms", "source": "gharchive", "status": "dormant", "status_since": "2026-12-02"}
 {"added": "2026-10-15", "gate": {"night_utilization": 0.542, "nights_covered": 7}, "gate_passed": "2026-10-15", "repo": "arugula-salad/arugula", "source": "gharchive", "status": "active", "status_since": "2026-10-15"}
 {"added": "2026-10-10", "gate_passed": "seeded: known factory", "repo": "arul28/ADE", "source": "manual", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-12-01", "gate": {"night_utilization": 0.578, "nights_covered": 7}, "gate_passed": "2026-12-01", "repo": "arul28/DAEX", "source": "source-list", "status": "active", "status_since": "2026-12-01"}
