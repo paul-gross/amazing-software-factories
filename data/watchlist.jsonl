@@ -3963,7 +3963,7 @@
 {"added": "2026-11-24", "gate": {"night_utilization": 0.563, "nights_covered": 7}, "gate_passed": "2026-11-24", "repo": "marinomassimo-dot/legend-development", "source": "gharchive", "status": "active", "status_since": "2026-11-24"}
 {"added": "2026-10-19", "gate": {"night_utilization": 0.4, "nights_covered": 5}, "gate_passed": "2026-10-19", "repo": "marioatcloudvane/litefactory", "source": "gharchive", "status": "active", "status_since": "2026-10-19"}
 {"added": "2026-10-22", "gate": {"night_utilization": 0.444, "nights_covered": 5}, "gate_passed": "2026-10-22", "repo": "MariosGiannakaras/Narro", "source": "gharchive", "status": "active", "status_since": "2026-10-22"}
-{"added": "2026-10-10", "gate_passed": "seeded: known factory", "repo": "marius-patrik/DarkFactory", "source": "manual", "status": "active", "status_since": "2026-10-10"}
+{"added": "2026-10-10", "gate_passed": "seeded: known factory", "repo": "marius-patrik/DarkFactory", "source": "manual", "status": "dormant", "status_since": "2026-12-03"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.645, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "markali7550-source/lancaster-concrete-referral", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-23", "gate": {"night_utilization": 0.722, "nights_covered": 6}, "gate_passed": "2026-10-23", "repo": "MarkB2026/traderRepos", "source": "gharchive", "status": "active", "status_since": "2026-10-23"}
 {"added": "2026-10-26", "gate": {"night_utilization": 0.576, "nights_covered": 5}, "gate_passed": "2026-10-26", "repo": "markedoe/encave", "source": "gharchive", "status": "active", "status_since": "2026-10-26"}
