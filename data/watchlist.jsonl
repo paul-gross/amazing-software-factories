@@ -3995,7 +3995,7 @@
 {"added": "2026-11-26", "gate": {"night_utilization": 0.863, "nights_covered": 7}, "gate_passed": "2026-11-26", "repo": "MartinPTielemans/ilo", "source": "gharchive", "status": "active", "status_since": "2026-11-26"}
 {"added": "2026-10-24", "gate": {"night_utilization": 0.43, "nights_covered": 5}, "gate_passed": "2026-10-24", "repo": "martiruiz/newscp2627", "source": "gharchive", "status": "active", "status_since": "2026-10-24"}
 {"added": "2026-10-27", "gate": {"night_utilization": 0.608, "nights_covered": 5}, "gate_passed": "2026-10-27", "repo": "marvy1968/marvy1968", "source": "gharchive", "status": "active", "status_since": "2026-10-27"}
-{"added": "2026-10-19", "gate": {"night_utilization": 0.466, "nights_covered": 5}, "gate_passed": "2026-10-19", "repo": "marwanvx/dovet", "source": "gharchive", "status": "dormant", "status_since": "2026-12-04"}
+{"added": "2026-10-19", "dormant_checked": "2026-12-04", "gate": {"night_utilization": 0.466, "nights_covered": 5}, "gate_passed": "2026-10-19", "repo": "marwanvx/dovet", "source": "gharchive", "status": "dormant", "status_since": "2026-12-04"}
 {"added": "2026-10-10", "gate_passed": "seeded: known factory", "repo": "mas-bandwidth/nova-tools", "source": "manual", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-14", "gate": {"night_utilization": 0.748, "nights_covered": 7}, "gate_passed": "2026-10-14", "repo": "masalasev-ops/EquityBrief", "source": "gharchive", "status": "active", "status_since": "2026-10-14"}
 {"added": "2026-10-27", "gate": {"night_utilization": 0.531, "nights_covered": 5}, "gate_passed": "2026-10-27", "repo": "MasayukiTa/miasma-protocol", "source": "gharchive", "status": "active", "status_since": "2026-10-27"}
