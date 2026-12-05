@@ -6932,7 +6932,7 @@
 {"added": "2026-10-17", "gate": {"night_utilization": 0.473, "nights_covered": 5}, "gate_passed": "2026-10-17", "repo": "wrightkit/wright", "source": "gharchive", "status": "active", "status_since": "2026-10-17"}
 {"added": "2026-10-13", "gate": {"night_utilization": 0.585, "nights_covered": 6}, "gate_passed": "2026-10-13", "repo": "wryswtv42h-cloud/mld", "source": "gharchive", "status": "active", "status_since": "2026-10-13"}
 {"added": "2026-10-17", "gate": {"night_utilization": 0.658, "nights_covered": 6}, "gate_passed": "2026-10-17", "repo": "wsmontes/feedmine_v2", "source": "gharchive", "status": "active", "status_since": "2026-10-17"}
-{"added": "2026-10-10", "gate": {"night_utilization": 0.585, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "wsp-labs/wsp", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
+{"added": "2026-10-10", "gate": {"night_utilization": 0.585, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "wsp-labs/wsp", "source": "gharchive", "status": "dormant", "status_since": "2026-12-05"}
 {"added": "2026-10-31", "gate": {"night_utilization": 0.787, "nights_covered": 5}, "gate_passed": "2026-10-31", "repo": "wth-lg/clinical-agent-env", "source": "gharchive", "status": "active", "status_since": "2026-10-31"}
 {"added": "2026-10-30", "gate": {"night_utilization": 0.612, "nights_covered": 6}, "gate_passed": "2026-10-30", "repo": "wtrdd1-hash/Woldeok-Moneyverse-Migration", "source": "gharchive", "status": "active", "status_since": "2026-10-30"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.872, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "wubuku/liblib-tv", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
