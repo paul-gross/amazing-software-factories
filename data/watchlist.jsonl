@@ -5645,6 +5645,7 @@
 {"added": "2026-10-26", "gate": {"night_utilization": 0.409, "nights_covered": 5}, "gate_passed": "2026-10-26", "repo": "Screed369/proofprice", "source": "gharchive", "status": "active", "status_since": "2026-10-26"}
 {"added": "2026-10-10", "gate_passed": "seeded: known factory", "repo": "ScriptedAlchemy/tracedecay", "source": "manual", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-15", "gate": {"night_utilization": 0.717, "nights_covered": 5}, "gate_passed": "2026-10-15", "repo": "scubamount/sco-core", "source": "gharchive", "status": "active", "status_since": "2026-10-15"}
+{"added": "2026-12-06", "gate": {"night_utilization": 0.801, "nights_covered": 7}, "gate_passed": "2026-12-06", "repo": "scupecenter/My_Repo", "source": "gharchive", "status": "active", "status_since": "2026-12-06"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.815, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "sdgdvs/KiloApps", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-15", "gate": {"night_utilization": 0.406, "nights_covered": 6}, "gate_passed": "2026-10-15", "repo": "seadicelite/seadice-media", "source": "gharchive", "status": "active", "status_since": "2026-10-15"}
 {"added": "2026-11-28", "gate": {"night_utilization": 0.528, "nights_covered": 5}, "gate_passed": "2026-11-28", "repo": "seaevill/Aloni", "source": "gharchive", "status": "active", "status_since": "2026-11-28"}
@@ -6423,6 +6424,7 @@
 {"added": "2026-10-14", "gate": {"night_utilization": 0.518, "nights_covered": 5}, "gate_passed": "2026-10-14", "repo": "tinyhumansai/tinyagents", "source": "gharchive", "status": "active", "status_since": "2026-10-14"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.657, "nights_covered": 7}, "gate_passed": "2026-10-10", "repo": "tinylabscom/mvm", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-10", "gate_passed": "seeded: known factory", "repo": "tioperfumes07/IH35-TMS", "source": "manual", "status": "active", "status_since": "2026-10-10"}
+{"added": "2026-12-06", "gate": {"night_utilization": 0.462, "nights_covered": 7}, "gate_passed": "2026-12-06", "repo": "tiranno06/buzz-insolite", "source": "gharchive", "status": "active", "status_since": "2026-12-06"}
 {"added": "2026-10-27", "gate": {"night_utilization": 0.762, "nights_covered": 7}, "gate_passed": "2026-10-27", "repo": "tiranno06/jt-auto", "source": "gharchive", "status": "active", "status_since": "2026-10-27"}
 {"added": "2026-10-19", "gate": {"night_utilization": 0.608, "nights_covered": 5}, "gate_passed": "2026-10-19", "repo": "TJ-Junhao/umber", "source": "gharchive", "status": "active", "status_since": "2026-10-19"}
 {"added": "2026-11-16", "gate": {"night_utilization": 0.571, "nights_covered": 7}, "gate_passed": "2026-11-16", "repo": "tjshea90/novig", "source": "gharchive", "status": "active", "status_since": "2026-11-16"}
