@@ -120,7 +120,6 @@ _325 repos, last measured 2026-12-07. Sorted by code lines on the median day. Th
 | [ticoteam/tico](https://github.com/ticoteam/tico) | B E B | 32,067 | 56,726 | 81.6 | 49% | 54% | 98% | 396 KB | 1 (+0) |
 | [hornjason/pai-harness](https://github.com/hornjason/pai-harness) | B F B | 30,140 | 39,726 | 28.2 | 39% | 5% | 97% | 597 KB | 0 (+0) |
 | [constellation-works/orbit](https://github.com/constellation-works/orbit) | B F A | 28,156 | 51,730 | 157 | 52% | 0% | 100% | 303 KB | 24 (+0) |
-| [gustavomhss/hugr-orchestra](https://github.com/gustavomhss/hugr-orchestra) | B F B | 27,853 | 167,130 | 17.8 | 10% | 7% | 96% | 187 KB | 0 (+0) |
 | [ifdotpy/codex-studio](https://github.com/ifdotpy/codex-studio) | B D D | 27,437 | 116,913 | 14.7 | 69% | 49% | 6% | 246 KB | 4 (+0) |
 | [atomantic/PortOS](https://github.com/atomantic/PortOS) | B F B | 26,988 | 38,842 | 133 | 14% | 15% | 100% | 141 KB | 78 (+1) |
 | [bllshttng/fno](https://github.com/bllshttng/fno) | B D C | 26,047 | 37,585 | 41.7 | 66% | 38% | 96% | 546 KB | 2 (+0) |
@@ -137,10 +136,11 @@ _325 repos, last measured 2026-12-07. Sorted by code lines on the median day. Th
 | [itismyfield/AgentDesk](https://github.com/itismyfield/AgentDesk) | B B C | 20,495 | 48,580 | 15.6 | 81% | 43% | 99% | 279 KB | 11 (+0) |
 | [preloop/preloop](https://github.com/preloop/preloop) | B F B | 20,459 | 27,754 | 14.5 | 26% | 53% | 99% | 589 KB | 98 (+0) |
 | [Volpestyle/clankie](https://github.com/Volpestyle/clankie) | B E C | 20,322 | 73,258 | 19.2 | 57% | 9% | 69% | 318 KB | 1 (+0) |
-| [yotamleo-org/Himmel](https://github.com/yotamleo-org/Himmel) | B B C | 20,124 | 26,845 | 0.0 | 84% | 14% | 100% | 4,439 KB | 15 (+0) |
+| [gustavomhss/hugr-orchestra](https://github.com/gustavomhss/hugr-orchestra) | C F B | 19,094 | 323,471 | 18.2 | 13% | 9% | 93% | 187 KB | 0 (+0) |
 | [loopx-project/loopx](https://github.com/loopx-project/loopx) | C E B | 18,860 | 32,728 | 56.3 | 58% | 12% | 98% | 2,374 KB | 6,814 (+15) |
 | [TheCrimsonKing92/mcg-agent-orchestrator](https://github.com/TheCrimsonKing92/mcg-agent-orchestrator) | C B D | 18,738 | 19,738 | 0.0 | 84% | 37% | – | 203 KB | 0 (+0) |
 | [rrnewton/agent-utils](https://github.com/rrnewton/agent-utils) | C E D | 17,661 | 26,634 | 0.0 | 57% | 17% | 0% | 4,723 KB | 3 (+0) |
+| [yotamleo-org/Himmel](https://github.com/yotamleo-org/Himmel) | C C C | 17,089 | 27,474 | 16.4 | 79% | 13% | 100% | 4,439 KB | 15 (+0) |
 | [Small-Tale/hotsheet2](https://github.com/Small-Tale/hotsheet2) | C C B | 16,516 | 23,487 | 0.0 | 73% | 57% | 79% | 459 KB | 0 (+0) |
 | [fpresta0607/code-goblins](https://github.com/fpresta0607/code-goblins) | C F B | 16,429 | 14,988 | 26.1 | 74% | 0% | 100% | 145 KB | 1 (+0) |
 | [jikig-ai/soleur](https://github.com/jikig-ai/soleur) | C F C | 16,424 | 32,419 | 12.5 | 49% | 31% | 100% | 530 KB | 21 (+0) |
@@ -272,7 +272,7 @@ _325 repos, last measured 2026-12-07. Sorted by code lines on the median day. Th
 | [stranske/Workflows](https://github.com/stranske/Workflows) | E F C | 1,244 | 6,055 | 35.4 | 45% | 4% | 100% | 394 KB | 1 (+0) |
 | [maba-pag/owlbear](https://github.com/maba-pag/owlbear) | E E B | 1,242 | 2,187 | 10.6 | 48% | 32% | 100% | 258 KB | 3 (+0) |
 | [curie-eng/curie](https://github.com/curie-eng/curie) | E F B | 1,210 | 25,567 | 14.6 | 55% | 4% | 93% | 860 KB | 54 (+0) |
-| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | E F B | 1,175 | 8,345 | 0.0 | 50% | 3% | 97% | 722 KB | 0 (+0) |
+| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | E F B | 1,192 | 8,496 | 0.0 | 49% | 3% | 97% | 722 KB | 0 (+0) |
 | [takecchi/alteroid](https://github.com/takecchi/alteroid) | E F A | 1,174 | 2,397 | 11.2 | 44% | 0% | 98% | 349 KB | 1 (+0) |
 | [stranske/Orchestrator](https://github.com/stranske/Orchestrator) | E F B | 1,159 | 1,303 | 9.3 | 14% | 0% | 97% | 431 KB | 0 (+0) |
 | [orbi-build/orbi](https://github.com/orbi-build/orbi) | E F B | 1,143 | 2,727 | 6.5 | 83% | 0% | 99% | 104 KB | 264 (+1) |
@@ -294,7 +294,7 @@ _325 repos, last measured 2026-12-07. Sorted by code lines on the median day. Th
 | [rjwalters/loom](https://github.com/rjwalters/loom) | F F C | 593 | 1,815 | 23.7 | 48% | 0% | 99% | 705 KB | 13 (+0) |
 | [MoonLadderStudios/MoonMind](https://github.com/MoonLadderStudios/MoonMind) | F F C | 589 | 4,093 | 8.4 | 70% | 0% | 59% | 1,277 KB | 13 (+0) |
 | [mindattic/MindAttic.Orchestrator](https://github.com/mindattic/MindAttic.Orchestrator) | F F C | 585 | 11,801 | 0.0 | 30% | 43% | 100% | 340 KB | 0 (+0) |
-| [popcre/ai-devops](https://github.com/popcre/ai-devops) | F F B | 573 | 7,075 | 13.0 | 22% | 0% | 100% | 126 KB | 0 (+0) |
+| [popcre/ai-devops](https://github.com/popcre/ai-devops) | F F B | 573 | 7,161 | 12.9 | 20% | 0% | 100% | 126 KB | 0 (+0) |
 | [0xb1ob/picp](https://github.com/0xb1ob/picp) | F F B | 543 | 1,039 | 4.4 | 27% | 0% | 97% | 95 KB | 0 (+0) |
 | [marioatcloudvane/litefactory](https://github.com/marioatcloudvane/litefactory) | F F D | 510 | 2,841 | 2.5 | 8% | 0% | 34% | 146 KB | 17 (+0) |
 | [jacobhausler/hermes-workflows](https://github.com/jacobhausler/hermes-workflows) | F F C | 413 | 1,498 | 5.2 | 31% | 0% | 87% | 879 KB | 11 (+0) |
