@@ -139,11 +139,10 @@ _325 repos, last measured 2026-12-08. Sorted by code lines on the median day. Th
 | [OmniNode-ai/omnimarket](https://github.com/OmniNode-ai/omnimarket) | B C B | 20,792 | 23,783 | 63.6 | 74% | 36% | 89% | 518 KB | 2 (+0) |
 | [preloop/preloop](https://github.com/preloop/preloop) | B F B | 20,459 | 31,795 | 15.0 | 23% | 46% | 96% | 598 KB | 97 (-1) |
 | [Volpestyle/clankie](https://github.com/Volpestyle/clankie) | B E C | 20,322 | 73,258 | 19.2 | 57% | 9% | 69% | 318 KB | 1 (+0) |
-| [yotamleo-org/Himmel](https://github.com/yotamleo-org/Himmel) | B B C | 20,124 | 27,527 | 0.0 | 84% | 15% | 100% | 4,439 KB | 15 (+0) |
-| [gustavomhss/hugr-orchestra](https://github.com/gustavomhss/hugr-orchestra) | C F B | 19,094 | 323,471 | 18.2 | 13% | 9% | 93% | 187 KB | 0 (+0) |
 | [devbasex/ai-plugins](https://github.com/devbasex/ai-plugins) | C C B | 18,803 | 37,871 | 45.9 | 79% | 5% | 100% | 617 KB | 1 (+0) |
 | [TheCrimsonKing92/mcg-agent-orchestrator](https://github.com/TheCrimsonKing92/mcg-agent-orchestrator) | C B D | 18,738 | 19,738 | 0.0 | 84% | 37% | – | 203 KB | 0 (+0) |
 | [sainteye/clawdline](https://github.com/sainteye/clawdline) | C F C | 17,704 | 28,841 | 0.0 | 16% | 35% | 56% | 20,387 KB | 2 (+0) |
+| [yotamleo-org/Himmel](https://github.com/yotamleo-org/Himmel) | C B C | 17,089 | 27,689 | 16.5 | 81% | 13% | 100% | 4,439 KB | 15 (+0) |
 | [dimipaun/fugaro](https://github.com/dimipaun/fugaro) | C E A | 17,044 | 27,521 | 101 | 40% | 40% | 90% | 430 KB | 0 (+0) |
 | [Small-Tale/hotsheet2](https://github.com/Small-Tale/hotsheet2) | C B C | 16,530 | 20,706 | 0.0 | 86% | 52% | 50% | 464 KB | 0 (+0) |
 | [jikig-ai/soleur](https://github.com/jikig-ai/soleur) | C F C | 16,424 | 31,016 | 11.8 | 56% | 23% | 89% | 531 KB | 21 (+0) |
@@ -153,6 +152,7 @@ _325 repos, last measured 2026-12-08. Sorted by code lines on the median day. Th
 | [rrnewton/agent-utils](https://github.com/rrnewton/agent-utils) | C E D | 14,951 | 20,451 | 0.0 | 45% | 21% | 0% | 4,723 KB | 3 (+0) |
 | [craigoley/remudero](https://github.com/craigoley/remudero) | C B C | 14,930 | 20,499 | 118 | 86% | 40% | 100% | 5,251 KB | 0 (+0) |
 | [intellibitz/susi](https://github.com/intellibitz/susi) | C E C | 14,808 | 62,016 | 30.6 | 45% | 12% | 62% | 65 KB | 3 (+0) |
+| [gustavomhss/hugr-orchestra](https://github.com/gustavomhss/hugr-orchestra) | C F B | 14,780 | 274,666 | 18.5 | 28% | 19% | 91% | 187 KB | 0 (+0) |
 | [digitaldrywood/detent](https://github.com/digitaldrywood/detent) | C E D | 14,494 | 21,624 | 0.0 | 42% | 12% | 25% | 256 KB | 20 (+0) |
 | [BlackBeltTechnology/pi-agent-dashboard](https://github.com/BlackBeltTechnology/pi-agent-dashboard) | C F D | 14,056 | 24,156 | 2.9 | 27% | 32% | 45% | 3,327 KB | 362 (+1) |
 | [fmogensen/ASF](https://github.com/fmogensen/ASF) | C E C | 13,417 | 35,815 | 55.1 | 44% | 17% | 98% | 325 KB | 3 (+0) |
@@ -273,14 +273,14 @@ _325 repos, last measured 2026-12-08. Sorted by code lines on the median day. Th
 | [mindattic/MindAttic.Orchestrator](https://github.com/mindattic/MindAttic.Orchestrator) | E F C | 1,284 | 12,959 | 0.0 | 26% | 44% | 100% | 345 KB | 0 (+0) |
 | [stranske/Workflows](https://github.com/stranske/Workflows) | E F C | 1,244 | 4,758 | 35.0 | 52% | 9% | 100% | 394 KB | 1 (+0) |
 | [curie-eng/curie](https://github.com/curie-eng/curie) | E F B | 1,210 | 22,785 | 14.2 | 57% | 4% | 88% | 860 KB | 54 (+0) |
+| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | E F B | 1,192 | 7,113 | 0.0 | 76% | 4% | 97% | 722 KB | 0 (+0) |
 | [JacobStephens2/thirdshift](https://github.com/JacobStephens2/thirdshift) | E F B | 1,181 | 3,417 | 10.4 | 3% | 9% | 94% | 647 KB | 4 (+0) |
-| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | E F B | 1,175 | 7,124 | 0.0 | 76% | 4% | 97% | 722 KB | 0 (+0) |
 | [wwind123/coding-review-agent-loop](https://github.com/wwind123/coding-review-agent-loop) | E F B | 1,158 | 2,895 | 3.2 | 0% | 0% | 100% | 561 KB | 12 (+0) |
 | [takecchi/alteroid](https://github.com/takecchi/alteroid) | E F A | 1,155 | 2,395 | 10.9 | 46% | 0% | 98% | 349 KB | 1 (+0) |
 | [orbi-build/orbi](https://github.com/orbi-build/orbi) | E F B | 1,143 | 2,654 | 6.5 | 84% | 0% | 99% | 104 KB | 264 (+0) |
-| [dronrider/devkit](https://github.com/dronrider/devkit) | E F D | 1,140 | 44,509 | 0.1 | 0% | 0% | 0% | 1,319 KB | 0 (+0) |
 | [cLazyZombie/aaa](https://github.com/cLazyZombie/aaa) | E F C | 1,093 | 2,213 | 0.0 | 30% | 0% | 83% | 143 KB | 0 (+0) |
 | [hcipengm/cogneva](https://github.com/hcipengm/cogneva) | E F D | 1,034 | 4,497 | 0.0 | 25% | 0% | 7% | 1,672 KB | 37 (+0) |
+| [dronrider/devkit](https://github.com/dronrider/devkit) | F F D | 936 | 44,023 | 0.1 | 0% | 0% | 0% | 1,319 KB | 0 (+0) |
 | [kinoko34077/devflow](https://github.com/kinoko34077/devflow) | F F C | 826 | 1,670 | 7.1 | 49% | 0% | 100% | 121 KB | 0 (+0) |
 | [chetwerikoff/orchestrator-pack](https://github.com/chetwerikoff/orchestrator-pack) | F F B | 807 | 1,559 | 2.0 | 10% | 0% | 99% | 725 KB | 1 (+0) |
 | [ptr727/ProjectTemplate](https://github.com/ptr727/ProjectTemplate) | F F B | 802 | 1,643 | 13.2 | 11% | 0% | 98% | 124 KB | 1 (+0) |
@@ -293,7 +293,7 @@ _325 repos, last measured 2026-12-08. Sorted by code lines on the median day. Th
 | [maba-pag/owlbear](https://github.com/maba-pag/owlbear) | F F B | 618 | 1,713 | 9.8 | 36% | 41% | 100% | 261 KB | 3 (+0) |
 | [rjwalters/loom](https://github.com/rjwalters/loom) | F F C | 593 | 1,815 | 23.7 | 48% | 0% | 99% | 705 KB | 13 (+0) |
 | [gilcambe/nexia](https://github.com/gilcambe/nexia) | F F C | 576 | 919 | 19.0 | 33% | 0% | 100% | 512 KB | 0 (+0) |
-| [popcre/ai-devops](https://github.com/popcre/ai-devops) | F F B | 573 | 7,161 | 12.9 | 20% | 0% | 100% | 126 KB | 0 (+0) |
+| [popcre/ai-devops](https://github.com/popcre/ai-devops) | F F B | 573 | 7,052 | 13.5 | 24% | 0% | 100% | 126 KB | 0 (+0) |
 | [newsdayads/tigeriq-ai-lab](https://github.com/newsdayads/tigeriq-ai-lab) | F F C | 562 | 1,304 | 8.0 | 29% | 0% | 99% | 578 KB | 2 (+0) |
 | [0xb1ob/picp](https://github.com/0xb1ob/picp) | F F B | 543 | 1,161 | 4.6 | 38% | 0% | 97% | 95 KB | 0 (+0) |
 | [yogata/agent-dev-flow](https://github.com/yogata/agent-dev-flow) | F F C | 331 | 7,959 | 7.4 | 38% | 17% | 100% | 101 KB | 0 (+0) |
