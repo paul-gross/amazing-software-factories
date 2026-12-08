@@ -178,7 +178,7 @@ _325 repos, last measured 2026-12-08. Sorted by code lines on the median day. Th
 | [mrinaldi2/gravity](https://github.com/mrinaldi2/gravity) | D E D | 9,059 | 11,177 | 0.3 | 68% | 0% | 30% | 17 KB | 0 (+0) |
 | [apiad/aegis](https://github.com/apiad/aegis) | D C B | 9,043 | 10,188 | 10.6 | 78% | 4% | 72% | 343 KB | 22 (+0) |
 | [SimulatorLife/AutoDev](https://github.com/SimulatorLife/AutoDev) | D F D | 8,965 | 66,774 | 0.6 | 0% | 22% | 38% | 281 KB | 1 (+0) |
-| [ottojung/viche](https://github.com/ottojung/viche) | D F D | 8,824 | 171,538 | 0.2 | 13% | 26% | 0% | 236 KB | 0 (+0) |
+| [ottojung/viche](https://github.com/ottojung/viche) | D F D | 8,824 | 170,803 | 0.2 | 14% | 10% | 0% | 236 KB | 0 (+0) |
 | [swarmgraph/yoyodyne](https://github.com/swarmgraph/yoyodyne) | D F B | 8,578 | 15,145 | 70.1 | 43% | 0% | 98% | 687 KB | 1 (+0) |
 | [Richards-LLC/cassy](https://github.com/Richards-LLC/cassy) | D F C | 8,010 | 16,266 | 9.4 | 29% | 9% | 95% | 2,284 KB | 0 (+0) |
 | [coleam00/Archon](https://github.com/coleam00/Archon) | D F A | 7,969 | 16,892 | 21.7 | 13% | 6% | 90% | 44 KB | 24,084 (+7) |
@@ -272,12 +272,12 @@ _325 repos, last measured 2026-12-08. Sorted by code lines on the median day. Th
 | [fullsend-ai/fullsend](https://github.com/fullsend-ai/fullsend) | E F B | 1,293 | 2,284 | 10.4 | 24% | 8% | 79% | 402 KB | 193 (+0) |
 | [mindattic/MindAttic.Orchestrator](https://github.com/mindattic/MindAttic.Orchestrator) | E F C | 1,284 | 12,959 | 0.0 | 26% | 44% | 100% | 345 KB | 0 (+0) |
 | [stranske/Workflows](https://github.com/stranske/Workflows) | E F C | 1,244 | 4,758 | 35.0 | 52% | 9% | 100% | 394 KB | 1 (+0) |
-| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | E F B | 1,235 | 7,113 | 0.0 | 76% | 4% | 97% | 722 KB | 0 (+0) |
 | [curie-eng/curie](https://github.com/curie-eng/curie) | E F B | 1,210 | 22,785 | 14.2 | 57% | 4% | 88% | 860 KB | 54 (+0) |
 | [JacobStephens2/thirdshift](https://github.com/JacobStephens2/thirdshift) | E F B | 1,181 | 3,417 | 10.4 | 3% | 9% | 94% | 647 KB | 4 (+0) |
 | [wwind123/coding-review-agent-loop](https://github.com/wwind123/coding-review-agent-loop) | E F B | 1,158 | 2,895 | 3.2 | 0% | 0% | 100% | 561 KB | 12 (+0) |
 | [takecchi/alteroid](https://github.com/takecchi/alteroid) | E F A | 1,155 | 2,395 | 10.9 | 46% | 0% | 98% | 349 KB | 1 (+0) |
 | [orbi-build/orbi](https://github.com/orbi-build/orbi) | E F B | 1,143 | 2,654 | 6.5 | 84% | 0% | 99% | 104 KB | 264 (+0) |
+| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | E F B | 1,111 | 7,113 | 0.0 | 76% | 4% | 97% | 722 KB | 0 (+0) |
 | [cLazyZombie/aaa](https://github.com/cLazyZombie/aaa) | E F C | 1,093 | 2,213 | 0.0 | 30% | 0% | 83% | 143 KB | 0 (+0) |
 | [hcipengm/cogneva](https://github.com/hcipengm/cogneva) | E F D | 1,034 | 4,497 | 0.0 | 25% | 0% | 7% | 1,672 KB | 37 (+0) |
 | [dronrider/devkit](https://github.com/dronrider/devkit) | F F D | 936 | 44,023 | 0.1 | 0% | 0% | 0% | 1,319 KB | 0 (+0) |
@@ -315,6 +315,7 @@ _325 repos, last measured 2026-12-08. Sorted by code lines on the median day. Th
 | [timerloggedout-spec/termux-monorepo](https://github.com/timerloggedout-spec/termux-monorepo) | F F C | 49 | 267,783 | 8.5 | 0% | 0% | 82% | 378 KB | 3 (+0) |
 | [Egoushka/chargehand](https://github.com/Egoushka/chargehand) | F F A | 33 | 1,000 | 7.4 | 0% | 0% | 92% | 79 KB | 1 (+0) |
 | [Flip-Engineering/baton](https://github.com/Flip-Engineering/baton) | F F C | 33 | 2,658 | 1.5 | 0% | 0% | 88% | 348 KB | 1 (+0) |
+| [repairman29/chump](https://github.com/repairman29/chump) | F F E | 31 | 43,094 | 3.7 | 0% | 0% | 100% | 652 KB | 0 (+0) |
 | [gvergnaud/bise](https://github.com/gvergnaud/bise) | F F C | 31 | 205 | 0.0 | 0% | 0% | 77% | 1,175 KB | 56 (+0) |
 | [drmoisan/drm-copilot](https://github.com/drmoisan/drm-copilot) | F F B | 24 | 16,366 | 3.3 | 0% | 0% | 98% | 24 KB | 0 (+0) |
 | [MoonLadderStudios/MoonMind](https://github.com/MoonLadderStudios/MoonMind) | F F C | 19 | 2,486 | 8.0 | 65% | 0% | 60% | 1,277 KB | 13 (+0) |
@@ -360,7 +361,6 @@ _325 repos, last measured 2026-12-08. Sorted by code lines on the median day. Th
 | [beyond10x/conductor](https://github.com/beyond10x/conductor) | F F B | – | – | 4.3 | – | – | 100% | 1,536 KB | 0 (+0) |
 | [fontanierh/atelier](https://github.com/fontanierh/atelier) | F F D | – | – | 4.3 | 0% | 0% | 100% | 154 KB | 4 (+0) |
 | [sourabhJainR/AUREN](https://github.com/sourabhJainR/AUREN) | F F B | 0 | 200 | 4.1 | 0% | 0% | 100% | 360 KB | 1 (+0) |
-| [repairman29/chump](https://github.com/repairman29/chump) | F F E | 0 | 2,885 | 4.0 | 0% | 0% | 100% | 651 KB | 0 (+0) |
 | [PASAKON/Agents-Core](https://github.com/PASAKON/Agents-Core) | F F D | – | – | 3.9 | 0% | 0% | 0% | 206 KB | 0 (+0) |
 | [saymyname-app/agent-factory](https://github.com/saymyname-app/agent-factory) | F F C | 0 | 0 | 3.9 | 0% | 0% | 98% | 485 KB | 0 (+0) |
 | [noahdgrant/nightshift](https://github.com/noahdgrant/nightshift) | F F C | 0 | 2,122 | 3.8 | 0% | 0% | 99% | 64 KB | 1 (+0) |
