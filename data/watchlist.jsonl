@@ -322,6 +322,7 @@
 {"added": "2026-10-26", "gate": {"night_utilization": 0.775, "nights_covered": 7}, "gate_passed": "2026-10-26", "repo": "alexmiller63/AlexanderFerrariMiller.com", "source": "gharchive", "status": "active", "status_since": "2026-10-26"}
 {"added": "2026-10-13", "gate": {"night_utilization": 0.571, "nights_covered": 5}, "gate_passed": "2026-10-13", "repo": "AlexMoura2307/CM-ANDROID", "source": "gharchive", "status": "active", "status_since": "2026-10-13"}
 {"added": "2026-10-30", "gate": {"night_utilization": 0.462, "nights_covered": 5}, "gate_passed": "2026-10-30", "repo": "alexnodeland/lattice", "source": "gharchive", "status": "active", "status_since": "2026-10-30"}
+{"added": "2026-12-08", "gate": {"night_utilization": 0.629, "nights_covered": 7}, "gate_passed": "2026-12-08", "repo": "alexsergivan/kwant", "source": "source-list", "status": "active", "status_since": "2026-12-08"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.982, "nights_covered": 7}, "gate_passed": "2026-10-10", "repo": "alexshen0125-tech/foodmax-scm-purchasing-prototypes", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-21", "gate": {"night_utilization": 0.452, "nights_covered": 6}, "gate_passed": "2026-10-21", "repo": "alexwaumann/code-foundry", "source": "gharchive", "status": "active", "status_since": "2026-10-21"}
 {"added": "2026-11-25", "gate": {"night_utilization": 0.631, "nights_covered": 5}, "gate_passed": "2026-11-25", "repo": "alexykot/ccp", "source": "gharchive", "status": "active", "status_since": "2026-11-25"}
