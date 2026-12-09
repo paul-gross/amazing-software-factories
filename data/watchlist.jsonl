@@ -3962,7 +3962,7 @@
 {"added": "2026-10-10", "gate_passed": "seeded: known factory", "repo": "marcioapm/dude", "source": "manual", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-15", "gate": {"night_utilization": 0.512, "nights_covered": 5}, "gate_passed": "2026-10-15", "repo": "marciocar/onion-evolve", "source": "gharchive", "status": "active", "status_since": "2026-10-15"}
 {"added": "2026-10-16", "gate": {"night_utilization": 0.828, "nights_covered": 6}, "gate_passed": "2026-10-16", "repo": "marco-jardim/opencode-model-router", "source": "gharchive", "status": "active", "status_since": "2026-10-16"}
-{"added": "2026-10-10", "gate": {"night_utilization": 0.6, "nights_covered": 7}, "gate_passed": "2026-10-10", "repo": "marcogallotta/switchstand", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
+{"added": "2026-10-10", "gate": {"night_utilization": 0.6, "nights_covered": 7}, "gate_passed": "2026-10-10", "repo": "marcogallotta/switchstand", "source": "gharchive", "status": "dormant", "status_since": "2026-12-09"}
 {"added": "2026-10-28", "gate": {"night_utilization": 0.573, "nights_covered": 6}, "gate_passed": "2026-10-28", "repo": "Marcus100/grenmet", "source": "gharchive", "status": "active", "status_since": "2026-10-28"}
 {"added": "2026-10-27", "gate": {"night_utilization": 0.649, "nights_covered": 7}, "gate_passed": "2026-10-27", "repo": "marek-mraz-jc/Antares-NGSI-LD-Context-Broker", "source": "gharchive", "status": "active", "status_since": "2026-10-27"}
 {"added": "2026-10-15", "gate": {"night_utilization": 0.741, "nights_covered": 5}, "gate_passed": "2026-10-15", "repo": "marek-mraz-jc/joinedcontext-deployment", "source": "gharchive", "status": "active", "status_since": "2026-10-15"}
@@ -6705,7 +6705,7 @@
 {"added": "2026-10-18", "gate": {"night_utilization": 0.601, "nights_covered": 5}, "gate_passed": "2026-10-18", "repo": "vedranius/creative-workspace", "source": "gharchive", "status": "active", "status_since": "2026-10-18"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.5, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "vegetableleaf/ClashAI", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-28", "gate": {"night_utilization": 0.654, "nights_covered": 5}, "gate_passed": "2026-10-28", "repo": "VeigaPunk/mori-shokunin", "source": "gharchive", "status": "active", "status_since": "2026-10-28"}
-{"added": "2026-10-23", "gate": {"night_utilization": 0.673, "nights_covered": 7}, "gate_passed": "2026-10-23", "repo": "VeigaPunk/shokunin", "source": "gharchive", "status": "active", "status_since": "2026-10-23"}
+{"added": "2026-10-23", "gate": {"night_utilization": 0.673, "nights_covered": 7}, "gate_passed": "2026-10-23", "repo": "VeigaPunk/shokunin", "source": "gharchive", "status": "dormant", "status_since": "2026-12-09"}
 {"added": "2026-10-26", "gate": {"night_utilization": 0.556, "nights_covered": 5}, "gate_passed": "2026-10-26", "repo": "VeigaPunk/shokunin-reverse-engineering", "source": "gharchive", "status": "active", "status_since": "2026-10-26"}
 {"added": "2026-10-27", "gate": {"night_utilization": 0.448, "nights_covered": 5}, "gate_passed": "2026-10-27", "repo": "VeigaPunk/tameshi-shokunin", "source": "gharchive", "status": "active", "status_since": "2026-10-27"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.468, "nights_covered": 7}, "gate_passed": "2026-10-10", "repo": "Velliouras/StatMaker-Data", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
