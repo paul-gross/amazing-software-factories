@@ -134,6 +134,7 @@
 {"added": "2026-10-16", "gate": {"night_utilization": 0.663, "nights_covered": 5}, "gate_passed": "2026-10-16", "repo": "Ablation-Tool/ablation", "source": "gharchive", "status": "active", "status_since": "2026-10-16"}
 {"added": "2026-10-11", "gate": {"night_utilization": 0.448, "nights_covered": 5}, "gate_passed": "2026-10-11", "repo": "ablative-io/lys", "source": "gharchive", "status": "active", "status_since": "2026-10-11"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.635, "nights_covered": 7}, "gate_passed": "2026-10-10", "repo": "AbnerCruz/Ecosystem", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
+{"added": "2026-12-09", "gate": {"night_utilization": 0.736, "nights_covered": 7}, "gate_passed": "2026-12-09", "repo": "Abu3obida10/Madrid-Releases", "source": "gharchive", "status": "active", "status_since": "2026-12-09"}
 {"added": "2026-10-17", "gate": {"night_utilization": 0.414, "nights_covered": 6}, "gate_passed": "2026-10-17", "repo": "abubakarshahid16/Abubakar", "source": "gharchive", "status": "active", "status_since": "2026-10-17"}
 {"added": "2026-11-28", "gate": {"night_utilization": 0.493, "nights_covered": 5}, "gate_passed": "2026-11-28", "repo": "AbuDujana-School/student-absence-system", "source": "gharchive", "status": "active", "status_since": "2026-11-28"}
 {"added": "2026-10-27", "gate": {"night_utilization": 0.52, "nights_covered": 5}, "gate_passed": "2026-10-27", "repo": "AbuN64/abu-decomp-64", "source": "gharchive", "status": "active", "status_since": "2026-10-27"}
