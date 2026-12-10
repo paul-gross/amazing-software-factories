@@ -2455,6 +2455,7 @@
 {"added": "2026-10-10", "gate": {"night_utilization": 0.44, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "GLORIFIER7/GLORIFIER", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-16", "gate": {"night_utilization": 0.533, "nights_covered": 6}, "gate_passed": "2026-10-16", "repo": "glw907/cairn-cms", "source": "gharchive", "status": "active", "status_since": "2026-10-16"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.822, "nights_covered": 7}, "gate_passed": "2026-10-10", "repo": "glycerine/tlago", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
+{"added": "2026-12-10", "gate": {"night_utilization": 0.771, "nights_covered": 6}, "gate_passed": "2026-12-10", "repo": "gmanldn/smoothcast", "source": "gharchive", "status": "active", "status_since": "2026-12-10"}
 {"added": "2026-10-17", "gate": {"night_utilization": 0.435, "nights_covered": 6}, "gate_passed": "2026-10-17", "repo": "gmodrasa7-rgb/project-intersection-public", "source": "gharchive", "status": "active", "status_since": "2026-10-17"}
 {"added": "2026-10-14", "gate": {"night_utilization": 0.586, "nights_covered": 5}, "gate_passed": "2026-10-14", "repo": "GMpupilo2026/Pagina-Completa", "source": "gharchive", "status": "active", "status_since": "2026-10-14"}
 {"added": "2026-10-18", "gate": {"night_utilization": 0.741, "nights_covered": 5}, "gate_passed": "2026-10-18", "repo": "gnorium/web-components", "source": "gharchive", "status": "active", "status_since": "2026-10-18"}
@@ -2510,6 +2511,7 @@
 {"added": "2026-10-10", "gate": {"night_utilization": 0.424, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "grauzone-dev/sandboxed-agents", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-23", "gate": {"night_utilization": 0.636, "nights_covered": 5}, "gate_passed": "2026-10-23", "repo": "gravestench/dcss-go", "source": "gharchive", "status": "active", "status_since": "2026-10-23"}
 {"added": "2026-10-22", "gate": {"night_utilization": 0.583, "nights_covered": 5}, "gate_passed": "2026-10-22", "repo": "graviton94/todayletters", "source": "gharchive", "status": "active", "status_since": "2026-10-22"}
+{"added": "2026-12-10", "gate": {"night_utilization": 0.547, "nights_covered": 5}, "gate_passed": "2026-12-10", "repo": "greatkingguntur/KUSHIGRAND-POS", "source": "gharchive", "status": "active", "status_since": "2026-12-10"}
 {"added": "2026-11-23", "gate": {"night_utilization": 0.571, "nights_covered": 5}, "gate_passed": "2026-11-23", "repo": "greedisfaust/fowl-play-project", "source": "gharchive", "status": "active", "status_since": "2026-11-23"}
 {"added": "2026-11-01", "gate": {"night_utilization": 0.482, "nights_covered": 5}, "gate_passed": "2026-11-01", "repo": "Gregg856/vexorio", "source": "gharchive", "status": "active", "status_since": "2026-11-01"}
 {"added": "2026-10-12", "gate": {"night_utilization": 0.473, "nights_covered": 5}, "gate_passed": "2026-10-12", "repo": "Gregovate/MSB-Production-Database-Project", "source": "gharchive", "status": "active", "status_since": "2026-10-12"}
@@ -5118,6 +5120,7 @@
 {"added": "2026-10-10", "gate": {"night_utilization": 0.484, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "pragmaticalabs/pragmatica", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.571, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "PrakritR/PropLane", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-27", "gate": {"night_utilization": 0.648, "nights_covered": 7}, "gate_passed": "2026-10-27", "repo": "pranjalfrido/Unified_Dashboard_Frido", "source": "gharchive", "status": "active", "status_since": "2026-10-27"}
+{"added": "2026-12-10", "gate": {"night_utilization": 0.473, "nights_covered": 6}, "gate_passed": "2026-12-10", "repo": "prassanna-ravishankar/repowire", "source": "source-list", "status": "active", "status_since": "2026-12-10"}
 {"added": "2026-10-17", "gate": {"night_utilization": 0.554, "nights_covered": 6}, "gate_passed": "2026-10-17", "repo": "prateekm1007/rishi-terminal", "source": "gharchive", "status": "active", "status_since": "2026-10-17"}
 {"added": "2026-10-30", "gate": {"night_utilization": 0.675, "nights_covered": 5}, "gate_passed": "2026-10-30", "repo": "prawkonaraz100/adr-pytania-egzaminacyjne", "source": "gharchive", "status": "active", "status_since": "2026-10-30"}
 {"added": "2026-10-13", "gate": {"night_utilization": 0.828, "nights_covered": 5}, "gate_passed": "2026-10-13", "repo": "prayagi-store-and-services/-Battery-Sentinel-Pro-Netra", "source": "gharchive", "status": "active", "status_since": "2026-10-13"}
@@ -6931,6 +6934,7 @@
 {"added": "2026-10-23", "gate": {"night_utilization": 0.56, "nights_covered": 5}, "gate_passed": "2026-10-23", "repo": "wolfoofwolf/stockdesk", "source": "gharchive", "status": "active", "status_since": "2026-10-23"}
 {"added": "2026-10-20", "gate": {"night_utilization": 0.438, "nights_covered": 5}, "gate_passed": "2026-10-20", "repo": "wolvesdotink/owlat", "source": "gharchive", "status": "active", "status_since": "2026-10-20"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.442, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "wonji2/momcalendar", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
+{"added": "2026-12-10", "gate": {"night_utilization": 0.809, "nights_covered": 7}, "gate_passed": "2026-12-10", "repo": "woo36511-cpu/derma-match", "source": "gharchive", "status": "active", "status_since": "2026-12-10"}
 {"added": "2026-10-18", "gate": {"night_utilization": 0.485, "nights_covered": 5}, "gate_passed": "2026-10-18", "repo": "woodbeary/later-dog", "source": "gharchive", "status": "active", "status_since": "2026-10-18"}
 {"added": "2026-10-26", "gate": {"night_utilization": 0.71, "nights_covered": 7}, "gate_passed": "2026-10-26", "repo": "woodnaonly/zx279133-ponwrt-build", "source": "gharchive", "status": "active", "status_since": "2026-10-26"}
 {"added": "2026-10-14", "gate": {"night_utilization": 0.562, "nights_covered": 5}, "gate_passed": "2026-10-14", "repo": "woodruffw-bot/spite", "source": "gharchive", "status": "active", "status_since": "2026-10-14"}
