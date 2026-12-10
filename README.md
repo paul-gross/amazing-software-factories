@@ -235,7 +235,6 @@ _320 repos, last measured 2026-12-10. Sorted by code lines on the median day. Th
 | [joemooney/aida](https://github.com/joemooney/aida) | E C B | 2,696 | 10,118 | 29.2 | 87% | 5% | 98% | 627 KB | 8 (+0) |
 | [laceyenterprises/adversarial-review](https://github.com/laceyenterprises/adversarial-review) | E F B | 2,655 | 6,242 | 17.4 | 34% | 0% | 96% | 445 KB | 1 (+0) |
 | [l4ci/rota](https://github.com/l4ci/rota) | E F B | 2,622 | 3,590 | 28.5 | 46% | 0% | 100% | 66 KB | 4 (+0) |
-| [repairman29/chump](https://github.com/repairman29/chump) | E F E | 2,614 | 44,250 | 4.5 | 74% | 0% | 100% | 653 KB | 0 (+0) |
 | [knacklabs/symphony-forge](https://github.com/knacklabs/symphony-forge) | E F C | 2,609 | 7,048 | 16.6 | 34% | 53% | 55% | 540 KB | 12 (+0) |
 | [Johnprempeh2/gs-agentic-manager](https://github.com/Johnprempeh2/gs-agentic-manager) | E E B | 2,573 | 36,946 | 8.8 | 50% | 0% | 92% | 1,446 KB | 0 (+0) |
 | [andromarces/agent-loops](https://github.com/andromarces/agent-loops) | E F D | 2,403 | 2,791 | 7.6 | 57% | 0% | – | 85 KB | 3 (+0) |
@@ -250,6 +249,7 @@ _320 repos, last measured 2026-12-10. Sorted by code lines on the median day. Th
 | [volkb79-2/vbpub](https://github.com/volkb79-2/vbpub) | E F D | 2,063 | 6,748 | 0.0 | 76% | 0% | – | 1,263 KB | 0 (+0) |
 | [5throck/ai-workspace-standards](https://github.com/5throck/ai-workspace-standards) | E C C | 1,937 | 14,704 | 17.8 | 73% | 21% | 100% | 649 KB | 27 (+0) |
 | [medici-finance/assay](https://github.com/medici-finance/assay) | E E B | 1,928 | 7,535 | 35.6 | 59% | 0% | 91% | 238 KB | 7 (+0) |
+| [repairman29/chump](https://github.com/repairman29/chump) | E F E | 1,895 | 43,171 | 5.1 | 53% | 0% | 100% | 655 KB | 0 (+0) |
 | [thefrederiksen/devthrottle](https://github.com/thefrederiksen/devthrottle) | E F D | 1,789 | 33,186 | 23.4 | 56% | 6% | 50% | 3,082 KB | 110 (+0) |
 | [ArcavenAE/marvel](https://github.com/ArcavenAE/marvel) | E F B | 1,777 | 2,016 | 9.8 | 15% | 0% | 97% | 172 KB | 1 (+0) |
 | [G-Eskayo/marvin](https://github.com/G-Eskayo/marvin) | E F B | 1,769 | 2,366 | 5.8 | 7% | 0% | 98% | 117 KB | 3 (+0) |
@@ -279,7 +279,7 @@ _320 repos, last measured 2026-12-10. Sorted by code lines on the median day. Th
 | [JacobStephens2/thirdshift](https://github.com/JacobStephens2/thirdshift) | F F B | 931 | 3,270 | 10.6 | 6% | 10% | 95% | 648 KB | 5 (+0) |
 | [gbvraju/agk](https://github.com/gbvraju/agk) | F F A | 927 | 2,682 | 22.5 | 33% | 0% | 100% | 290 KB | 1 (+0) |
 | [orbi-build/orbi](https://github.com/orbi-build/orbi) | F F B | 911 | 1,355 | 6.5 | 47% | 0% | 100% | 104 KB | 266 (+1) |
-| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | F F B | 842 | 6,212 | 0.0 | 65% | 0% | 97% | 738 KB | 0 (+0) |
+| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | F F B | 842 | 6,212 | 0.0 | 65% | 0% | 97% | 739 KB | 0 (+0) |
 | [leshchenko1979/opencrabs-dev-factory](https://github.com/leshchenko1979/opencrabs-dev-factory) | F E D | 833 | 4,199 | 0.7 | 61% | 10% | – | 181 KB | 0 (+0) |
 | [chetwerikoff/orchestrator-pack](https://github.com/chetwerikoff/orchestrator-pack) | F F B | 807 | 1,656 | 2.2 | 7% | 0% | 100% | 731 KB | 1 (+0) |
 | [benmarte/talos](https://github.com/benmarte/talos) | F F B | 739 | 3,296 | 6.2 | 77% | 0% | 98% | 722 KB | 4 (+0) |
@@ -369,8 +369,8 @@ _320 repos, last measured 2026-12-10. Sorted by code lines on the median day. Th
 | [melvenac/Self-Improving-Agent](https://github.com/melvenac/Self-Improving-Agent) | F F B | 0 | 240 | 3.0 | 0% | 0% | 97% | 127 KB | 0 (+0) |
 | [raiki61/works-factory](https://github.com/raiki61/works-factory) | F F C | – | – | 3.0 | – | – | 100% | 180 KB | 1 (+0) |
 | [sinsan-develop/Anvil](https://github.com/sinsan-develop/Anvil) | F F D | – | – | 3.0 | – | – | – | 204 KB | 0 (+0) |
-| [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F B | 0 | 1 | 2.6 | 0% | 0% | 97% | 53 KB | 3 (+0) |
 | [Derek-X-Wang/wefty](https://github.com/Derek-X-Wang/wefty) | F F A | – | – | 2.6 | – | – | 100% | 269 KB | 0 (+0) |
+| [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F B | 0 | 50 | 2.4 | 0% | 0% | 97% | 53 KB | 3 (+0) |
 | [ElectricJack/agent-queue](https://github.com/ElectricJack/agent-queue) | F F B | – | – | 2.4 | – | – | 79% | 416 KB | 9 (+0) |
 | [asklokesh/loki-mode](https://github.com/asklokesh/loki-mode) | F F C | 0 | 798 | 2.2 | 0% | 0% | 97% | 1,456 KB | 1,131 (+1) |
 | [mssoka/gru-command](https://github.com/mssoka/gru-command) | F F B | 0 | 555 | 2.1 | 0% | 0% | 87% | 776 KB | 0 (+0) |
@@ -399,10 +399,10 @@ _320 repos, last measured 2026-12-10. Sorted by code lines on the median day. Th
 | [nexus-substrate/nexus-agents](https://github.com/nexus-substrate/nexus-agents) | F F A | 0 | 1,126 | 0.5 | 44% | 0% | 100% | 127 KB | 26 (+0) |
 | [ekayaprod/jules-agent-roster](https://github.com/ekayaprod/jules-agent-roster) | F F B | – | – | 0.4 | – | – | 95% | 66 KB | 4 (+0) |
 | [floor/teamcli](https://github.com/floor/teamcli) | F F B | 0 | 13 | 0.4 | 0% | 0% | 76% | 485 KB | 2 (+0) |
-| [ShipfoxHQ/shipfox](https://github.com/ShipfoxHQ/shipfox) | F F B | – | – | 0.4 | – | – | 89% | 489 KB | 90 (+0) |
+| [ShipfoxHQ/shipfox](https://github.com/ShipfoxHQ/shipfox) | F F B | – | – | 0.4 | – | – | 89% | 489 KB | 92 (+2) |
 | [rafarc21/fleetflare](https://github.com/rafarc21/fleetflare) | F F B | 0 | 0 | 0.3 | – | – | 91% | 504 KB | 0 (+0) |
 | [frontiermaxxing/Nitely](https://github.com/frontiermaxxing/Nitely) | F F E | – | – | 0.2 | – | – | 75% | 336 KB | 1 (+0) |
-| [ottojung/viche](https://github.com/ottojung/viche) | F D D | 0 | 0 | 0.2 | 65% | 14% | 27% | 66 KB | 0 (+0) |
+| [ottojung/viche](https://github.com/ottojung/viche) | F D D | 0 | 0 | 0.2 | 67% | 13% | 27% | 66 KB | 0 (+0) |
 | [shep-pm/shep-kelpie](https://github.com/shep-pm/shep-kelpie) | F F C | – | – | 0.2 | – | – | 100% | 42 KB | 0 (+0) |
 | [alfianisnan26/claudepilot](https://github.com/alfianisnan26/claudepilot) | F F C | – | – | 0.1 | – | – | 100% | 472 KB | 0 (+0) |
 | [bajoicheg/g-cdc](https://github.com/bajoicheg/g-cdc) | F F D | – | – | 0.1 | – | – | 20% | 154 KB | 0 (+0) |
