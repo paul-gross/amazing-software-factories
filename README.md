@@ -139,17 +139,17 @@ _320 repos, last measured 2026-12-12. Sorted by code lines on the median day. Th
 | [constellation-works/orbit](https://github.com/constellation-works/orbit) | C E A | 19,300 | 34,144 | 165 | 52% | 0% | 100% | 333 KB | 24 (+0) |
 | [TheCrimsonKing92/mcg-agent-orchestrator](https://github.com/TheCrimsonKing92/mcg-agent-orchestrator) | C B D | 18,738 | 19,738 | 0.0 | 84% | 37% | – | 203 KB | 0 (+0) |
 | [rimio-ai/rimz](https://github.com/rimio-ai/rimz) | C E C | 17,919 | 26,259 | 20.4 | 79% | 17% | 100% | 566 KB | 39 (+0) |
-| [yotamleo-org/Himmel](https://github.com/yotamleo-org/Himmel) | C E C | 17,459 | 25,552 | 0.0 | 69% | 17% | 100% | 372 KB | 15 (+0) |
+| [yotamleo-org/Himmel](https://github.com/yotamleo-org/Himmel) | C D C | 16,446 | 26,956 | 16.6 | 64% | 17% | 100% | 372 KB | 15 (+0) |
 | [xianxu/ariadne](https://github.com/xianxu/ariadne) | C B D | 16,324 | 43,706 | 0.0 | 86% | 66% | – | 102 KB | 0 (+0) |
 | [Richards-LLC/cassy](https://github.com/Richards-LLC/cassy) | C E C | 15,819 | 24,901 | 9.7 | 49% | 38% | 98% | 2,284 KB | 0 (+0) |
 | [preloop/preloop](https://github.com/preloop/preloop) | C F B | 15,373 | 28,496 | 17.8 | 20% | 30% | 97% | 604 KB | 107 (-1) |
 | [vtmocanu/uzi](https://github.com/vtmocanu/uzi) | C F B | 15,253 | 23,503 | 17.5 | 29% | 25% | 98% | 2,218 KB | 159 (+1) |
 | [devbasex/ai-plugins](https://github.com/devbasex/ai-plugins) | C C B | 15,220 | 38,088 | 44.7 | 73% | 5% | 100% | 617 KB | 1 (+0) |
 | [intellibitz/susi](https://github.com/intellibitz/susi) | C E C | 14,808 | 62,016 | 30.6 | 45% | 12% | 62% | 65 KB | 3 (+0) |
-| [gustavomhss/hugr-orchestra](https://github.com/gustavomhss/hugr-orchestra) | C F B | 14,780 | 238,260 | 17.8 | 13% | 18% | 91% | 187 KB | 0 (+0) |
 | [atomantic/PortOS](https://github.com/atomantic/PortOS) | C F B | 14,700 | 25,965 | 130 | 12% | 10% | 97% | 147 KB | 79 (+0) |
 | [digitaldrywood/detent](https://github.com/digitaldrywood/detent) | C F D | 14,494 | 17,166 | 1.5 | 33% | 41% | 25% | 278 KB | 20 (+0) |
 | [Kangentic/kangentic](https://github.com/Kangentic/kangentic) | C F B | 14,135 | 27,065 | 11.7 | 18% | 26% | 97% | 606 KB | 165 (+1) |
+| [gustavomhss/hugr-orchestra](https://github.com/gustavomhss/hugr-orchestra) | C F B | 13,504 | 223,806 | 14.6 | 12% | 19% | 95% | 190 KB | 0 (+0) |
 | [fmogensen/ASF](https://github.com/fmogensen/ASF) | C E C | 13,417 | 35,815 | 55.1 | 44% | 17% | 98% | 325 KB | 3 (+0) |
 | [dimipaun/fugaro](https://github.com/dimipaun/fugaro) | C E A | 13,394 | 19,778 | 92.0 | 46% | 41% | 90% | 430 KB | 0 (+0) |
 | [coleam00/Archon](https://github.com/coleam00/Archon) | C E A | 13,308 | 20,984 | 31.8 | 57% | 11% | 95% | 46 KB | 24,098 (+5) |
@@ -184,7 +184,7 @@ _320 repos, last measured 2026-12-12. Sorted by code lines on the median day. Th
 | [yeetsoft/hatch](https://github.com/yeetsoft/hatch) | D F B | 6,977 | 30,828 | 27.2 | 42% | 0% | 95% | 437 KB | 1 (+0) |
 | [8007342/tillandsias](https://github.com/8007342/tillandsias) | D C E | 6,968 | 14,294 | 36.8 | 74% | 0% | 76% | 1,889 KB | 6 (+0) |
 | [tdduydev/xdev-hive](https://github.com/tdduydev/xdev-hive) | D F B | 6,903 | 84,844 | 21.0 | 1% | 0% | 84% | 213 KB | 0 (+0) |
-| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | D F B | 6,721 | 11,682 | 0.0 | 73% | 0% | 97% | 740 KB | 0 (+0) |
+| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | D F B | 6,778 | 11,778 | 0.0 | 75% | 0% | 97% | 740 KB | 0 (+0) |
 | [vantt/forgent](https://github.com/vantt/forgent) | D D D | 6,623 | 22,841 | 0.1 | 66% | 21% | 23% | 262 KB | 0 (+0) |
 | [swarmgraph/yoyodyne](https://github.com/swarmgraph/yoyodyne) | D F B | 6,585 | 17,694 | 87.4 | 33% | 0% | 100% | 687 KB | 1 (+0) |
 | [craigoley/remudero](https://github.com/craigoley/remudero) | D C C | 6,535 | 13,980 | 108 | 80% | 55% | 100% | 5,251 KB | 0 (+0) |
@@ -279,7 +279,6 @@ _320 repos, last measured 2026-12-12. Sorted by code lines on the median day. Th
 | [alexwaumann/code-foundry](https://github.com/alexwaumann/code-foundry) | F F A | 647 | 12,246 | 11.2 | 16% | 0% | 86% | 344 KB | 0 (+0) |
 | [JacobStephens2/thirdshift](https://github.com/JacobStephens2/thirdshift) | F F B | 629 | 1,519 | 8.0 | 6% | 20% | 95% | 649 KB | 5 (+0) |
 | [rjwalters/loom](https://github.com/rjwalters/loom) | F F C | 593 | 1,815 | 23.7 | 48% | 0% | 99% | 705 KB | 13 (+0) |
-| [popcre/ai-devops](https://github.com/popcre/ai-devops) | F F B | 563 | 2,449 | 15.8 | 29% | 15% | 100% | 126 KB | 0 (+0) |
 | [G-ACE-inc/server-core](https://github.com/G-ACE-inc/server-core) | F F C | 549 | 12,456 | 3.0 | 28% | 0% | 100% | 52 KB | 0 (+0) |
 | [gilcambe/nexia](https://github.com/gilcambe/nexia) | F F C | 512 | 921 | 15.8 | 0% | 0% | 79% | 512 KB | 0 (+0) |
 | [vilmire/adhdev](https://github.com/vilmire/adhdev) | F F C | 499 | 5,717 | 0.0 | 15% | 0% | 57% | 158 KB | 128 (+0) |
@@ -289,8 +288,9 @@ _320 repos, last measured 2026-12-12. Sorted by code lines on the median day. Th
 | [R4yHarris/github-agent-roster](https://github.com/R4yHarris/github-agent-roster) | F F D | 369 | 621 | 0.9 | 16% | 0% | – | 713 KB | 1 (+0) |
 | [quadseven/loom](https://github.com/quadseven/loom) | F F C | 363 | 880 | 15.1 | 44% | 0% | 100% | 1,066 KB | 0 (+0) |
 | [newsdayads/tigeriq-ai-lab](https://github.com/newsdayads/tigeriq-ai-lab) | F F C | 357 | 595 | 7.7 | 18% | 0% | 99% | 578 KB | 2 (+0) |
+| [popcre/ai-devops](https://github.com/popcre/ai-devops) | F F B | 354 | 1,754 | 16.1 | 38% | 25% | 100% | 126 KB | 0 (+0) |
 | [leshchenko1979/opencrabs-dev-factory](https://github.com/leshchenko1979/opencrabs-dev-factory) | F F D | 346 | 1,868 | 0.7 | 44% | 0% | – | 181 KB | 0 (+0) |
-| [dronrider/devkit](https://github.com/dronrider/devkit) | F F D | 296 | 46,552 | 0.1 | 0% | 0% | 0% | 1,319 KB | 0 (+0) |
+| [dronrider/devkit](https://github.com/dronrider/devkit) | F F D | 296 | 34,320 | 0.1 | 0% | 0% | 0% | 1,319 KB | 0 (+0) |
 | [ptr727/ProjectTemplate](https://github.com/ptr727/ProjectTemplate) | F F B | 275 | 736 | 12.1 | 22% | 0% | 98% | 125 KB | 1 (+0) |
 | [curie-eng/curie](https://github.com/curie-eng/curie) | F F B | 273 | 20,601 | 13.6 | 67% | 6% | 94% | 860 KB | 54 (+0) |
 | [serious-alchemy/arbiter](https://github.com/serious-alchemy/arbiter) | F F B | 244 | 895 | 9.4 | 0% | 0% | 90% | 459 KB | 0 (+0) |
