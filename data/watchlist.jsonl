@@ -1542,6 +1542,7 @@
 {"added": "2026-11-30", "gate": {"night_utilization": 0.546, "nights_covered": 5}, "gate_passed": "2026-11-30", "repo": "delinoio/mono", "source": "gharchive", "status": "active", "status_since": "2026-11-30"}
 {"added": "2026-10-11", "gate": {"night_utilization": 0.544, "nights_covered": 5}, "gate_passed": "2026-10-11", "repo": "delmacy/system-builder", "source": "gharchive", "status": "active", "status_since": "2026-10-11"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.842, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "deltahdl/deltahdl", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
+{"added": "2026-12-12", "gate": {"night_utilization": 0.766, "nights_covered": 6}, "gate_passed": "2026-12-12", "repo": "delwaqtyapp/delwaqty", "source": "gharchive", "status": "active", "status_since": "2026-12-12"}
 {"added": "2026-10-11", "gate": {"night_utilization": 0.413, "nights_covered": 6}, "gate_passed": "2026-10-11", "repo": "DemianLi/nexus-agent", "source": "gharchive", "status": "active", "status_since": "2026-10-11"}
 {"added": "2026-10-24", "gate": {"night_utilization": 0.564, "nights_covered": 6}, "gate_passed": "2026-10-24", "repo": "Demro-Labs/fractal-pokedex-ordinal-ledger", "source": "gharchive", "status": "active", "status_since": "2026-10-24"}
 {"added": "2026-10-15", "gate": {"night_utilization": 0.486, "nights_covered": 6}, "gate_passed": "2026-10-15", "repo": "den-run-ai/pystachy", "source": "gharchive", "status": "active", "status_since": "2026-10-15"}
@@ -1746,6 +1747,7 @@
 {"added": "2026-10-30", "gate": {"night_utilization": 0.75, "nights_covered": 5}, "gate_passed": "2026-10-30", "repo": "doodla/athena", "source": "gharchive", "status": "active", "status_since": "2026-10-30"}
 {"added": "2026-11-24", "gate": {"night_utilization": 0.746, "nights_covered": 7}, "gate_passed": "2026-11-24", "repo": "DoofWizard/Shadowrun-3E-Preservation-Project", "source": "gharchive", "status": "active", "status_since": "2026-11-24"}
 {"added": "2026-10-13", "gate": {"night_utilization": 0.627, "nights_covered": 5}, "gate_passed": "2026-10-13", "repo": "dootan2020/ai-radar", "source": "gharchive", "status": "active", "status_since": "2026-10-13"}
+{"added": "2026-12-12", "gate": {"night_utilization": 0.634, "nights_covered": 7}, "gate_passed": "2026-12-12", "repo": "Dopa-gaki/.github.io", "source": "gharchive", "status": "active", "status_since": "2026-12-12"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.593, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "doppler-dsp/doppler", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.745, "nights_covered": 7}, "gate_passed": "2026-10-10", "repo": "dork-labs/dorkos", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-31", "gate": {"night_utilization": 0.82, "nights_covered": 6}, "gate_passed": "2026-10-31", "repo": "DOS/Ludy", "source": "gharchive", "status": "active", "status_since": "2026-10-31"}
@@ -7041,6 +7043,7 @@
 {"added": "2026-10-13", "gate": {"night_utilization": 0.419, "nights_covered": 6}, "gate_passed": "2026-10-13", "repo": "yacinenettour-cyber/pins-clarte", "source": "gharchive", "status": "active", "status_since": "2026-10-13"}
 {"added": "2026-11-27", "gate": {"night_utilization": 0.859, "nights_covered": 5}, "gate_passed": "2026-11-27", "repo": "yack-order/library", "source": "gharchive", "status": "active", "status_since": "2026-11-27"}
 {"added": "2026-11-23", "gate": {"night_utilization": 0.418, "nights_covered": 6}, "gate_passed": "2026-11-23", "repo": "yacp-dev/ports", "source": "gharchive", "status": "active", "status_since": "2026-11-23"}
+{"added": "2026-12-12", "gate": {"night_utilization": 0.656, "nights_covered": 7}, "gate_passed": "2026-12-12", "repo": "yagihash/rivus-bench", "source": "gharchive", "status": "active", "status_since": "2026-12-12"}
 {"added": "2026-10-15", "gate": {"night_utilization": 0.451, "nights_covered": 5}, "gate_passed": "2026-10-15", "repo": "yairul10/Mundo-abierto-", "source": "gharchive", "status": "active", "status_since": "2026-10-15"}
 {"added": "2026-10-13", "gate": {"night_utilization": 0.492, "nights_covered": 6}, "gate_passed": "2026-10-13", "repo": "yak-sh/yak", "source": "gharchive", "status": "active", "status_since": "2026-10-13"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.798, "nights_covered": 7}, "gate_passed": "2026-10-10", "repo": "yalabdullmohsen/SSUNNAH", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
