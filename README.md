@@ -183,8 +183,8 @@ _320 repos, last measured 2026-12-12. Sorted by code lines on the median day. Th
 | [CartagoGit/DelendAI](https://github.com/CartagoGit/DelendAI) | D C A | 6,986 | 12,743 | 61.0 | 74% | 0% | 100% | 59 KB | 1 (+0) |
 | [yeetsoft/hatch](https://github.com/yeetsoft/hatch) | D F B | 6,977 | 30,828 | 27.2 | 42% | 0% | 95% | 437 KB | 1 (+0) |
 | [8007342/tillandsias](https://github.com/8007342/tillandsias) | D C E | 6,968 | 14,294 | 36.8 | 74% | 0% | 76% | 1,889 KB | 6 (+0) |
+| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | D F B | 6,962 | 12,409 | 0.0 | 85% | 0% | 97% | 740 KB | 0 (+0) |
 | [tdduydev/xdev-hive](https://github.com/tdduydev/xdev-hive) | D F B | 6,903 | 84,844 | 21.0 | 1% | 0% | 84% | 213 KB | 0 (+0) |
-| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | D F B | 6,778 | 12,097 | 0.0 | 81% | 0% | 97% | 740 KB | 0 (+0) |
 | [vantt/forgent](https://github.com/vantt/forgent) | D D D | 6,623 | 22,841 | 0.1 | 66% | 21% | 23% | 262 KB | 0 (+0) |
 | [swarmgraph/yoyodyne](https://github.com/swarmgraph/yoyodyne) | D F B | 6,585 | 17,694 | 87.4 | 33% | 0% | 100% | 687 KB | 1 (+0) |
 | [craigoley/remudero](https://github.com/craigoley/remudero) | D C C | 6,535 | 13,980 | 108 | 80% | 55% | 100% | 5,251 KB | 0 (+0) |
@@ -224,6 +224,7 @@ _320 repos, last measured 2026-12-12. Sorted by code lines on the median day. Th
 | [dmlguq456/hearting](https://github.com/dmlguq456/hearting) | E F C | 3,296 | 4,255 | 23.0 | 6% | 0% | 100% | 551 KB | 10 (+0) |
 | [benmarte/talos](https://github.com/benmarte/talos) | E F B | 3,295 | 4,359 | 6.3 | 62% | 0% | 98% | 723 KB | 4 (+0) |
 | [yukimemi/magi](https://github.com/yukimemi/magi) | E F C | 3,104 | 3,515 | 9.2 | 48% | 17% | 93% | 1,113 KB | 2 (+0) |
+| [repairman29/chump](https://github.com/repairman29/chump) | E F E | 3,080 | 46,276 | 6.7 | 50% | 0% | 88% | 655 KB | 0 (+0) |
 | [henningfutrell/hopper](https://github.com/henningfutrell/hopper) | E F D | 3,072 | 9,244 | 10.8 | 72% | 0% | 28% | 143 KB | 1 (+0) |
 | [upyoke/yoke](https://github.com/upyoke/yoke) | E F B | 3,013 | 3,386 | 29.9 | 37% | 0% | 100% | 605 KB | 0 (+0) |
 | [ShiroDoromoto/amenbo](https://github.com/ShiroDoromoto/amenbo) | E F C | 2,993 | 4,818 | 10.5 | 48% | 19% | 97% | 1,018 KB | 3 (+0) |
@@ -237,7 +238,6 @@ _320 repos, last measured 2026-12-12. Sorted by code lines on the median day. Th
 | [JKershaw/LinearViewer](https://github.com/JKershaw/LinearViewer) | E F B | 2,710 | 12,311 | 9.6 | 26% | 0% | 100% | 1,182 KB | 2 (+0) |
 | [Sfaiug/agentkit](https://github.com/Sfaiug/agentkit) | E F D | 2,679 | 4,416 | 58.6 | 63% | 0% | – | 572 KB | 3 (+0) |
 | [l4ci/rota](https://github.com/l4ci/rota) | E F B | 2,622 | 4,073 | 27.4 | 52% | 0% | 98% | 68 KB | 4 (+0) |
-| [repairman29/chump](https://github.com/repairman29/chump) | E F E | 2,614 | 43,742 | 5.6 | 68% | 0% | 99% | 655 KB | 0 (+0) |
 | [knacklabs/symphony-forge](https://github.com/knacklabs/symphony-forge) | E F C | 2,609 | 7,048 | 16.6 | 34% | 53% | 55% | 540 KB | 12 (+0) |
 | [griffinwork40/agent-afk](https://github.com/griffinwork40/agent-afk) | E F A | 2,588 | 3,482 | 18.2 | 0% | 12% | 95% | 67 KB | 68 (+0) |
 | [paul-gross/blizzard](https://github.com/paul-gross/blizzard) | E F B | 2,570 | 30,100 | 12.3 | 72% | 0% | 85% | 156 KB | 7 (+0) |
@@ -367,7 +367,7 @@ _320 repos, last measured 2026-12-12. Sorted by code lines on the median day. Th
 | [ElectricJack/agent-queue](https://github.com/ElectricJack/agent-queue) | F F B | – | – | 2.4 | – | – | 79% | 416 KB | 9 (+0) |
 | [melvenac/Self-Improving-Agent](https://github.com/melvenac/Self-Improving-Agent) | F F B | 0 | 230 | 2.4 | 0% | 0% | 98% | 127 KB | 0 (+0) |
 | [cbusillo/codex-skills](https://github.com/cbusillo/codex-skills) | F F C | 0 | 17 | 2.3 | 0% | 0% | 100% | 598 KB | 5 (+0) |
-| [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F B | 0 | 49 | 2.2 | 0% | 0% | 97% | 55 KB | 4 (+1) |
+| [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F B | 0 | 49 | 2.2 | 0% | 0% | 98% | 56 KB | 4 (+0) |
 | [mssoka/gru-command](https://github.com/mssoka/gru-command) | F F B | 0 | 438 | 2.1 | 0% | 0% | 88% | 801 KB | 0 (+0) |
 | [Derek-X-Wang/wefty](https://github.com/Derek-X-Wang/wefty) | F F A | – | – | 2.0 | – | – | 100% | 269 KB | 0 (+0) |
 | [aphrollo/aphrollo-tools](https://github.com/aphrollo/aphrollo-tools) | F F A | – | – | 1.9 | – | – | 98% | 149 KB | 0 (+0) |
@@ -395,8 +395,8 @@ _320 repos, last measured 2026-12-12. Sorted by code lines on the median day. Th
 | [zach-source/claude-factory](https://github.com/zach-source/claude-factory) | F F B | – | – | 0.6 | – | – | 99% | 703 KB | 4 (+0) |
 | [bwsalmon/silo](https://github.com/bwsalmon/silo) | F F A | 0 | 0 | 0.5 | – | – | 100% | 28 KB | 0 (+0) |
 | [floor/teamcli](https://github.com/floor/teamcli) | F F B | 0 | 13 | 0.4 | 0% | 0% | 76% | 485 KB | 2 (+0) |
-| [ShipfoxHQ/shipfox](https://github.com/ShipfoxHQ/shipfox) | F F B | – | – | 0.4 | – | – | 89% | 489 KB | 92 (+0) |
 | [rafarc21/fleetflare](https://github.com/rafarc21/fleetflare) | F F B | 0 | 0 | 0.3 | 0% | 0% | 91% | 504 KB | 0 (+0) |
+| [ShipfoxHQ/shipfox](https://github.com/ShipfoxHQ/shipfox) | F F B | – | – | 0.3 | – | – | 89% | 489 KB | 92 (+0) |
 | [ottojung/viche](https://github.com/ottojung/viche) | F F D | 0 | 9,347 | 0.2 | 0% | 0% | 27% | 66 KB | 0 (+0) |
 | [alfianisnan26/claudepilot](https://github.com/alfianisnan26/claudepilot) | F F C | – | – | 0.1 | – | – | 100% | 472 KB | 0 (+0) |
 | [bajoicheg/g-cdc](https://github.com/bajoicheg/g-cdc) | F F D | – | – | 0.1 | – | – | 20% | 154 KB | 0 (+0) |
