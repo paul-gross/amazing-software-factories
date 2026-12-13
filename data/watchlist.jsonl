@@ -4825,6 +4825,7 @@
 {"added": "2026-10-10", "gate": {"night_utilization": 0.852, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "opensro-dev/opensro", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-11-24", "gate": {"night_utilization": 0.779, "nights_covered": 5}, "gate_passed": "2026-11-24", "repo": "OpenTodoApp/OpenTodo", "source": "gharchive", "status": "active", "status_since": "2026-11-24"}
 {"added": "2026-10-19", "gate": {"night_utilization": 0.728, "nights_covered": 5}, "gate_passed": "2026-10-19", "repo": "openwebide/openwebide", "source": "gharchive", "status": "active", "status_since": "2026-10-19"}
+{"added": "2026-12-13", "gate": {"night_utilization": 0.468, "nights_covered": 6}, "gate_passed": "2026-12-13", "repo": "openwizdev/OpenWiz", "source": "source-list", "status": "active", "status_since": "2026-12-13"}
 {"added": "2026-11-24", "gate": {"night_utilization": 0.569, "nights_covered": 5}, "gate_passed": "2026-11-24", "repo": "openwizdev/WizSkills", "source": "gharchive", "status": "active", "status_since": "2026-11-24"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.625, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "openwong2kim/wmux", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-27", "gate": {"night_utilization": 0.637, "nights_covered": 7}, "gate_passed": "2026-10-27", "repo": "operation-nexus/operation-nexus", "source": "gharchive", "status": "active", "status_since": "2026-10-27"}
