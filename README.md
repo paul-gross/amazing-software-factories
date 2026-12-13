@@ -218,14 +218,13 @@ _318 repos, last measured 2026-12-13. Sorted by code lines on the median day. Th
 | [benmarte/talos](https://github.com/benmarte/talos) | E E B | 4,167 | 5,137 | 6.7 | 59% | 0% | 98% | 727 KB | 4 (+0) |
 | [MoonLadderStudios/MoonMind](https://github.com/MoonLadderStudios/MoonMind) | E F C | 4,157 | 5,825 | 7.5 | 41% | 0% | 61% | 1,272 KB | 13 (+0) |
 | [dmlguq456/hearting](https://github.com/dmlguq456/hearting) | E F C | 3,989 | 5,259 | 23.0 | 4% | 0% | 100% | 552 KB | 10 (+0) |
-| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | E F B | 3,845 | 10,393 | 0.0 | 78% | 0% | 97% | 747 KB | 0 (+0) |
 | [Sfaiug/agentkit](https://github.com/Sfaiug/agentkit) | E E D | 3,797 | 5,358 | 59.1 | 75% | 0% | – | 578 KB | 3 (+0) |
 | [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | E E B | 3,757 | 12,224 | 53.2 | 40% | 0% | 79% | 1,500 KB | 71,499 (+16) |
 | [daintreehq/daintree](https://github.com/daintreehq/daintree) | E F A | 3,515 | 10,307 | 27.5 | 32% | 0% | 96% | 430 KB | 92 (+1) |
 | [perfectuser21/cecelia](https://github.com/perfectuser21/cecelia) | E F B | 3,443 | 4,247 | 11.0 | 15% | 0% | 90% | 151 KB | 0 (+0) |
-| [repairman29/chump](https://github.com/repairman29/chump) | E F E | 3,080 | 46,276 | 6.7 | 50% | 0% | 88% | 655 KB | 0 (+0) |
 | [jordansmall/spindrift](https://github.com/jordansmall/spindrift) | E F B | 3,074 | 6,782 | 19.8 | 17% | 6% | 78% | 101 KB | 5 (+0) |
 | [upyoke/yoke](https://github.com/upyoke/yoke) | E F B | 3,013 | 3,386 | 29.8 | 37% | 0% | 100% | 605 KB | 0 (+0) |
+| [repairman29/chump](https://github.com/repairman29/chump) | E E E | 2,938 | 46,185 | 7.3 | 58% | 0% | 94% | 662 KB | 0 (+0) |
 | [platypeeps/sd-ai-command-pack](https://github.com/platypeeps/sd-ai-command-pack) | E E C | 2,935 | 3,350 | 14.1 | 59% | 41% | 100% | 252 KB | 1 (+0) |
 | [scbrown/shantytown](https://github.com/scbrown/shantytown) | E F B | 2,866 | 3,948 | 8.9 | 72% | 0% | 100% | 716 KB | 0 (+0) |
 | [ShiroDoromoto/amenbo](https://github.com/ShiroDoromoto/amenbo) | E F C | 2,821 | 4,184 | 10.2 | 44% | 22% | 97% | 1,018 KB | 3 (+0) |
@@ -247,6 +246,7 @@ _318 repos, last measured 2026-12-13. Sorted by code lines on the median day. Th
 | [kuhlman-labs/fishhawk](https://github.com/kuhlman-labs/fishhawk) | E F B | 2,225 | 7,870 | 9.6 | 0% | 0% | 99% | 801 KB | 9 (+0) |
 | [teststuffstash/homelab](https://github.com/teststuffstash/homelab) | E F C | 2,036 | 3,618 | 23.5 | 32% | 10% | 95% | 610 KB | 0 (+0) |
 | [andromarces/agent-loops](https://github.com/andromarces/agent-loops) | E F D | 1,920 | 4,523 | 6.6 | 53% | 0% | – | 85 KB | 3 (+0) |
+| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | E F B | 1,906 | 10,354 | 0.0 | 78% | 0% | 97% | 747 KB | 0 (+0) |
 | [BlueTeam-OU/agent-fabric](https://github.com/BlueTeam-OU/agent-fabric) | E E C | 1,843 | 6,390 | 10.0 | 54% | 54% | 97% | 197 KB | 1 (+0) |
 | [Simon-McIntosh/reckon](https://github.com/Simon-McIntosh/reckon) | E E D | 1,842 | 14,359 | 0.0 | 75% | 0% | 0% | 3,286 KB | 0 (+0) |
 | [thefrederiksen/devthrottle](https://github.com/thefrederiksen/devthrottle) | E F D | 1,789 | 33,186 | 23.4 | 56% | 6% | 50% | 3,082 KB | 110 (+0) |
@@ -358,6 +358,7 @@ _318 repos, last measured 2026-12-13. Sorted by code lines on the median day. Th
 | [sourabhJainR/AUREN](https://github.com/sourabhJainR/AUREN) | F F B | 0 | 1 | 2.9 | 0% | 0% | 100% | 360 KB | 1 (+0) |
 | [mickeyyaya/evolve-loop](https://github.com/mickeyyaya/evolve-loop) | F F B | – | – | 2.8 | 29% | 10% | 78% | 86 KB | 8 (+0) |
 | [wwind123/coding-review-agent-loop](https://github.com/wwind123/coding-review-agent-loop) | F F B | 0 | 817 | 2.8 | 0% | 0% | 100% | 563 KB | 13 (+0) |
+| [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F B | 0 | 680 | 2.7 | 0% | 0% | 98% | 56 KB | 5 (+1) |
 | [sidorenkoalex/artel](https://github.com/sidorenkoalex/artel) | F F B | 0 | 2,418 | 2.7 | 56% | 0% | 98% | 394 KB | 0 (+0) |
 | [beyond10x/conductor](https://github.com/beyond10x/conductor) | F F B | – | – | 2.5 | – | – | 100% | 1,536 KB | 0 (+0) |
 | [melvenac/Self-Improving-Agent](https://github.com/melvenac/Self-Improving-Agent) | F F B | 0 | 320 | 2.5 | 0% | 0% | 98% | 127 KB | 0 (+0) |
@@ -366,7 +367,6 @@ _318 repos, last measured 2026-12-13. Sorted by code lines on the median day. Th
 | [ElectricJack/agent-queue](https://github.com/ElectricJack/agent-queue) | F F B | – | – | 2.4 | – | – | 79% | 416 KB | 9 (+0) |
 | [minhtri2710/munsu](https://github.com/minhtri2710/munsu) | F F D | 0 | 236 | 2.4 | 0% | 0% | 0% | 55 KB | 1 (+0) |
 | [AutoDevJapan/cc-pc-tools-rs](https://github.com/AutoDevJapan/cc-pc-tools-rs) | F F A | – | – | 2.3 | – | – | 98% | 370 KB | 0 (+0) |
-| [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F B | 0 | 49 | 2.2 | 0% | 0% | 98% | 56 KB | 4 (+0) |
 | [saymyname-app/agent-factory](https://github.com/saymyname-app/agent-factory) | F F C | – | – | 2.2 | – | – | 98% | 485 KB | 0 (+0) |
 | [mssoka/gru-command](https://github.com/mssoka/gru-command) | F F B | 0 | 679 | 2.1 | 0% | 0% | 88% | 801 KB | 0 (+0) |
 | [aphrollo/aphrollo-tools](https://github.com/aphrollo/aphrollo-tools) | F F A | – | – | 1.9 | – | – | 98% | 149 KB | 0 (+0) |
@@ -396,11 +396,11 @@ _318 repos, last measured 2026-12-13. Sorted by code lines on the median day. Th
 | [myungjoo/HIL-Claw](https://github.com/myungjoo/HIL-Claw) | F F B | 0 | 564 | 0.5 | 0% | 0% | 100% | 101 KB | 0 (+0) |
 | [floor/teamcli](https://github.com/floor/teamcli) | F F B | 0 | 13 | 0.4 | 0% | 0% | 76% | 485 KB | 2 (+0) |
 | [rafarc21/fleetflare](https://github.com/rafarc21/fleetflare) | F F B | 0 | 0 | 0.3 | 0% | 0% | 91% | 504 KB | 0 (+0) |
-| [ShipfoxHQ/shipfox](https://github.com/ShipfoxHQ/shipfox) | F F B | – | – | 0.3 | – | – | 89% | 489 KB | 92 (+0) |
 | [ottojung/viche](https://github.com/ottojung/viche) | F F D | 0 | 9,347 | 0.2 | 0% | 0% | 27% | 66 KB | 0 (+0) |
 | [alfianisnan26/claudepilot](https://github.com/alfianisnan26/claudepilot) | F F C | – | – | 0.1 | – | – | 100% | 472 KB | 0 (+0) |
 | [bajoicheg/g-cdc](https://github.com/bajoicheg/g-cdc) | F F D | – | – | 0.1 | – | – | 20% | 154 KB | 0 (+0) |
 | [dronrider/devkit](https://github.com/dronrider/devkit) | F F D | 0 | 20,741 | 0.1 | 0% | 0% | 0% | 1,319 KB | 0 (+0) |
+| [ShipfoxHQ/shipfox](https://github.com/ShipfoxHQ/shipfox) | F F B | – | – | 0.1 | – | – | 89% | 489 KB | 92 (+0) |
 | [turbokast/mythhelm](https://github.com/turbokast/mythhelm) | F F B | – | – | 0.1 | – | – | 98% | 54 KB | 0 (+0) |
 | [AnEntrypoint/rs-plugkit](https://github.com/AnEntrypoint/rs-plugkit) | F F E | – | – | 0.0 | – | – | 99% | 509 KB | 0 (+0) |
 | [AviGopal/substrate](https://github.com/AviGopal/substrate) | F F C | 0 | 34 | 0.0 | 0% | 0% | 85% | 342 KB | 0 (+0) |
