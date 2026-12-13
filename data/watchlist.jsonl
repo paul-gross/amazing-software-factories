@@ -2279,7 +2279,7 @@
 {"added": "2026-10-14", "gate": {"night_utilization": 0.648, "nights_covered": 5}, "gate_passed": "2026-10-14", "repo": "FRIKKern/barkpark-studio", "source": "gharchive", "status": "active", "status_since": "2026-10-14"}
 {"added": "2026-10-14", "gate": {"night_utilization": 0.589, "nights_covered": 5}, "gate_passed": "2026-10-14", "repo": "froglet-studio/Cosmic-Shore", "source": "gharchive", "status": "active", "status_since": "2026-10-14"}
 {"added": "2026-10-10", "gate_passed": "seeded: known factory", "repo": "Fronthub-pl/arrowz", "source": "manual", "status": "active", "status_since": "2026-10-10"}
-{"added": "2026-10-23", "gate": {"night_utilization": 0.523, "nights_covered": 5}, "gate_passed": "2026-10-23", "repo": "frontiermaxxing/Nitely", "source": "gharchive", "status": "dormant", "status_since": "2026-12-13"}
+{"added": "2026-10-23", "dormant_checked": "2026-12-13", "gate": {"night_utilization": 0.523, "nights_covered": 5}, "gate_passed": "2026-10-23", "repo": "frontiermaxxing/Nitely", "source": "gharchive", "status": "dormant", "status_since": "2026-12-13"}
 {"added": "2026-10-12", "gate": {"night_utilization": 0.519, "nights_covered": 5}, "gate_passed": "2026-10-12", "repo": "FruitieX/homectl", "source": "gharchive", "status": "active", "status_since": "2026-10-12"}
 {"added": "2026-10-26", "gate": {"night_utilization": 0.462, "nights_covered": 5}, "gate_passed": "2026-10-26", "repo": "FruitieX/homelab", "source": "gharchive", "status": "active", "status_since": "2026-10-26"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.826, "nights_covered": 7}, "gate_passed": "2026-10-10", "repo": "FS-GG/.github", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
