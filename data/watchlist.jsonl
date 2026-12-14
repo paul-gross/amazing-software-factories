@@ -4095,6 +4095,7 @@
 {"added": "2026-10-26", "gate": {"night_utilization": 0.648, "nights_covered": 6}, "gate_passed": "2026-10-26", "repo": "mdopp/laib", "source": "gharchive", "status": "active", "status_since": "2026-10-26"}
 {"added": "2026-10-15", "gate": {"night_utilization": 0.773, "nights_covered": 5}, "gate_passed": "2026-10-15", "repo": "me0608623/factory-scheduler", "source": "gharchive", "status": "active", "status_since": "2026-10-15"}
 {"added": "2026-10-17", "gate": {"night_utilization": 0.459, "nights_covered": 7}, "gate_passed": "2026-10-17", "repo": "medaminezghal/aur-packages", "source": "gharchive", "status": "active", "status_since": "2026-10-17"}
+{"added": "2026-12-14", "gate": {"night_utilization": 0.861, "nights_covered": 6}, "gate_passed": "2026-12-14", "repo": "medence32-beep/valasztas-adat", "source": "gharchive", "status": "active", "status_since": "2026-12-14"}
 {"added": "2026-10-12", "gate": {"night_utilization": 0.632, "nights_covered": 5}, "gate_passed": "2026-10-12", "repo": "medici-finance/assay", "source": "gharchive", "status": "active", "status_since": "2026-10-12"}
 {"added": "2026-10-29", "gate": {"night_utilization": 0.533, "nights_covered": 5}, "gate_passed": "2026-10-29", "repo": "medicinalElJefe/OMEGAv6", "source": "gharchive", "status": "active", "status_since": "2026-10-29"}
 {"added": "2026-10-12", "gate": {"night_utilization": 0.803, "nights_covered": 6}, "gate_passed": "2026-10-12", "repo": "mediumofexchange/reference-ts", "source": "gharchive", "status": "active", "status_since": "2026-10-12"}
@@ -6245,6 +6246,7 @@
 {"added": "2026-10-10", "gate": {"night_utilization": 0.422, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "tamnd/rucc", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-30", "gate": {"night_utilization": 0.697, "nights_covered": 5}, "gate_passed": "2026-10-30", "repo": "tamnd/rukernel", "source": "gharchive", "status": "active", "status_since": "2026-10-30"}
 {"added": "2026-10-22", "gate": {"night_utilization": 0.651, "nights_covered": 5}, "gate_passed": "2026-10-22", "repo": "tamnd/rupg", "source": "gharchive", "status": "active", "status_since": "2026-10-22"}
+{"added": "2026-12-14", "gate": {"night_utilization": 0.815, "nights_covered": 7}, "gate_passed": "2026-12-14", "repo": "tamnd/singularity-lean", "source": "gharchive", "status": "active", "status_since": "2026-12-14"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.774, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "tamnv2/supra-inventory", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.834, "nights_covered": 7}, "gate_passed": "2026-10-10", "repo": "tampajohn/chug", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.528, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "taneliang/farcooler", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
@@ -6608,6 +6610,7 @@
 {"added": "2026-10-26", "gate": {"night_utilization": 0.411, "nights_covered": 5}, "gate_passed": "2026-10-26", "repo": "typeshade/typecv", "source": "gharchive", "status": "active", "status_since": "2026-10-26"}
 {"added": "2026-10-16", "gate": {"night_utilization": 0.712, "nights_covered": 6}, "gate_passed": "2026-10-16", "repo": "tzeusy-org/butlers", "source": "gharchive", "status": "active", "status_since": "2026-10-16"}
 {"added": "2026-10-15", "gate": {"night_utilization": 0.81, "nights_covered": 6}, "gate_passed": "2026-10-15", "repo": "uaburak/designer", "source": "gharchive", "status": "active", "status_since": "2026-10-15"}
+{"added": "2026-12-14", "gate": {"night_utilization": 0.947, "nights_covered": 7}, "gate_passed": "2026-12-14", "repo": "uakihir0/ovelo", "source": "gharchive", "status": "active", "status_since": "2026-12-14"}
 {"added": "2026-10-26", "gate": {"night_utilization": 0.605, "nights_covered": 7}, "gate_passed": "2026-10-26", "repo": "uakihir0/sai", "source": "gharchive", "status": "active", "status_since": "2026-10-26"}
 {"added": "2026-10-25", "gate": {"night_utilization": 0.591, "nights_covered": 6}, "gate_passed": "2026-10-25", "repo": "ubiquity-sentinel/sentinel", "source": "gharchive", "status": "active", "status_since": "2026-10-25"}
 {"added": "2026-10-26", "gate": {"night_utilization": 0.741, "nights_covered": 6}, "gate_passed": "2026-10-26", "repo": "ubiquity/ai.ubq.fi", "source": "gharchive", "status": "active", "status_since": "2026-10-26"}
