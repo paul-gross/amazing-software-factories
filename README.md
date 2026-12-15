@@ -224,13 +224,12 @@ _315 repos, last measured 2026-12-15. Sorted by code lines on the median day. Th
 | [HiromiShikata/npm-cli-github-issue-tower-defence-management](https://github.com/HiromiShikata/npm-cli-github-issue-tower-defence-management) | E F A | 4,211 | 6,059 | 8.9 | 39% | 10% | 100% | 194 KB | 0 (+0) |
 | [MoonLadderStudios/MoonMind](https://github.com/MoonLadderStudios/MoonMind) | E F C | 3,969 | 5,090 | 7.7 | 35% | 49% | 64% | 1,272 KB | 13 (+0) |
 | [daintreehq/daintree](https://github.com/daintreehq/daintree) | E F A | 3,961 | 11,952 | 25.5 | 42% | 0% | 96% | 430 KB | 92 (+0) |
-| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | E F B | 3,845 | 9,207 | 0.0 | 62% | 0% | 97% | 766 KB | 0 (+0) |
 | [curie-eng/curie](https://github.com/curie-eng/curie) | E F B | 3,422 | 20,182 | 12.9 | 47% | 3% | 100% | 941 KB | 54 (+0) |
 | [benmarte/talos](https://github.com/benmarte/talos) | E F B | 3,295 | 4,189 | 7.2 | 28% | 20% | 98% | 731 KB | 4 (+0) |
 | [5throck/ai-workspace-standards](https://github.com/5throck/ai-workspace-standards) | E F B | 3,277 | 16,101 | 17.3 | 23% | 0% | 100% | 649 KB | 28 (+0) |
 | [griffinwork40/agent-afk](https://github.com/griffinwork40/agent-afk) | E F A | 3,163 | 4,063 | 18.8 | 0% | 28% | 90% | 67 KB | 69 (+0) |
+| [repairman29/chump](https://github.com/repairman29/chump) | E E E | 3,087 | 8,706 | 11.1 | 47% | 32% | 100% | 687 KB | 0 (+0) |
 | [swarmgraph/yoyodyne](https://github.com/swarmgraph/yoyodyne) | E F B | 3,054 | 10,624 | 90.6 | 62% | 0% | 100% | 687 KB | 1 (+0) |
-| [repairman29/chump](https://github.com/repairman29/chump) | E E E | 2,938 | 46,704 | 9.1 | 41% | 6% | 99% | 687 KB | 0 (+0) |
 | [platypeeps/sd-ai-command-pack](https://github.com/platypeeps/sd-ai-command-pack) | E E C | 2,935 | 3,350 | 14.1 | 59% | 41% | 100% | 252 KB | 1 (+0) |
 | [asklokesh/loki-mode](https://github.com/asklokesh/loki-mode) | E F C | 2,885 | 20,464 | 1.9 | 59% | 0% | 98% | 282 KB | 1,136 (+0) |
 | [scbrown/shantytown](https://github.com/scbrown/shantytown) | E F B | 2,866 | 3,948 | 8.9 | 72% | 0% | 100% | 716 KB | 0 (+0) |
@@ -251,6 +250,7 @@ _315 repos, last measured 2026-12-15. Sorted by code lines on the median day. Th
 | [laceyenterprises/adversarial-review](https://github.com/laceyenterprises/adversarial-review) | E F B | 1,946 | 4,596 | 16.0 | 38% | 0% | 92% | 449 KB | 1 (+0) |
 | [jordansmall/spindrift](https://github.com/jordansmall/spindrift) | E F B | 1,935 | 4,092 | 18.7 | 15% | 9% | 76% | 101 KB | 5 (+0) |
 | [G-Eskayo/marvin](https://github.com/G-Eskayo/marvin) | E F B | 1,913 | 3,348 | 5.5 | 34% | 0% | 98% | 132 KB | 3 (+0) |
+| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | E F B | 1,906 | 9,207 | 0.0 | 62% | 0% | 97% | 766 KB | 0 (+0) |
 | [pmark/arcadia](https://github.com/pmark/arcadia) | E F B | 1,852 | 7,551 | 14.9 | 36% | 7% | 99% | 330 KB | 1 (+0) |
 | [thefrederiksen/devthrottle](https://github.com/thefrederiksen/devthrottle) | E F D | 1,789 | 33,186 | 23.4 | 56% | 6% | 50% | 3,082 KB | 110 (+0) |
 | [xiechimon/pacman](https://github.com/xiechimon/pacman) | E F A | 1,762 | 7,082 | 24.2 | 27% | 0% | 93% | 121 KB | 3 (+0) |
@@ -352,7 +352,7 @@ _315 repos, last measured 2026-12-15. Sorted by code lines on the median day. Th
 | [PASAKON/Agents-Core](https://github.com/PASAKON/Agents-Core) | F F D | – | – | 3.3 | 0% | 0% | 0% | 206 KB | 0 (+0) |
 | [rick-dev-creator/avala](https://github.com/rick-dev-creator/avala) | F F B | 0 | 692 | 3.1 | 0% | 0% | 83% | 1,423 KB | 1 (+0) |
 | [raiki61/works-factory](https://github.com/raiki61/works-factory) | F F C | – | – | 3.0 | – | – | 100% | 180 KB | 1 (+0) |
-| [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F B | 0 | 907 | 2.7 | 0% | 0% | 98% | 56 KB | 5 (+0) |
+| [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F B | 0 | 893 | 2.8 | 0% | 0% | 98% | 56 KB | 6 (+1) |
 | [sidorenkoalex/artel](https://github.com/sidorenkoalex/artel) | F F B | 0 | 441 | 2.7 | 0% | 0% | 100% | 394 KB | 0 (+0) |
 | [wwind123/coding-review-agent-loop](https://github.com/wwind123/coding-review-agent-loop) | F F B | 0 | 16 | 2.7 | 0% | 0% | 100% | 563 KB | 13 (+0) |
 | [melvenac/Self-Improving-Agent](https://github.com/melvenac/Self-Improving-Agent) | F F B | 0 | 90 | 2.5 | 0% | 0% | 98% | 127 KB | 0 (+0) |
