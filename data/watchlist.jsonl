@@ -456,6 +456,7 @@
 {"added": "2026-10-17", "gate": {"night_utilization": 0.768, "nights_covered": 6}, "gate_passed": "2026-10-17", "repo": "AntiNotAnti/Project-Prime", "source": "gharchive", "status": "active", "status_since": "2026-10-17"}
 {"added": "2026-10-28", "gate": {"night_utilization": 0.53, "nights_covered": 6}, "gate_passed": "2026-10-28", "repo": "antiwork/gumroad", "source": "gharchive", "status": "active", "status_since": "2026-10-28"}
 {"added": "2026-11-24", "gate": {"night_utilization": 0.659, "nights_covered": 6}, "gate_passed": "2026-11-24", "repo": "antoinefink/meguri", "source": "gharchive", "status": "active", "status_since": "2026-11-24"}
+{"added": "2026-12-15", "gate": {"night_utilization": 0.514, "nights_covered": 7}, "gate_passed": "2026-12-15", "repo": "anton-abyzov/specwithcode", "source": "source-list", "status": "active", "status_since": "2026-12-15"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.766, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "antoniovairo-rgb/Carrier-manager-", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-18", "gate": {"night_utilization": 0.602, "nights_covered": 5}, "gate_passed": "2026-10-18", "repo": "antoniovairo-rgb/valmora", "source": "gharchive", "status": "active", "status_since": "2026-10-18"}
 {"added": "2026-11-22", "gate": {"night_utilization": 0.669, "nights_covered": 6}, "gate_passed": "2026-11-22", "repo": "antonvincent288/zapashoda-site", "source": "gharchive", "status": "active", "status_since": "2026-11-22"}
@@ -990,7 +991,7 @@
 {"added": "2026-10-25", "gate": {"night_utilization": 0.654, "nights_covered": 5}, "gate_passed": "2026-10-25", "repo": "byDenoso/Pantheon", "source": "gharchive", "status": "active", "status_since": "2026-10-25"}
 {"added": "2026-10-27", "gate": {"night_utilization": 0.852, "nights_covered": 6}, "gate_passed": "2026-10-27", "repo": "Bymesut1/Kartaloglu-cs", "source": "gharchive", "status": "active", "status_since": "2026-10-27"}
 {"added": "2026-11-28", "gate": {"night_utilization": 0.803, "nights_covered": 7}, "gate_passed": "2026-11-28", "repo": "bynk-lang/bynk", "source": "gharchive", "status": "active", "status_since": "2026-11-28"}
-{"added": "2026-10-23", "gate": {"night_utilization": 0.751, "nights_covered": 5}, "gate_passed": "2026-10-23", "repo": "byronxlg/unattended", "source": "gharchive", "status": "active", "status_since": "2026-10-23"}
+{"added": "2026-10-23", "gate": {"night_utilization": 0.751, "nights_covered": 5}, "gate_passed": "2026-10-23", "repo": "byronxlg/unattended", "source": "gharchive", "status": "dormant", "status_since": "2026-12-15"}
 {"added": "2026-11-22", "gate": {"night_utilization": 0.416, "nights_covered": 5}, "gate_passed": "2026-11-22", "repo": "bytebase/omni", "source": "gharchive", "status": "active", "status_since": "2026-11-22"}
 {"added": "2026-10-29", "gate": {"night_utilization": 0.451, "nights_covered": 6}, "gate_passed": "2026-10-29", "repo": "c-wenlong/quiver", "source": "gharchive", "status": "active", "status_since": "2026-10-29"}
 {"added": "2026-10-15", "gate": {"night_utilization": 1.0, "nights_covered": 7}, "gate_passed": "2026-10-15", "repo": "c1t1zen1/markgitup-research-desk", "source": "gharchive", "status": "active", "status_since": "2026-10-15"}
