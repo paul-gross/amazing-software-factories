@@ -3001,7 +3001,7 @@
 {"added": "2026-10-15", "gate": {"night_utilization": 0.606, "nights_covered": 5}, "gate_passed": "2026-10-15", "repo": "janhubicka/lean-BANANA", "source": "gharchive", "status": "active", "status_since": "2026-10-15"}
 {"added": "2026-10-13", "gate": {"night_utilization": 0.438, "nights_covered": 5}, "gate_passed": "2026-10-13", "repo": "janhubicka/lean-girth", "source": "gharchive", "status": "active", "status_since": "2026-10-13"}
 {"added": "2026-10-25", "gate": {"night_utilization": 0.524, "nights_covered": 5}, "gate_passed": "2026-10-25", "repo": "janiluuk/tahti-player", "source": "gharchive", "status": "active", "status_since": "2026-10-25"}
-{"added": "2026-10-15", "gate": {"night_utilization": 0.527, "nights_covered": 6}, "gate_passed": "2026-10-15", "repo": "janoist1/projectman", "source": "gharchive", "status": "active", "status_since": "2026-10-15"}
+{"added": "2026-10-15", "gate": {"night_utilization": 0.527, "nights_covered": 6}, "gate_passed": "2026-10-15", "repo": "janoist1/projectman", "source": "gharchive", "status": "dormant", "status_since": "2026-12-16"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.731, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "janos-szenfner/Abinova", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-14", "gate": {"night_utilization": 0.717, "nights_covered": 5}, "gate_passed": "2026-10-14", "repo": "janos-szenfner/arora", "source": "gharchive", "status": "active", "status_since": "2026-10-14"}
 {"added": "2026-10-29", "gate": {"night_utilization": 0.447, "nights_covered": 5}, "gate_passed": "2026-10-29", "repo": "japiohopman/the-vinyl-drop", "source": "gharchive", "status": "active", "status_since": "2026-10-29"}
