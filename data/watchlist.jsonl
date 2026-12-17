@@ -441,6 +441,7 @@
 {"added": "2026-11-29", "gate": {"night_utilization": 0.454, "nights_covered": 6}, "gate_passed": "2026-11-29", "repo": "anolilab/neore", "source": "gharchive", "status": "active", "status_since": "2026-11-29"}
 {"added": "2026-11-29", "gate": {"night_utilization": 0.69, "nights_covered": 6}, "gate_passed": "2026-11-29", "repo": "anomalyco/hex", "source": "gharchive", "status": "active", "status_since": "2026-11-29"}
 {"added": "2026-10-10", "gate_passed": "seeded: known factory", "repo": "anomalyco/models.dev", "source": "manual", "status": "active", "status_since": "2026-10-10"}
+{"added": "2026-12-17", "gate": {"night_utilization": 0.768, "nights_covered": 7}, "gate_passed": "2026-12-17", "repo": "anomalyco/rune", "source": "gharchive", "status": "active", "status_since": "2026-12-17"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.62, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "anon987654321/pub4", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-11-26", "gate": {"night_utilization": 0.686, "nights_covered": 6}, "gate_passed": "2026-11-26", "repo": "anon987654321/pub5", "source": "gharchive", "status": "active", "status_since": "2026-11-26"}
 {"added": "2026-11-28", "gate": {"night_utilization": 0.61, "nights_covered": 6}, "gate_passed": "2026-11-28", "repo": "anonx3247/strata", "source": "gharchive", "status": "active", "status_since": "2026-11-28"}
@@ -645,6 +646,7 @@
 {"added": "2026-10-10", "gate": {"night_utilization": 0.787, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "awslabs/aidlc-workflows", "source": "source-list", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-11-26", "gate": {"night_utilization": 0.554, "nights_covered": 6}, "gate_passed": "2026-11-26", "repo": "Axelis705/minecraft-mods", "source": "gharchive", "status": "active", "status_since": "2026-11-26"}
 {"added": "2026-10-19", "gate": {"night_utilization": 0.416, "nights_covered": 5}, "gate_passed": "2026-10-19", "repo": "axy-full/aimighty-workspace", "source": "gharchive", "status": "active", "status_since": "2026-10-19"}
+{"added": "2026-12-17", "gate": {"night_utilization": 0.484, "nights_covered": 6}, "gate_passed": "2026-12-17", "repo": "ayabenz/nav2015-agent", "source": "gharchive", "status": "active", "status_since": "2026-12-17"}
 {"added": "2026-10-17", "gate": {"night_utilization": 0.437, "nights_covered": 5}, "gate_passed": "2026-10-17", "repo": "ayagmar/niri-computer-use", "source": "gharchive", "status": "active", "status_since": "2026-10-17"}
 {"added": "2026-10-14", "gate": {"night_utilization": 0.509, "nights_covered": 7}, "gate_passed": "2026-10-14", "repo": "AyalewGM/ai-tutor", "source": "gharchive", "status": "active", "status_since": "2026-10-14"}
 {"added": "2026-10-28", "gate": {"night_utilization": 0.547, "nights_covered": 6}, "gate_passed": "2026-10-28", "repo": "Ayato-kosaka/live-streaming", "source": "gharchive", "status": "active", "status_since": "2026-10-28"}
@@ -779,6 +781,7 @@
 {"added": "2026-10-18", "gate": {"night_utilization": 0.594, "nights_covered": 5}, "gate_passed": "2026-10-18", "repo": "beyond10x/conductor", "source": "gharchive", "status": "active", "status_since": "2026-10-18"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.448, "nights_covered": 7}, "gate_passed": "2026-10-10", "repo": "BFi-AI-247/bfi-ai-247.github.io", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-13", "gate": {"night_utilization": 0.4, "nights_covered": 5}, "gate_passed": "2026-10-13", "repo": "bhaskarprasad386-gif/Algo-trading", "source": "gharchive", "status": "active", "status_since": "2026-10-13"}
+{"added": "2026-12-17", "gate": {"night_utilization": 0.784, "nights_covered": 6}, "gate_passed": "2026-12-17", "repo": "bhedanikhilkumar-code/video-player", "source": "gharchive", "status": "active", "status_since": "2026-12-17"}
 {"added": "2026-10-25", "gate": {"night_utilization": 0.565, "nights_covered": 5}, "gate_passed": "2026-10-25", "repo": "bhgv/geany-insight", "source": "gharchive", "status": "active", "status_since": "2026-10-25"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.718, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "bhrumom/fabushi-desktop", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-12-11", "gate": {"night_utilization": 0.715, "nights_covered": 7}, "gate_passed": "2026-12-11", "repo": "Bhupi820970/skywalker-shorts", "source": "gharchive", "status": "active", "status_since": "2026-12-11"}
@@ -1431,6 +1434,7 @@
 {"added": "2026-10-11", "gate": {"night_utilization": 0.425, "nights_covered": 7}, "gate_passed": "2026-10-11", "repo": "danielzaiser91/anime-kalender-de", "source": "gharchive", "status": "active", "status_since": "2026-10-11"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.631, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "danielzh1nt0/ipanema-analysis", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-26", "gate": {"night_utilization": 0.507, "nights_covered": 5}, "gate_passed": "2026-10-26", "repo": "danigio15/gdahomeapp", "source": "gharchive", "status": "active", "status_since": "2026-10-26"}
+{"added": "2026-12-17", "gate": {"night_utilization": 0.566, "nights_covered": 6}, "gate_passed": "2026-12-17", "repo": "Danilo0071/zeus_pwa", "source": "gharchive", "status": "active", "status_since": "2026-12-17"}
 {"added": "2026-11-24", "gate": {"night_utilization": 0.591, "nights_covered": 5}, "gate_passed": "2026-11-24", "repo": "daniro-san/LAPTracker", "source": "gharchive", "status": "active", "status_since": "2026-11-24"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.469, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "DankerMu/open-wb", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-31", "gate": {"night_utilization": 0.866, "nights_covered": 6}, "gate_passed": "2026-10-31", "repo": "danny541690/C1-RAW-DOWNLOADER", "source": "gharchive", "status": "active", "status_since": "2026-10-31"}
@@ -7163,6 +7167,7 @@
 {"added": "2026-10-10", "gate": {"night_utilization": 0.707, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "yulanventures/commonswarm", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-30", "gate": {"night_utilization": 0.721, "nights_covered": 6}, "gate_passed": "2026-10-30", "repo": "yuldan/damn-bot", "source": "gharchive", "status": "active", "status_since": "2026-10-30"}
 {"added": "2026-10-15", "gate": {"night_utilization": 0.691, "nights_covered": 5}, "gate_passed": "2026-10-15", "repo": "yullianvazquez1020-arch/Jarvis-agents", "source": "gharchive", "status": "active", "status_since": "2026-10-15"}
+{"added": "2026-12-17", "gate": {"night_utilization": 0.451, "nights_covered": 7}, "gate_passed": "2026-12-17", "repo": "yuma-seno/atomaton", "source": "gharchive", "status": "active", "status_since": "2026-12-17"}
 {"added": "2026-10-17", "gate": {"night_utilization": 0.785, "nights_covered": 5}, "gate_passed": "2026-10-17", "repo": "Yunbo-max/latent-world-model", "source": "gharchive", "status": "active", "status_since": "2026-10-17"}
 {"added": "2026-10-15", "gate": {"night_utilization": 0.576, "nights_covered": 5}, "gate_passed": "2026-10-15", "repo": "yunniko/cross-stitch-pattern-generator", "source": "gharchive", "status": "active", "status_since": "2026-10-15"}
 {"added": "2026-10-15", "gate": {"night_utilization": 0.878, "nights_covered": 5}, "gate_passed": "2026-10-15", "repo": "yunpiao/adtr", "source": "gharchive", "status": "active", "status_since": "2026-10-15"}
@@ -7300,5 +7305,6 @@
 {"added": "2026-10-10", "gate": {"night_utilization": 0.634, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "zyzuoyang/sg-capture-runner", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-17", "gate": {"night_utilization": 0.43, "nights_covered": 5}, "gate_passed": "2026-10-17", "repo": "zz21432143-debug/POKA", "source": "gharchive", "status": "active", "status_since": "2026-10-17"}
 {"added": "2026-10-15", "gate": {"night_utilization": 0.667, "nights_covered": 5}, "gate_passed": "2026-10-15", "repo": "zzbz6jgyzy-creator/zzbz6jgyzy-creator.github.io", "source": "gharchive", "status": "active", "status_since": "2026-10-15"}
+{"added": "2026-12-17", "gate": {"night_utilization": 0.417, "nights_covered": 5}, "gate_passed": "2026-12-17", "repo": "zzl120111/kpop-daily-board", "source": "gharchive", "status": "active", "status_since": "2026-12-17"}
 {"added": "2026-10-18", "gate": {"night_utilization": 0.737, "nights_covered": 5}, "gate_passed": "2026-10-18", "repo": "zzwjlwwdtg/quant-trading-framework", "source": "gharchive", "status": "active", "status_since": "2026-10-18"}
 {"added": "2026-10-18", "gate": {"night_utilization": 0.475, "nights_covered": 5}, "gate_passed": "2026-10-18", "repo": "ZZZdragondYNGPHX/Atria", "source": "gharchive", "status": "active", "status_since": "2026-10-18"}
