@@ -220,8 +220,8 @@ _312 repos, last measured 2026-12-18. Sorted by code lines on the median day. Th
 | [HiromiShikata/npm-cli-github-issue-tower-defence-management](https://github.com/HiromiShikata/npm-cli-github-issue-tower-defence-management) | E F A | 4,211 | 7,352 | 10.3 | 62% | 11% | 99% | 194 KB | 0 (+0) |
 | [integry/propr](https://github.com/integry/propr) | E F B | 4,098 | 10,259 | 11.4 | 10% | 13% | 100% | 4,314 KB | 58 (+0) |
 | [zajca/pohunek](https://github.com/zajca/pohunek) | E E B | 3,993 | 9,533 | 9.5 | 67% | 4% | 85% | 1,236 KB | 11 (+0) |
-| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | E F B | 3,886 | 9,374 | 0.0 | 66% | 0% | 97% | 878 KB | 0 (+0) |
-| [repairman29/chump](https://github.com/repairman29/chump) | E E E | 3,728 | 9,284 | 13.6 | 44% | 36% | 99% | 687 KB | 0 (+0) |
+| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | E F B | 3,886 | 9,400 | 0.0 | 69% | 0% | 97% | 878 KB | 0 (+0) |
+| [repairman29/chump](https://github.com/repairman29/chump) | E F E | 3,728 | 8,881 | 14.0 | 37% | 36% | 99% | 687 KB | 0 (+0) |
 | [MoonLadderStudios/MoonMind](https://github.com/MoonLadderStudios/MoonMind) | E F C | 3,611 | 5,008 | 8.1 | 48% | 36% | 70% | 1,274 KB | 13 (+0) |
 | [curie-eng/curie](https://github.com/curie-eng/curie) | E F B | 3,422 | 31,586 | 13.0 | 16% | 9% | 100% | 949 KB | 54 (+0) |
 | [andromarces/agent-loops](https://github.com/andromarces/agent-loops) | E F D | 3,348 | 6,145 | 6.8 | 40% | 0% | – | 104 KB | 3 (+0) |
@@ -289,7 +289,7 @@ _312 repos, last measured 2026-12-18. Sorted by code lines on the median day. Th
 | [AnEntrypoint/gm](https://github.com/AnEntrypoint/gm) | F E E | 223 | 584 | 0.0 | 54% | 10% | 83% | 200 KB | 1 (+0) |
 | [dronrider/devkit](https://github.com/dronrider/devkit) | F F D | 210 | 14,531 | 0.1 | 0% | 0% | 0% | 1,321 KB | 0 (+0) |
 | [manuel-alvarez-alvarez/ariadne](https://github.com/manuel-alvarez-alvarez/ariadne) | F F B | 184 | 788 | 10.8 | 27% | 0% | 82% | 350 KB | 3 (+0) |
-| [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F B | 174 | 1,091 | 2.7 | 0% | 0% | 98% | 56 KB | 6 (+0) |
+| [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F B | 174 | 674 | 2.7 | 0% | 0% | 98% | 56 KB | 6 (+0) |
 | [minhtri2710/munsu](https://github.com/minhtri2710/munsu) | F F D | 171 | 2,095 | 1.4 | 63% | 0% | 0% | 55 KB | 1 (+0) |
 | [smithersai/smithers](https://github.com/smithersai/smithers) | F F B | 163 | 10,545 | 0.1 | 22% | 0% | 74% | 5,368 KB | 470 (+1) |
 | [a3ka/dev-harness](https://github.com/a3ka/dev-harness) | F F E | 158 | 23,773 | 15.4 | 50% | 0% | 55% | 192 KB | 0 (+0) |
@@ -398,7 +398,7 @@ _312 repos, last measured 2026-12-18. Sorted by code lines on the median day. Th
 | [Gulliby-development/baked](https://github.com/Gulliby-development/baked) | F F B | – | – | 0.1 | – | – | 99% | 981 KB | 2 (+0) |
 | [James3014/Nexus-new](https://github.com/James3014/Nexus-new) | F F B | – | – | 0.1 | – | – | 100% | 1,060 KB | 0 (+0) |
 | [myungjoo/HIL-Claw](https://github.com/myungjoo/HIL-Claw) | F F B | 0 | 245 | 0.1 | 0% | 0% | 100% | 101 KB | 0 (+0) |
-| [ShipfoxHQ/shipfox](https://github.com/ShipfoxHQ/shipfox) | F F B | – | – | 0.1 | – | – | 89% | 489 KB | 92 (+0) |
+| [ShipfoxHQ/shipfox](https://github.com/ShipfoxHQ/shipfox) | F F B | – | – | 0.1 | – | – | 89% | 489 KB | 93 (+1) |
 | [turbokast/mythhelm](https://github.com/turbokast/mythhelm) | F F B | – | – | 0.1 | – | – | 98% | 54 KB | 0 (+0) |
 | [AnEntrypoint/rs-plugkit](https://github.com/AnEntrypoint/rs-plugkit) | F F E | – | – | 0.0 | – | – | 99% | 509 KB | 0 (+0) |
 | [AviGopal/substrate](https://github.com/AviGopal/substrate) | F F C | 0 | 157 | 0.0 | 0% | 0% | 85% | 342 KB | 0 (+0) |
@@ -408,7 +408,7 @@ _312 repos, last measured 2026-12-18. Sorted by code lines on the median day. Th
 | [hisamekms/dagq](https://github.com/hisamekms/dagq) | F F D | – | – | 0.0 | – | – | 4% | 474 KB | 0 (+0) |
 | [leshchenko1979/agent-factories](https://github.com/leshchenko1979/agent-factories) | F F D | – | – | 0.0 | – | – | – | 1,044 KB | 1 (+0) |
 | [MoRen9527/TriMetaverse](https://github.com/MoRen9527/TriMetaverse) | F F D | 0 | 5,753 | 0.0 | 0% | 0% | 0% | 254 KB | 0 (+0) |
-| [ottojung/viche](https://github.com/ottojung/viche) | F F D | 0 | 9,347 | 0.0 | 0% | 0% | 28% | 68 KB | 0 (+0) |
+| [ottojung/viche](https://github.com/ottojung/viche) | F F D | 0 | 53 | 0.0 | 0% | 0% | 28% | 68 KB | 0 (+0) |
 | [pullboard-dev/pullboard](https://github.com/pullboard-dev/pullboard) | F F D | 0 | 0 | 0.0 | 0% | 0% | – | 134 KB | 864 (+1) |
 | [Round-Block/bisellium](https://github.com/Round-Block/bisellium) | F F A | – | – | 0.0 | – | – | 99% | 363 KB | 0 (+0) |
 | [sase-org/sase](https://github.com/sase-org/sase) | F F C | – | – | 0.0 | 39% | 8% | 65% | 89 KB | 6 (+0) |
