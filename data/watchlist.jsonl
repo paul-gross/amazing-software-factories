@@ -6602,7 +6602,7 @@
 {"added": "2026-10-14", "gate": {"night_utilization": 0.8, "nights_covered": 6}, "gate_passed": "2026-10-14", "repo": "tuna-soup/ophiolite-sdk", "source": "gharchive", "status": "active", "status_since": "2026-10-14"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.507, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "tune-77/tune_lease_55", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-19", "gate": {"night_utilization": 0.426, "nights_covered": 5}, "gate_passed": "2026-10-19", "repo": "tuptuptup123-cmyk/juliproz-store", "source": "gharchive", "status": "active", "status_since": "2026-10-19"}
-{"added": "2026-10-15", "gate": {"night_utilization": 0.699, "nights_covered": 6}, "gate_passed": "2026-10-15", "repo": "turbokast/mythhelm", "source": "gharchive", "status": "active", "status_since": "2026-10-15"}
+{"added": "2026-10-15", "gate": {"night_utilization": 0.699, "nights_covered": 6}, "gate_passed": "2026-10-15", "repo": "turbokast/mythhelm", "source": "gharchive", "status": "dormant", "status_since": "2026-12-18"}
 {"added": "2026-11-24", "gate": {"night_utilization": 0.455, "nights_covered": 7}, "gate_passed": "2026-11-24", "repo": "turkerhc/HCCORTEX", "source": "gharchive", "status": "active", "status_since": "2026-11-24"}
 {"added": "2026-11-28", "gate": {"night_utilization": 0.522, "nights_covered": 5}, "gate_passed": "2026-11-28", "repo": "turnupmason/Wengua_Meihua", "source": "gharchive", "status": "active", "status_since": "2026-11-28"}
 {"added": "2026-10-23", "gate": {"night_utilization": 0.496, "nights_covered": 5}, "gate_passed": "2026-10-23", "repo": "turyasingurakevin94-dev/omni-ware", "source": "gharchive", "status": "active", "status_since": "2026-10-23"}
