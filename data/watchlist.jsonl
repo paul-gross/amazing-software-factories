@@ -289,7 +289,7 @@
 {"added": "2026-12-09", "gate": {"night_utilization": 0.842, "nights_covered": 6}, "gate_passed": "2026-12-09", "repo": "akienm/CairnCommons", "source": "gharchive", "status": "active", "status_since": "2026-12-09"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.539, "nights_covered": 7}, "gate_passed": "2026-10-10", "repo": "akiojin/gwt", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.415, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "akisumann/3210-pokemon", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
-{"added": "2026-10-10", "gate": {"night_utilization": 0.401, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "akmaier/agent-m", "source": "gharchive", "status": "dormant", "status_since": "2026-12-19"}
+{"added": "2026-10-10", "dormant_checked": "2026-12-19", "gate": {"night_utilization": 0.401, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "akmaier/agent-m", "source": "gharchive", "status": "dormant", "status_since": "2026-12-19"}
 {"added": "2026-10-24", "gate": {"night_utilization": 0.483, "nights_covered": 6}, "gate_passed": "2026-10-24", "repo": "aknkakykhk-maker/monhero", "source": "gharchive", "status": "active", "status_since": "2026-10-24"}
 {"added": "2026-10-26", "gate": {"night_utilization": 0.667, "nights_covered": 6}, "gate_passed": "2026-10-26", "repo": "akpandeya/Olauncher", "source": "gharchive", "status": "active", "status_since": "2026-10-26"}
 {"added": "2026-11-27", "gate": {"night_utilization": 0.584, "nights_covered": 5}, "gate_passed": "2026-11-27", "repo": "Al-Ummah-Now/AlUmmahNow", "source": "gharchive", "status": "active", "status_since": "2026-11-27"}
