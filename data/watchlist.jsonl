@@ -3398,7 +3398,7 @@
 {"added": "2026-10-14", "gate": {"night_utilization": 0.66, "nights_covered": 6}, "gate_passed": "2026-10-14", "repo": "KC38/live-poker-trainer", "source": "gharchive", "status": "active", "status_since": "2026-10-14"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.453, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "KCNyu/clawock", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-24", "gate": {"night_utilization": 0.682, "nights_covered": 5}, "gate_passed": "2026-10-24", "repo": "kcy99011327-debug/daterbase", "source": "gharchive", "status": "active", "status_since": "2026-10-24"}
-{"added": "2026-10-23", "gate": {"night_utilization": 0.472, "nights_covered": 5}, "gate_passed": "2026-10-23", "repo": "keanji-x/neige-calm", "source": "gharchive", "status": "active", "status_since": "2026-10-23"}
+{"added": "2026-10-23", "gate": {"night_utilization": 0.472, "nights_covered": 5}, "gate_passed": "2026-10-23", "repo": "keanji-x/neige-calm", "source": "gharchive", "status": "dormant", "status_since": "2026-12-19"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.843, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "kebag-logic/milan-fpga", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-16", "gate": {"night_utilization": 0.406, "nights_covered": 5}, "gate_passed": "2026-10-16", "repo": "keenanlk/stayput", "source": "gharchive", "status": "active", "status_since": "2026-10-16"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.778, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "KeepOak/Branch-Agent", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
