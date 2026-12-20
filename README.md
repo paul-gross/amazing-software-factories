@@ -189,7 +189,7 @@ _308 repos, last measured 2026-12-20. Sorted by code lines on the median day. Th
 | [modu-ai/moai-adk](https://github.com/modu-ai/moai-adk) | D E C | 7,717 | 13,958 | 0.3 | 50% | 7% | 85% | 364 KB | 1,281 (+3) |
 | [arul28/ADE](https://github.com/arul28/ADE) | D F C | 7,543 | 11,184 | 17.2 | 32% | 14% | 99% | 8,727 KB | 147 (+0) |
 | [dreadnought-foundry/bureau-pipeline](https://github.com/dreadnought-foundry/bureau-pipeline) | D F B | 7,471 | 9,807 | 10.5 | 6% | 10% | 100% | 1,195 KB | 0 (+0) |
-| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | D F B | 7,184 | 9,201 | 0.0 | 83% | 0% | 97% | 880 KB | 0 (+0) |
+| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | D F B | 7,270 | 9,201 | 0.0 | 83% | 0% | 97% | 880 KB | 0 (+0) |
 | [medici-finance/assay](https://github.com/medici-finance/assay) | D F B | 7,132 | 13,595 | 24.0 | 20% | 23% | 80% | 239 KB | 7 (+0) |
 | [kamilkreiser/Wednesday](https://github.com/kamilkreiser/Wednesday) | D F F | 7,042 | 144,587 | 0.0 | 75% | 9% | – | 20,740 KB | 0 (+0) |
 | [CartagoGit/DelendAI](https://github.com/CartagoGit/DelendAI) | D C A | 6,986 | 12,743 | 61.0 | 74% | 0% | 100% | 59 KB | 1 (+0) |
@@ -227,7 +227,6 @@ _308 repos, last measured 2026-12-20. Sorted by code lines on the median day. Th
 | [stranske/Orchestrator](https://github.com/stranske/Orchestrator) | E F B | 3,121 | 6,919 | 13.3 | 33% | 0% | 100% | 462 KB | 0 (+0) |
 | [MeloMar-IT/spaghetti-code-foundry](https://github.com/MeloMar-IT/spaghetti-code-foundry) | E F C | 3,115 | 11,296 | 6.0 | 55% | 25% | 61% | 439 KB | 0 (+0) |
 | [dmz006/datawatch](https://github.com/dmz006/datawatch) | E F B | 3,103 | 5,752 | 0.0 | 36% | 0% | 98% | 4,290 KB | 7 (+0) |
-| [repairman29/chump](https://github.com/repairman29/chump) | E F E | 2,938 | 6,617 | 14.3 | 38% | 29% | 99% | 687 KB | 0 (+0) |
 | [Johnprempeh2/gs-agentic-manager](https://github.com/Johnprempeh2/gs-agentic-manager) | E F B | 2,936 | 68,895 | 12.6 | 34% | 17% | 94% | 1,457 KB | 0 (+0) |
 | [platypeeps/sd-ai-command-pack](https://github.com/platypeeps/sd-ai-command-pack) | E E C | 2,935 | 3,350 | 14.1 | 59% | 41% | 100% | 252 KB | 1 (+0) |
 | [scbrown/shantytown](https://github.com/scbrown/shantytown) | E F B | 2,866 | 3,948 | 8.9 | 72% | 0% | 100% | 716 KB | 0 (+0) |
@@ -236,6 +235,7 @@ _308 repos, last measured 2026-12-20. Sorted by code lines on the median day. Th
 | [G-Eskayo/marvin](https://github.com/G-Eskayo/marvin) | E F B | 2,674 | 5,723 | 7.2 | 53% | 0% | 97% | 133 KB | 3 (+0) |
 | [knacklabs/symphony-forge](https://github.com/knacklabs/symphony-forge) | E F C | 2,609 | 7,048 | 16.6 | 34% | 53% | 55% | 540 KB | 12 (+0) |
 | [mssoka/gru-command](https://github.com/mssoka/gru-command) | E F B | 2,586 | 21,893 | 3.4 | 14% | 0% | 86% | 991 KB | 0 (+0) |
+| [repairman29/chump](https://github.com/repairman29/chump) | E F E | 2,502 | 6,395 | 14.4 | 32% | 15% | 100% | 687 KB | 0 (+0) |
 | [curie-eng/curie](https://github.com/curie-eng/curie) | E F B | 2,499 | 24,651 | 12.1 | 4% | 0% | 95% | 949 KB | 54 (+0) |
 | [benmarte/talos](https://github.com/benmarte/talos) | E F B | 2,482 | 3,523 | 9.9 | 39% | 25% | 100% | 760 KB | 5 (+0) |
 | [argszero/emrg](https://github.com/argszero/emrg) | E F B | 2,424 | 2,948 | 8.1 | 0% | 18% | 98% | 588 KB | 16 (+0) |
@@ -292,7 +292,7 @@ _308 repos, last measured 2026-12-20. Sorted by code lines on the median day. Th
 | [dronrider/devkit](https://github.com/dronrider/devkit) | F F D | 210 | 8,340 | 0.0 | 0% | 0% | 0% | 1,321 KB | 0 (+0) |
 | [AnEntrypoint/gm](https://github.com/AnEntrypoint/gm) | F F E | 206 | 524 | 0.0 | 59% | 0% | 83% | 199 KB | 1 (+0) |
 | [leshchenko1979/opencrabs-dev-factory](https://github.com/leshchenko1979/opencrabs-dev-factory) | F F D | 204 | 2,632 | 0.9 | 16% | 0% | – | 181 KB | 0 (+0) |
-| [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F B | 174 | 683 | 2.2 | 0% | 0% | 97% | 56 KB | 6 (+0) |
+| [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F B | 119 | 497 | 2.2 | 0% | 0% | 96% | 56 KB | 6 (+0) |
 | [buildd-ai/buildd](https://github.com/buildd-ai/buildd) | F F B | 107 | 1,411 | 6.9 | 0% | 0% | 99% | 644 KB | 2 (+0) |
 | [Sharper-Flow/concord](https://github.com/Sharper-Flow/concord) | F F A | 103 | 974 | 4.5 | 0% | 0% | 100% | 226 KB | 2 (+0) |
 | [jacobhausler/hermes-workflows](https://github.com/jacobhausler/hermes-workflows) | F F C | 102 | 7,682 | 9.4 | 0% | 26% | 100% | 1,058 KB | 11 (+0) |
