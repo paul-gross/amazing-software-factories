@@ -7107,6 +7107,7 @@
 {"added": "2026-10-10", "gate": {"night_utilization": 0.579, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "yay460-jpg/portofolio", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.954, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "ye12661949-ctrl/123", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-24", "gate": {"night_utilization": 0.563, "nights_covered": 6}, "gate_passed": "2026-10-24", "repo": "Yeachan-Heo/oh-my-claudecode", "source": "source-list", "status": "active", "status_since": "2026-10-24"}
+{"added": "2026-12-20", "gate": {"night_utilization": 0.731, "nights_covered": 6}, "gate_passed": "2026-12-20", "repo": "Yeachan-Heo/oh-my-codex", "source": "source-list", "status": "active", "status_since": "2026-12-20"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.561, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "yeager/firestaff", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-21", "gate": {"night_utilization": 0.517, "nights_covered": 5}, "gate_passed": "2026-10-21", "repo": "yeager/translations", "source": "gharchive", "status": "active", "status_since": "2026-10-21"}
 {"added": "2026-10-18", "gate": {"night_utilization": 0.424, "nights_covered": 6}, "gate_passed": "2026-10-18", "repo": "yecays-ai/veil", "source": "gharchive", "status": "active", "status_since": "2026-10-18"}
