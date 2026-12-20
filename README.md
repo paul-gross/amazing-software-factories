@@ -138,7 +138,7 @@ _307 repos, last measured 2026-12-20. Sorted by code lines on the median day. Th
 | [constellation-works/orbit](https://github.com/constellation-works/orbit) | C F A | 19,450 | 27,882 | 174 | 38% | 46% | 89% | 365 KB | 25 (+0) |
 | [TheCrimsonKing92/mcg-agent-orchestrator](https://github.com/TheCrimsonKing92/mcg-agent-orchestrator) | C B D | 18,738 | 19,738 | 0.0 | 84% | 37% | – | 203 KB | 0 (+0) |
 | [digitaldrywood/detent](https://github.com/digitaldrywood/detent) | C F D | 16,990 | 33,789 | 2.1 | 19% | 34% | 25% | 299 KB | 20 (+0) |
-| [yotamleo-org/Himmel](https://github.com/yotamleo-org/Himmel) | C C C | 16,618 | 15,823 | 0.0 | 72% | 15% | 100% | 371 KB | 16 (+1) |
+| [yotamleo-org/Himmel](https://github.com/yotamleo-org/Himmel) | C C C | 16,495 | 15,805 | 0.0 | 71% | 15% | 100% | 371 KB | 16 (+1) |
 | [xianxu/ariadne](https://github.com/xianxu/ariadne) | C B D | 16,324 | 43,706 | 0.0 | 86% | 66% | – | 102 KB | 0 (+0) |
 | [kryptobaseddev/cleo](https://github.com/kryptobaseddev/cleo) | C F B | 16,260 | 16,751 | 9.5 | 27% | 0% | 72% | 345 KB | 161 (+0) |
 | [AndrewDryga/coop](https://github.com/AndrewDryga/coop) | C F B | 16,256 | 32,240 | 0.1 | 36% | 25% | 80% | 683 KB | 100 (+0) |
@@ -218,8 +218,8 @@ _307 repos, last measured 2026-12-20. Sorted by code lines on the median day. Th
 | [nedschorus/nedschorus](https://github.com/nedschorus/nedschorus) | E C D | 4,431 | 8,082 | 66.4 | 82% | 20% | – | 294 KB | 3 (+0) |
 | [griffinwork40/agent-afk](https://github.com/griffinwork40/agent-afk) | E F A | 4,322 | 5,263 | 16.9 | 11% | 6% | 99% | 67 KB | 70 (+0) |
 | [taskqorg/taskq](https://github.com/taskqorg/taskq) | E C C | 4,306 | 50,938 | 31.0 | 75% | 0% | 95% | 538 KB | 0 (+0) |
-| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | E E B | 3,971 | 9,653 | 0.0 | 83% | 0% | 97% | 880 KB | 0 (+0) |
 | [l4ci/rota](https://github.com/l4ci/rota) | E F B | 3,930 | 5,165 | 27.2 | 30% | 2% | 74% | 68 KB | 4 (+0) |
+| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | E E B | 3,826 | 9,653 | 0.0 | 83% | 0% | 97% | 880 KB | 0 (+0) |
 | [HiromiShikata/npm-cli-github-issue-tower-defence-management](https://github.com/HiromiShikata/npm-cli-github-issue-tower-defence-management) | E E A | 3,802 | 7,410 | 10.5 | 70% | 10% | 98% | 194 KB | 0 (+0) |
 | [teststuffstash/homelab](https://github.com/teststuffstash/homelab) | E E C | 3,132 | 6,216 | 25.5 | 46% | 34% | 98% | 616 KB | 0 (+0) |
 | [takecchi/alteroid](https://github.com/takecchi/alteroid) | E F A | 3,124 | 3,702 | 3.6 | 40% | 0% | 97% | 360 KB | 1 (+0) |
