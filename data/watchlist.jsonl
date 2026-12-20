@@ -5552,7 +5552,7 @@
 {"added": "2026-10-10", "gate_passed": "seeded: known factory", "repo": "ruvnet/ruflo", "source": "manual", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.899, "nights_covered": 7}, "gate_passed": "2026-10-10", "repo": "RV2929/ContentOS", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.581, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "rwv/caj2pdf-rust", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
-{"added": "2026-10-10", "gate": {"night_utilization": 0.538, "nights_covered": 7}, "gate_passed": "2026-10-10", "repo": "rxm7706/local-recipes", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
+{"added": "2026-10-10", "gate": {"night_utilization": 0.538, "nights_covered": 7}, "gate_passed": "2026-10-10", "repo": "rxm7706/local-recipes", "source": "gharchive", "status": "dormant", "status_since": "2026-12-20"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.601, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "ryahai/sound-it-out", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-18", "gate": {"night_utilization": 0.442, "nights_covered": 5}, "gate_passed": "2026-10-18", "repo": "Ryan-dotco/GoTradeX-", "source": "gharchive", "status": "active", "status_since": "2026-10-18"}
 {"added": "2026-11-28", "gate": {"night_utilization": 0.71, "nights_covered": 6}, "gate_passed": "2026-11-28", "repo": "ryanbai1412/cp-lang", "source": "gharchive", "status": "active", "status_since": "2026-11-28"}
