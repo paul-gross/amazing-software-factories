@@ -110,7 +110,7 @@ _307 repos, last measured 2026-12-20. Sorted by code lines on the median day. Th
 |---|:-:|--:|--:|--:|--:|--:|--:|--:|--:|
 | [jeong-sik/masc](https://github.com/jeong-sik/masc) | A E B | 76,501 | 142,846 | 203 | 52% | 44% | 100% | 2,294 KB | 5 (+0) |
 | [sjawhar/legion](https://github.com/sjawhar/legion) | A C A | 71,140 | 100,410 | 24.2 | 78% | 60% | 92% | 225 KB | 8 (+0) |
-| [rrnewton/agent-utils](https://github.com/rrnewton/agent-utils) | A D D | 51,646 | 69,313 | 0.1 | 70% | 29% | 16% | 5,398 KB | 3 (+0) |
+| [rrnewton/agent-utils](https://github.com/rrnewton/agent-utils) | A D C | 51,646 | 71,715 | 0.1 | 69% | 29% | 50% | 5,561 KB | 3 (+0) |
 | [rimio-ai/rimz](https://github.com/rimio-ai/rimz) | A E C | 48,978 | 108,098 | 21.1 | 57% | 17% | 100% | 644 KB | 39 (+0) |
 | [cdknorow/coral](https://github.com/cdknorow/coral) | A D B | 45,551 | 51,954 | 0.2 | 60% | 21% | 97% | 140 KB | 81 (+14) |
 | [hivecommons/hive](https://github.com/hivecommons/hive) | A E B | 40,932 | 55,704 | 115 | 41% | 70% | 92% | 7,983 KB | 106 (+1) |
@@ -145,7 +145,7 @@ _307 repos, last measured 2026-12-20. Sorted by code lines on the median day. Th
 | [sbluemin/fleet-harness](https://github.com/sbluemin/fleet-harness) | C F C | 15,638 | 43,038 | 25.4 | 24% | 6% | 100% | 821 KB | 18 (+0) |
 | [favcrm/cadence](https://github.com/favcrm/cadence) | C F C | 15,555 | 20,021 | 27.8 | 3% | 0% | 100% | 562 KB | 1 (+0) |
 | [dmlguq456/hearting](https://github.com/dmlguq456/hearting) | C F C | 15,485 | 16,171 | 26.5 | 47% | 0% | 99% | 582 KB | 10 (+0) |
-| [yotamleo-org/Himmel](https://github.com/yotamleo-org/Himmel) | C B C | 15,255 | 17,503 | 11.8 | 84% | 46% | 100% | 370 KB | 15 (+0) |
+| [yotamleo-org/Himmel](https://github.com/yotamleo-org/Himmel) | C C C | 15,013 | 15,974 | 0.0 | 71% | 17% | 100% | 371 KB | 16 (+1) |
 | [pmark/arcadia](https://github.com/pmark/arcadia) | C C B | 14,906 | 15,810 | 17.1 | 78% | 3% | 98% | 337 KB | 1 (+0) |
 | [intellibitz/susi](https://github.com/intellibitz/susi) | C E C | 14,808 | 62,016 | 30.6 | 45% | 12% | 62% | 65 KB | 3 (+0) |
 | [dimipaun/fugaro](https://github.com/dimipaun/fugaro) | C F A | 14,260 | 17,326 | 84.3 | 77% | 32% | 90% | 430 KB | 1 (+0) |
@@ -215,10 +215,10 @@ _307 repos, last measured 2026-12-20. Sorted by code lines on the median day. Th
 | [schiste/Aethyme](https://github.com/schiste/Aethyme) | E F C | 4,745 | 5,941 | 18.1 | 22% | 19% | 93% | 1,125 KB | 0 (+0) |
 | [kuhlman-labs/fishhawk](https://github.com/kuhlman-labs/fishhawk) | E F B | 4,618 | 11,014 | 9.2 | 50% | 0% | 99% | 799 KB | 9 (+0) |
 | [cryptob1/graphyard](https://github.com/cryptob1/graphyard) | E E C | 4,464 | 7,743 | 0.0 | 57% | 38% | 73% | 138 KB | 1 (+0) |
-| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | E E B | 4,439 | 9,652 | 0.0 | 83% | 0% | 97% | 880 KB | 0 (+0) |
 | [nedschorus/nedschorus](https://github.com/nedschorus/nedschorus) | E C D | 4,431 | 8,082 | 66.4 | 82% | 20% | – | 294 KB | 3 (+0) |
 | [griffinwork40/agent-afk](https://github.com/griffinwork40/agent-afk) | E F A | 4,322 | 5,263 | 16.9 | 11% | 6% | 99% | 67 KB | 70 (+0) |
 | [taskqorg/taskq](https://github.com/taskqorg/taskq) | E C C | 4,306 | 50,938 | 31.0 | 75% | 0% | 95% | 538 KB | 0 (+0) |
+| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | E E B | 3,971 | 9,653 | 0.0 | 83% | 0% | 97% | 880 KB | 0 (+0) |
 | [l4ci/rota](https://github.com/l4ci/rota) | E F B | 3,930 | 5,165 | 27.2 | 30% | 2% | 74% | 68 KB | 4 (+0) |
 | [HiromiShikata/npm-cli-github-issue-tower-defence-management](https://github.com/HiromiShikata/npm-cli-github-issue-tower-defence-management) | E E A | 3,802 | 7,410 | 10.5 | 70% | 10% | 98% | 194 KB | 0 (+0) |
 | [teststuffstash/homelab](https://github.com/teststuffstash/homelab) | E E C | 3,132 | 6,216 | 25.5 | 46% | 34% | 98% | 616 KB | 0 (+0) |
@@ -290,7 +290,7 @@ _307 repos, last measured 2026-12-20. Sorted by code lines on the median day. Th
 | [AnEntrypoint/gm](https://github.com/AnEntrypoint/gm) | F F E | 206 | 524 | 0.0 | 59% | 0% | 83% | 199 KB | 1 (+0) |
 | [jonathanbranam/bridle](https://github.com/jonathanbranam/bridle) | F F C | 128 | 329 | 0.0 | 0% | 0% | 98% | 271 KB | 0 (+0) |
 | [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F B | 119 | 497 | 2.2 | 0% | 0% | 96% | 56 KB | 6 (+0) |
-| [buildd-ai/buildd](https://github.com/buildd-ai/buildd) | F F B | 107 | 1,411 | 6.9 | 0% | 0% | 99% | 644 KB | 2 (+0) |
+| [buildd-ai/buildd](https://github.com/buildd-ai/buildd) | F F B | 107 | 1,415 | 6.9 | 0% | 0% | 99% | 644 KB | 2 (+0) |
 | [jacobhausler/hermes-workflows](https://github.com/jacobhausler/hermes-workflows) | F F C | 102 | 7,682 | 9.4 | 0% | 26% | 100% | 1,058 KB | 11 (+0) |
 | [Userfrom1995/RandomLabs](https://github.com/Userfrom1995/RandomLabs) | F F C | 93 | 1,048 | 0.9 | 25% | 44% | 90% | 3,845 KB | 1 (+0) |
 | [MoRen9527/TriMetaverse](https://github.com/MoRen9527/TriMetaverse) | F F D | 78 | 6,096 | 0.0 | 0% | 0% | 0% | 254 KB | 0 (+0) |
@@ -348,7 +348,7 @@ _307 repos, last measured 2026-12-20. Sorted by code lines on the median day. Th
 | [rick-dev-creator/avala](https://github.com/rick-dev-creator/avala) | F F B | 0 | 692 | 3.1 | 0% | 0% | 83% | 1,423 KB | 1 (+0) |
 | [raiki61/works-factory](https://github.com/raiki61/works-factory) | F F C | – | – | 3.0 | – | – | 100% | 180 KB | 1 (+0) |
 | [djimit/djimitflo](https://github.com/djimit/djimitflo) | F F A | 0 | 279 | 2.8 | 40% | 0% | 100% | 386 KB | 2 (+0) |
-| [chetwerikoff/orchestrator-pack](https://github.com/chetwerikoff/orchestrator-pack) | F F B | 0 | 1,147 | 2.6 | 5% | 0% | 99% | 755 KB | 1 (+0) |
+| [chetwerikoff/orchestrator-pack](https://github.com/chetwerikoff/orchestrator-pack) | F F B | 0 | 1,135 | 2.6 | 0% | 0% | 99% | 755 KB | 1 (+0) |
 | [timerloggedout-spec/termux-monorepo](https://github.com/timerloggedout-spec/termux-monorepo) | F F C | 0 | 233,423 | 2.6 | 0% | 0% | 85% | 378 KB | 3 (+0) |
 | [wwind123/coding-review-agent-loop](https://github.com/wwind123/coding-review-agent-loop) | F F B | 0 | 275 | 2.6 | 0% | 0% | 100% | 564 KB | 13 (+0) |
 | [Flip-Engineering/baton](https://github.com/Flip-Engineering/baton) | F F C | 0 | 0 | 2.5 | – | – | 97% | 351 KB | 1 (+0) |
