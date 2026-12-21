@@ -6939,7 +6939,7 @@
 {"added": "2026-10-14", "gate": {"night_utilization": 0.718, "nights_covered": 5}, "gate_passed": "2026-10-14", "repo": "WhoSia/C3X", "source": "gharchive", "status": "active", "status_since": "2026-10-14"}
 {"added": "2026-10-13", "gate": {"night_utilization": 0.487, "nights_covered": 5}, "gate_passed": "2026-10-13", "repo": "WhoSia/MQR", "source": "gharchive", "status": "active", "status_since": "2026-10-13"}
 {"added": "2026-10-26", "gate": {"night_utilization": 0.597, "nights_covered": 6}, "gate_passed": "2026-10-26", "repo": "wicanr2/fd2_re", "source": "gharchive", "status": "active", "status_since": "2026-10-26"}
-{"added": "2026-10-10", "gate": {"night_utilization": 0.752, "nights_covered": 7}, "gate_passed": "2026-10-10", "repo": "widoriezebos/agentic-tools", "source": "gharchive", "status": "dormant", "status_since": "2026-12-21"}
+{"added": "2026-10-10", "dormant_checked": "2026-12-21", "gate": {"night_utilization": 0.752, "nights_covered": 7}, "gate_passed": "2026-10-10", "repo": "widoriezebos/agentic-tools", "source": "gharchive", "status": "dormant", "status_since": "2026-12-21"}
 {"added": "2026-10-23", "gate": {"night_utilization": 0.6, "nights_covered": 5}, "gate_passed": "2026-10-23", "repo": "wieslawsoltes/FerroUI", "source": "gharchive", "status": "active", "status_since": "2026-10-23"}
 {"added": "2026-10-10", "gate_passed": "seeded: known factory", "repo": "wieslawsoltes/SharpForge", "source": "manual", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-13", "gate": {"night_utilization": 0.796, "nights_covered": 7}, "gate_passed": "2026-10-13", "repo": "wijouyang-lab/us", "source": "gharchive", "status": "active", "status_since": "2026-10-13"}
