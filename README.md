@@ -186,7 +186,7 @@ _308 repos, last measured 2026-12-21. Sorted by code lines on the median day. Th
 | [devbasex/ai-plugins](https://github.com/devbasex/ai-plugins) | D E B | 7,846 | 14,650 | 48.1 | 42% | 0% | 100% | 617 KB | 1 (+0) |
 | [ticoteam/tico](https://github.com/ticoteam/tico) | D F B | 7,548 | 7,921 | 41.9 | 39% | 6% | 92% | 424 KB | 1 (+0) |
 | [arul28/ADE](https://github.com/arul28/ADE) | D F C | 7,543 | 11,184 | 17.2 | 32% | 14% | 99% | 8,727 KB | 147 (+0) |
-| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | D F B | 7,184 | 9,275 | 0.0 | 78% | 0% | 97% | 880 KB | 0 (+0) |
+| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | D F B | 7,270 | 9,275 | 0.0 | 78% | 0% | 97% | 880 KB | 0 (+0) |
 | [BlackBeltTechnology/pi-agent-dashboard](https://github.com/BlackBeltTechnology/pi-agent-dashboard) | D F C | 7,173 | 17,827 | 5.5 | 44% | 19% | 69% | 3,327 KB | 370 (-1) |
 | [medici-finance/assay](https://github.com/medici-finance/assay) | D F B | 7,132 | 13,490 | 22.8 | 23% | 7% | 90% | 239 KB | 7 (+0) |
 | [modu-ai/moai-adk](https://github.com/modu-ai/moai-adk) | D F C | 7,071 | 12,500 | 0.2 | 40% | 8% | 85% | 401 KB | 1,281 (+0) |
@@ -233,7 +233,6 @@ _308 repos, last measured 2026-12-21. Sorted by code lines on the median day. Th
 | [knacklabs/symphony-forge](https://github.com/knacklabs/symphony-forge) | E F C | 2,609 | 7,048 | 16.6 | 34% | 53% | 55% | 540 KB | 12 (+0) |
 | [mssoka/gru-command](https://github.com/mssoka/gru-command) | E F B | 2,586 | 23,220 | 3.6 | 13% | 0% | 87% | 1,022 KB | 0 (+0) |
 | [stranske/Orchestrator](https://github.com/stranske/Orchestrator) | E F B | 2,541 | 6,253 | 13.5 | 39% | 0% | 100% | 462 KB | 0 (+0) |
-| [repairman29/chump](https://github.com/repairman29/chump) | E F E | 2,502 | 6,395 | 14.4 | 32% | 15% | 100% | 687 KB | 0 (+0) |
 | [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw) | E F B | 2,481 | 3,534 | 9.4 | 4% | 0% | 75% | 966 KB | 15 (+0) |
 | [argszero/emrg](https://github.com/argszero/emrg) | E F B | 2,424 | 3,293 | 7.3 | 0% | 39% | 98% | 588 KB | 16 (+0) |
 | [Simon-McIntosh/reckon](https://github.com/Simon-McIntosh/reckon) | E F D | 2,367 | 3,903 | 0.0 | 31% | 0% | 0% | 3,286 KB | 0 (+0) |
@@ -258,6 +257,7 @@ _308 repos, last measured 2026-12-21. Sorted by code lines on the median day. Th
 | [pom11/hscc](https://github.com/pom11/hscc) | E F B | 1,500 | 2,935 | 14.9 | 46% | 0% | 97% | 374 KB | 8 (+0) |
 | [handline-dev/handline](https://github.com/handline-dev/handline) | E F A | 1,434 | 11,329 | 28.2 | 48% | 5% | 99% | 46 KB | 0 (+0) |
 | [gbvraju/agk](https://github.com/gbvraju/agk) | E F A | 1,349 | 1,565 | 13.9 | 0% | 0% | 96% | 292 KB | 1 (+0) |
+| [repairman29/chump](https://github.com/repairman29/chump) | E F E | 1,328 | 5,528 | 14.5 | 33% | 6% | 100% | 711 KB | 0 (+0) |
 | [rjmurillo/ai-agents](https://github.com/rjmurillo/ai-agents) | E F B | 1,326 | 24,087 | 15.2 | 55% | 0% | 100% | 1,129 KB | 51 (+0) |
 | [BlueTeam-OU/agent-fabric](https://github.com/BlueTeam-OU/agent-fabric) | E E C | 1,147 | 6,023 | 8.5 | 59% | 8% | 98% | 205 KB | 1 (+0) |
 | [cLazyZombie/aaa](https://github.com/cLazyZombie/aaa) | E F C | 1,029 | 1,525 | 0.0 | 17% | 15% | 83% | 150 KB | 0 (+0) |
@@ -290,7 +290,7 @@ _308 repos, last measured 2026-12-21. Sorted by code lines on the median day. Th
 | [maba-pag/owlbear](https://github.com/maba-pag/owlbear) | F F B | 152 | 1,259 | 5.0 | 34% | 0% | 100% | 261 KB | 3 (+0) |
 | [AnEntrypoint/gm](https://github.com/AnEntrypoint/gm) | F F E | 150 | 528 | 0.0 | 60% | 0% | 83% | 199 KB | 1 (+0) |
 | [jonathanbranam/bridle](https://github.com/jonathanbranam/bridle) | F F C | 128 | 329 | 0.0 | 0% | 0% | 98% | 271 KB | 0 (+0) |
-| [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F B | 119 | 497 | 2.2 | 0% | 0% | 96% | 56 KB | 6 (+0) |
+| [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F B | 119 | 399 | 2.0 | 36% | 0% | 96% | 56 KB | 6 (+0) |
 | [buildd-ai/buildd](https://github.com/buildd-ai/buildd) | F F B | 107 | 1,415 | 6.9 | 0% | 0% | 99% | 644 KB | 2 (+0) |
 | [Userfrom1995/RandomLabs](https://github.com/Userfrom1995/RandomLabs) | F F C | 93 | 232 | 0.8 | 36% | 64% | 90% | 3,845 KB | 1 (+0) |
 | [quadseven/loom](https://github.com/quadseven/loom) | F F C | 90 | 1,261 | 10.8 | 18% | 0% | 100% | 1,078 KB | 0 (+0) |
