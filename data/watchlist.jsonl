@@ -2215,6 +2215,7 @@
 {"added": "2026-10-23", "gate": {"night_utilization": 0.579, "nights_covered": 5}, "gate_passed": "2026-10-23", "repo": "FlareZ123/experiment-01", "source": "gharchive", "status": "active", "status_since": "2026-10-23"}
 {"added": "2026-11-17", "gate": {"night_utilization": 0.845, "nights_covered": 5}, "gate_passed": "2026-11-17", "repo": "FlareZ123/liber-primus", "source": "gharchive", "status": "active", "status_since": "2026-11-17"}
 {"added": "2026-11-25", "gate": {"night_utilization": 0.604, "nights_covered": 5}, "gate_passed": "2026-11-25", "repo": "FlareZ123/obfs", "source": "gharchive", "status": "active", "status_since": "2026-11-25"}
+{"added": "2026-12-21", "gate": {"night_utilization": 0.896, "nights_covered": 7}, "gate_passed": "2026-12-21", "repo": "FlareZ123/sniper", "source": "gharchive", "status": "active", "status_since": "2026-12-21"}
 {"added": "2026-11-10", "gate": {"night_utilization": 0.634, "nights_covered": 7}, "gate_passed": "2026-11-10", "repo": "FlareZ123/workplace-v2", "source": "gharchive", "status": "active", "status_since": "2026-11-10"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.807, "nights_covered": 7}, "gate_passed": "2026-10-10", "repo": "flash-tex/flashtex", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-13", "gate": {"night_utilization": 0.435, "nights_covered": 6}, "gate_passed": "2026-10-13", "repo": "fleetsatpro/Sonalit", "source": "gharchive", "status": "active", "status_since": "2026-10-13"}
@@ -2865,6 +2866,7 @@
 {"added": "2026-10-26", "dormant_checked": "2026-12-21", "gate": {"night_utilization": 0.51, "nights_covered": 6}, "gate_passed": "2026-10-26", "repo": "illideristudios/chief-of-stuff", "source": "gharchive", "status": "dormant", "status_since": "2026-12-07"}
 {"added": "2026-10-26", "gate": {"night_utilization": 0.478, "nights_covered": 5}, "gate_passed": "2026-10-26", "repo": "IllumaestheticJ/WreckPursuit", "source": "gharchive", "status": "active", "status_since": "2026-10-26"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.68, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "ilpanich/axiam", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
+{"added": "2026-12-21", "gate": {"night_utilization": 0.693, "nights_covered": 6}, "gate_passed": "2026-12-21", "repo": "im4codes/imcodes", "source": "source-list", "status": "active", "status_since": "2026-12-21"}
 {"added": "2026-10-21", "gate": {"night_utilization": 0.415, "nights_covered": 6}, "gate_passed": "2026-10-21", "repo": "imazen/zenmetrics", "source": "gharchive", "status": "active", "status_since": "2026-10-21"}
 {"added": "2026-10-13", "gate": {"night_utilization": 0.663, "nights_covered": 5}, "gate_passed": "2026-10-13", "repo": "imazen/zensim", "source": "gharchive", "status": "active", "status_since": "2026-10-13"}
 {"added": "2026-10-15", "gate": {"night_utilization": 0.471, "nights_covered": 5}, "gate_passed": "2026-10-15", "repo": "imfozilbek/myridauz", "source": "gharchive", "status": "active", "status_since": "2026-10-15"}
