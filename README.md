@@ -253,8 +253,8 @@ _305 repos, last measured 2026-12-22. Sorted by code lines on the median day. Th
 | [ztrange/veri](https://github.com/ztrange/veri) | E E B | 1,370 | 9,337 | 22.6 | 62% | 17% | 98% | 50 KB | 0 (+0) |
 | [teststuffstash/homelab](https://github.com/teststuffstash/homelab) | E E C | 1,356 | 4,497 | 24.1 | 52% | 0% | 97% | 616 KB | 0 (+0) |
 | [gbvraju/agk](https://github.com/gbvraju/agk) | E F A | 1,349 | 1,457 | 12.9 | 0% | 0% | 96% | 292 KB | 1 (+0) |
-| [repairman29/chump](https://github.com/repairman29/chump) | E F E | 1,328 | 5,528 | 14.5 | 33% | 6% | 100% | 711 KB | 0 (+0) |
 | [mindattic/MindAttic.Orchestrator](https://github.com/mindattic/MindAttic.Orchestrator) | E E D | 1,313 | 12,538 | 0.0 | 55% | 2% | 0% | 380 KB | 0 (+0) |
+| [repairman29/chump](https://github.com/repairman29/chump) | E F E | 1,312 | 3,378 | 14.5 | 16% | 0% | 100% | 711 KB | 0 (+0) |
 | [ijun17/centralu](https://github.com/ijun17/centralu) | E F B | 1,239 | 2,815 | 8.7 | 38% | 0% | 97% | 628 KB | 1 (+0) |
 | [cLazyZombie/aaa](https://github.com/cLazyZombie/aaa) | E F C | 1,204 | 1,595 | 0.0 | 15% | 13% | 83% | 150 KB | 0 (+0) |
 | [Simon-McIntosh/reckon](https://github.com/Simon-McIntosh/reckon) | E F D | 1,179 | 3,074 | 0.0 | 43% | 0% | 0% | 3,286 KB | 0 (+0) |
@@ -289,7 +289,7 @@ _305 repos, last measured 2026-12-22. Sorted by code lines on the median day. Th
 | [AnEntrypoint/gm](https://github.com/AnEntrypoint/gm) | F F E | 150 | 525 | 0.0 | 62% | 0% | 83% | 199 KB | 1 (+0) |
 | [Userfrom1995/RandomLabs](https://github.com/Userfrom1995/RandomLabs) | F F C | 132 | 298 | 0.8 | 0% | 54% | 90% | 3,845 KB | 1 (+0) |
 | [jonathanbranam/bridle](https://github.com/jonathanbranam/bridle) | F F C | 128 | 276 | 0.0 | 0% | 0% | 98% | 271 KB | 0 (+0) |
-| [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F B | 119 | 399 | 2.0 | 36% | 0% | 96% | 56 KB | 6 (+0) |
+| [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F B | 119 | 440 | 2.1 | 27% | 0% | 98% | 58 KB | 6 (+0) |
 | [renatobardi/oute-agent](https://github.com/renatobardi/oute-agent) | F F D | 102 | 482 | 1.1 | 0% | 0% | – | 56 KB | 0 (+0) |
 | [david-engelmann/maidan](https://github.com/david-engelmann/maidan) | F F A | 56 | 307 | 2.2 | 0% | 0% | 96% | 262 KB | 11 (+0) |
 | [zajca/pohunek](https://github.com/zajca/pohunek) | F F B | 54 | 1,864 | 7.8 | 10% | 0% | 85% | 1,236 KB | 11 (+0) |
