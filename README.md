@@ -143,9 +143,9 @@ _305 repos, last measured 2026-12-22. Sorted by code lines on the median day. Th
 | [constellation-works/orbit](https://github.com/constellation-works/orbit) | C F A | 16,623 | 28,126 | 177 | 22% | 39% | 100% | 365 KB | 25 (+0) |
 | [xianxu/ariadne](https://github.com/xianxu/ariadne) | C B D | 16,324 | 43,706 | 0.0 | 86% | 66% | – | 102 KB | 0 (+0) |
 | [kryptobaseddev/cleo](https://github.com/kryptobaseddev/cleo) | C F A | 16,117 | 19,037 | 10.9 | 28% | 6% | 100% | 350 KB | 161 (+0) |
+| [smithersai/smithers](https://github.com/smithersai/smithers) | C E B | 16,055 | 52,074 | 1.2 | 49% | 20% | 98% | 5,368 KB | 471 (+0) |
 | [favcrm/cadence](https://github.com/favcrm/cadence) | C F C | 15,555 | 20,930 | 26.6 | 5% | 0% | 100% | 562 KB | 1 (+0) |
 | [dmlguq456/hearting](https://github.com/dmlguq456/hearting) | C F C | 15,485 | 14,307 | 25.6 | 49% | 0% | 100% | 584 KB | 10 (+0) |
-| [smithersai/smithers](https://github.com/smithersai/smithers) | C F B | 15,292 | 48,889 | 0.1 | 35% | 0% | 82% | 5,368 KB | 471 (+0) |
 | [pmark/arcadia](https://github.com/pmark/arcadia) | C C A | 14,906 | 14,791 | 17.7 | 72% | 3% | 95% | 337 KB | 1 (+0) |
 | [intellibitz/susi](https://github.com/intellibitz/susi) | C E C | 14,808 | 62,016 | 30.6 | 45% | 12% | 62% | 65 KB | 3 (+0) |
 | [Small-Tale/hotsheet2](https://github.com/Small-Tale/hotsheet2) | C C B | 14,079 | 24,431 | 0.0 | 75% | 41% | 75% | 567 KB | 0 (+0) |
@@ -168,7 +168,6 @@ _305 repos, last measured 2026-12-22. Sorted by code lines on the median day. Th
 | [JosiahAllard/Agentic-Project_Manager-Kit](https://github.com/JosiahAllard/Agentic-Project_Manager-Kit) | C B D | 10,464 | 18,086 | 0.0 | 84% | 11% | – | 443 KB | 0 |
 | [alexwaumann/code-foundry](https://github.com/alexwaumann/code-foundry) | C F C | 10,372 | 33,495 | 13.7 | 42% | 5% | 65% | 348 KB | 0 (+0) |
 | [integry/propr](https://github.com/integry/propr) | D F B | 9,794 | 10,763 | 12.5 | 12% | 29% | 100% | 4,314 KB | 61 (+1) |
-| [coleam00/Archon](https://github.com/coleam00/Archon) | D F A | 9,659 | 18,517 | 35.7 | 36% | 0% | 95% | 50 KB | 24,172 (+10) |
 | [mobasak/fabrik](https://github.com/mobasak/fabrik) | D F C | 9,648 | 40,290 | 0.0 | 40% | 25% | 100% | 550 KB | 1 (+0) |
 | [Kangentic/kangentic](https://github.com/Kangentic/kangentic) | D F B | 9,521 | 22,074 | 11.5 | 5% | 13% | 99% | 643 KB | 168 (+0) |
 | [platform-q-ai/quecto](https://github.com/platform-q-ai/quecto) | D D C | 9,286 | 14,960 | 9.0 | 68% | 5% | 100% | 49 KB | 3 (+0) |
@@ -177,6 +176,7 @@ _305 repos, last measured 2026-12-22. Sorted by code lines on the median day. Th
 | [apiad/aegis](https://github.com/apiad/aegis) | D C B | 9,043 | 10,188 | 10.6 | 78% | 4% | 72% | 343 KB | 22 (+0) |
 | [Latand/delegatus](https://github.com/Latand/delegatus) | D F B | 9,026 | 20,661 | 17.2 | 60% | 6% | 97% | 1,290 KB | 46 (+0) |
 | [preloop/preloop](https://github.com/preloop/preloop) | D F B | 8,957 | 100,916 | 20.0 | 4% | 2% | 99% | 634 KB | 104 (+1) |
+| [coleam00/Archon](https://github.com/coleam00/Archon) | D F A | 8,949 | 18,276 | 34.8 | 36% | 0% | 100% | 51 KB | 24,180 (+8) |
 | [manaty/ameesh](https://github.com/manaty/ameesh) | D E B | 8,846 | 10,469 | 18.4 | 53% | 55% | 100% | 1,201 KB | 0 (+0) |
 | [Sfaiug/agentkit](https://github.com/Sfaiug/agentkit) | D D C | 8,727 | 12,150 | 54.6 | 67% | 46% | 100% | 610 KB | 3 (+0) |
 | [beadhive/beadhive](https://github.com/beadhive/beadhive) | D F D | 8,516 | 45,382 | 0.0 | 43% | 0% | 24% | 1,804 KB | 35 (+0) |
@@ -187,6 +187,7 @@ _305 repos, last measured 2026-12-22. Sorted by code lines on the median day. Th
 | [genaforvena/mishe-tauftauf](https://github.com/genaforvena/mishe-tauftauf) | D B A | 7,825 | 10,828 | 0.0 | 87% | 14% | 92% | 448 KB | 6 (+0) |
 | [qiangli/yoke](https://github.com/qiangli/yoke) | D E D | 7,680 | 9,015 | 0.0 | 56% | 11% | 0% | 623 KB | 1 (+0) |
 | [medici-finance/assay](https://github.com/medici-finance/assay) | D F B | 7,596 | 14,350 | 24.0 | 11% | 7% | 98% | 239 KB | 7 (+0) |
+| [griffinwork40/agent-afk](https://github.com/griffinwork40/agent-afk) | D F A | 7,585 | 7,175 | 17.5 | 11% | 7% | 99% | 67 KB | 70 (+0) |
 | [arul28/ADE](https://github.com/arul28/ADE) | D F C | 7,543 | 11,184 | 17.2 | 32% | 14% | 99% | 8,727 KB | 147 (+0) |
 | [dreadnought-foundry/bureau-pipeline](https://github.com/dreadnought-foundry/bureau-pipeline) | D F B | 7,471 | 10,190 | 11.7 | 3% | 18% | 100% | 1,234 KB | 0 (+0) |
 | [BlackBeltTechnology/pi-agent-dashboard](https://github.com/BlackBeltTechnology/pi-agent-dashboard) | D F C | 7,173 | 18,045 | 5.1 | 41% | 10% | 69% | 3,327 KB | 369 (-1) |
@@ -217,7 +218,6 @@ _305 repos, last measured 2026-12-22. Sorted by code lines on the median day. Th
 | [cryptob1/graphyard](https://github.com/cryptob1/graphyard) | E E C | 4,464 | 7,743 | 0.0 | 57% | 38% | 73% | 138 KB | 1 (+0) |
 | [paul-gross/blizzard](https://github.com/paul-gross/blizzard) | E F C | 4,435 | 16,462 | 13.5 | 54% | 5% | 60% | 159 KB | 7 (+0) |
 | [nedschorus/nedschorus](https://github.com/nedschorus/nedschorus) | E C D | 4,431 | 8,082 | 66.4 | 82% | 20% | – | 294 KB | 3 (+0) |
-| [griffinwork40/agent-afk](https://github.com/griffinwork40/agent-afk) | E F A | 4,322 | 5,667 | 17.2 | 11% | 6% | 99% | 67 KB | 70 (+0) |
 | [taskqorg/taskq](https://github.com/taskqorg/taskq) | E C C | 4,306 | 50,938 | 31.0 | 75% | 0% | 95% | 538 KB | 0 (+0) |
 | [kuhlman-labs/fishhawk](https://github.com/kuhlman-labs/fishhawk) | E F B | 4,183 | 8,896 | 8.8 | 27% | 0% | 98% | 804 KB | 9 (+0) |
 | [l4ci/rota](https://github.com/l4ci/rota) | E F B | 3,930 | 5,060 | 25.8 | 31% | 9% | 73% | 68 KB | 4 (+0) |
@@ -279,7 +279,7 @@ _305 repos, last measured 2026-12-22. Sorted by code lines on the median day. Th
 | [jordansmall/spindrift](https://github.com/jordansmall/spindrift) | F F B | 340 | 2,475 | 14.3 | 28% | 0% | 94% | 107 KB | 5 (+0) |
 | [tkadauke/syrus](https://github.com/tkadauke/syrus) | F F C | 328 | 3,726 | 7.0 | 0% | 0% | 67% | 273 KB | 12 (+0) |
 | [laceyenterprises/adversarial-review](https://github.com/laceyenterprises/adversarial-review) | F F B | 326 | 819 | 12.8 | 32% | 0% | 92% | 453 KB | 1 (+0) |
-| [shuhei-suzuki/rururunx](https://github.com/shuhei-suzuki/rururunx) | F F C | 254 | 590 | 0.3 | 0% | 0% | 76% | 290 KB | 0 (+0) |
+| [shuhei-suzuki/rururunx](https://github.com/shuhei-suzuki/rururunx) | F F C | 254 | 666 | 0.4 | 0% | 0% | 76% | 290 KB | 0 (+0) |
 | [dronrider/devkit](https://github.com/dronrider/devkit) | F F D | 246 | 6,919 | 0.0 | 0% | 0% | 0% | 1,321 KB | 0 (+0) |
 | [serious-alchemy/arbiter](https://github.com/serious-alchemy/arbiter) | F F B | 244 | 895 | 9.4 | 0% | 0% | 90% | 459 KB | 0 (+0) |
 | [KelpCoin/DreamLedger](https://github.com/KelpCoin/DreamLedger) | F F E | 238 | 1,363 | 3.8 | 11% | 0% | 21% | 115 KB | 0 (+0) |
@@ -326,9 +326,9 @@ _305 repos, last measured 2026-12-22. Sorted by code lines on the median day. Th
 | [gilcambe/nexia](https://github.com/gilcambe/nexia) | F F C | 0 | 746 | 7.5 | 27% | 0% | 100% | 512 KB | 0 (+0) |
 | [bogdan-alexandrescu/SwarmCloud](https://github.com/bogdan-alexandrescu/SwarmCloud) | F F B | – | – | 7.2 | – | – | 73% | 2,702 KB | 0 (+0) |
 | [buildd-ai/buildd](https://github.com/buildd-ai/buildd) | F F B | 0 | 574 | 6.8 | 0% | 0% | 99% | 644 KB | 2 (+0) |
+| [itsOmidKarami/kraft](https://github.com/itsOmidKarami/kraft) | F F B | – | – | 6.8 | 6% | 0% | 96% | 208 KB | 17 (+0) |
 | [newsdayads/tigeriq-ai-lab](https://github.com/newsdayads/tigeriq-ai-lab) | F F C | 0 | 393 | 6.8 | 0% | 0% | 99% | 578 KB | 2 (+0) |
 | [AISquare-Studio/aisquare-cli](https://github.com/AISquare-Studio/aisquare-cli) | F F B | – | – | 6.7 | – | – | 89% | 682 KB | 6 (+0) |
-| [itsOmidKarami/kraft](https://github.com/itsOmidKarami/kraft) | F F B | – | – | 6.7 | 6% | 0% | 96% | 208 KB | 17 (+1) |
 | [0xb1ob/picp](https://github.com/0xb1ob/picp) | F F B | 0 | 947 | 6.5 | 43% | 0% | 94% | 98 KB | 0 (+0) |
 | [PASAKON/Agents-Core](https://github.com/PASAKON/Agents-Core) | F F D | – | – | 6.4 | 24% | 0% | 0% | 290 KB | 0 (+0) |
 | [euron8/ai-dlc](https://github.com/euron8/ai-dlc) | F F E | 0 | 648 | 6.0 | 0% | 0% | 100% | 967 KB | 0 (+0) |
@@ -347,8 +347,8 @@ _305 repos, last measured 2026-12-22. Sorted by code lines on the median day. Th
 | [rick-dev-creator/avala](https://github.com/rick-dev-creator/avala) | F F B | 0 | 692 | 3.1 | 0% | 0% | 83% | 1,423 KB | 1 (+0) |
 | [raiki61/works-factory](https://github.com/raiki61/works-factory) | F F C | – | – | 3.0 | – | – | 100% | 180 KB | 1 (+0) |
 | [syntropic137/syntropic137](https://github.com/syntropic137/syntropic137) | F F A | 0 | 895 | 3.0 | 0% | 0% | 99% | 236 KB | 6 (+0) |
-| [timerloggedout-spec/termux-monorepo](https://github.com/timerloggedout-spec/termux-monorepo) | F F C | 0 | 224,771 | 2.7 | 0% | – | 84% | 378 KB | 3 (+0) |
 | [chetwerikoff/orchestrator-pack](https://github.com/chetwerikoff/orchestrator-pack) | F F B | 0 | 1,119 | 2.6 | 0% | 0% | 99% | 755 KB | 1 (+0) |
+| [timerloggedout-spec/termux-monorepo](https://github.com/timerloggedout-spec/termux-monorepo) | F F C | 0 | 217,356 | 2.5 | 0% | – | 84% | 378 KB | 3 (+0) |
 | [ElectricJack/agent-queue](https://github.com/ElectricJack/agent-queue) | F F B | – | – | 2.4 | – | – | 79% | 416 KB | 9 (+0) |
 | [giantswarm/beekeeper](https://github.com/giantswarm/beekeeper) | F F B | 0 | 220 | 2.4 | 0% | 0% | 100% | 22 KB | 0 (+0) |
 | [wwind123/coding-review-agent-loop](https://github.com/wwind123/coding-review-agent-loop) | F F B | 0 | 715 | 2.4 | 0% | 0% | 100% | 564 KB | 13 (+0) |
@@ -371,11 +371,11 @@ _305 repos, last measured 2026-12-22. Sorted by code lines on the median day. Th
 | [sourabhJainR/AUREN](https://github.com/sourabhJainR/AUREN) | F F B | 0 | 0 | 1.1 | 0% | 0% | 100% | 360 KB | 1 (+0) |
 | [stabem/GraphHelm](https://github.com/stabem/GraphHelm) | F F D | 0 | 57 | 1.1 | 0% | 0% | – | 454 KB | 1 (+0) |
 | [phanlemanh/acceptance-gate-kit](https://github.com/phanlemanh/acceptance-gate-kit) | F F C | – | – | 1.0 | – | – | 94% | 697 KB | 0 (+0) |
-| [uw-syfi/vibesys](https://github.com/uw-syfi/vibesys) | F F B | – | – | 0.9 | – | – | 76% | 242 KB | 151 (+0) |
 | [minhtri2710/munsu](https://github.com/minhtri2710/munsu) | F F D | 0 | 5,729 | 0.8 | 0% | 0% | 0% | 139 KB | 1 (+0) |
 | [nexus-substrate/nexus-agents](https://github.com/nexus-substrate/nexus-agents) | F F A | – | – | 0.7 | – | – | 100% | 127 KB | 27 (+0) |
 | [jianghailong-xy/orbit](https://github.com/jianghailong-xy/orbit) | F F B | – | – | 0.6 | 32% | 22% | 75% | 1,086 KB | 24 (+0) |
 | [melvenac/Self-Improving-Agent](https://github.com/melvenac/Self-Improving-Agent) | F F B | – | – | 0.6 | – | – | 98% | 127 KB | 0 (+0) |
+| [uw-syfi/vibesys](https://github.com/uw-syfi/vibesys) | F F B | – | – | 0.6 | – | – | 76% | 242 KB | 153 (+2) |
 | [AutoDevJapan/cc-pc-tools-rs](https://github.com/AutoDevJapan/cc-pc-tools-rs) | F F A | 0 | 820 | 0.5 | 0% | 0% | 97% | 370 KB | 0 (+0) |
 | [bwsalmon/silo](https://github.com/bwsalmon/silo) | F F A | – | – | 0.5 | – | – | 100% | 28 KB | 0 (+0) |
 | [cbusillo/codex-skills](https://github.com/cbusillo/codex-skills) | F F C | 0 | 54 | 0.5 | 0% | 0% | 100% | 598 KB | 5 (+0) |
