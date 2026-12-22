@@ -5807,7 +5807,7 @@
 {"added": "2026-10-10", "gate": {"night_utilization": 0.422, "nights_covered": 7}, "gate_passed": "2026-10-10", "repo": "shiftsometimber/shift-core", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-11-23", "gate": {"night_utilization": 0.595, "nights_covered": 6}, "gate_passed": "2026-11-23", "repo": "shihab-tech04/nbr-taxpay", "source": "gharchive", "status": "active", "status_since": "2026-11-23"}
 {"added": "2026-10-17", "gate": {"night_utilization": 0.597, "nights_covered": 5}, "gate_passed": "2026-10-17", "repo": "shinbaba777-prog/main-filter-results", "source": "gharchive", "status": "active", "status_since": "2026-10-17"}
-{"added": "2026-10-10", "gate": {"night_utilization": 0.66, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "shine2lay/temper-ai", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
+{"added": "2026-10-10", "gate": {"night_utilization": 0.66, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "shine2lay/temper-ai", "source": "gharchive", "status": "dormant", "status_since": "2026-12-22"}
 {"added": "2026-10-26", "gate": {"night_utilization": 0.595, "nights_covered": 6}, "gate_passed": "2026-10-26", "repo": "shine88pc/chanceblog", "source": "gharchive", "status": "active", "status_since": "2026-10-26"}
 {"added": "2026-10-16", "gate": {"night_utilization": 0.669, "nights_covered": 6}, "gate_passed": "2026-10-16", "repo": "shingo-ops/salesanchor", "source": "gharchive", "status": "active", "status_since": "2026-10-16"}
 {"added": "2026-10-24", "gate": {"night_utilization": 0.833, "nights_covered": 5}, "gate_passed": "2026-10-24", "repo": "shinycake/quill", "source": "gharchive", "status": "active", "status_since": "2026-10-24"}
