@@ -1,3 +1,4 @@
+{"added": "2026-12-23", "gate": {"night_utilization": 0.677, "nights_covered": 7}, "gate_passed": "2026-12-23", "repo": "031564264a/quantdesk", "source": "gharchive", "status": "active", "status_since": "2026-12-23"}
 {"added": "2026-10-18", "gate": {"night_utilization": 0.411, "nights_covered": 5}, "gate_passed": "2026-10-18", "repo": "07erkanoz/lifeos-folio", "source": "gharchive", "status": "active", "status_since": "2026-10-18"}
 {"added": "2026-10-13", "gate": {"night_utilization": 0.622, "nights_covered": 5}, "gate_passed": "2026-10-13", "repo": "07Rinat07/GEOLOG_GASRATIO_Pixler", "source": "gharchive", "status": "active", "status_since": "2026-10-13"}
 {"added": "2026-10-13", "gate": {"night_utilization": 0.48, "nights_covered": 6}, "gate_passed": "2026-10-13", "repo": "0916habutaro/kokosimnew", "source": "gharchive", "status": "active", "status_since": "2026-10-13"}
@@ -3475,7 +3476,9 @@
 {"added": "2026-11-17", "gate": {"night_utilization": 0.519, "nights_covered": 5}, "gate_passed": "2026-11-17", "repo": "killbill2792/aicafe", "source": "gharchive", "status": "active", "status_since": "2026-11-17"}
 {"added": "2026-11-22", "gate": {"night_utilization": 0.654, "nights_covered": 7}, "gate_passed": "2026-11-22", "repo": "Kilo-Org/cloud", "source": "gharchive", "status": "active", "status_since": "2026-11-22"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.488, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "kim-em/hex-dev", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
+{"added": "2026-12-23", "gate": {"night_utilization": 0.811, "nights_covered": 7}, "gate_passed": "2026-12-23", "repo": "kim-em/lean-verified-c-compiler", "source": "gharchive", "status": "active", "status_since": "2026-12-23"}
 {"added": "2026-10-14", "gate": {"night_utilization": 0.546, "nights_covered": 6}, "gate_passed": "2026-10-14", "repo": "kim-song-jun/matchup-sports-platform", "source": "gharchive", "status": "active", "status_since": "2026-10-14"}
+{"added": "2026-12-23", "gate": {"night_utilization": 0.745, "nights_covered": 6}, "gate_passed": "2026-12-23", "repo": "kimbbiru/handi-up", "source": "gharchive", "status": "active", "status_since": "2026-12-23"}
 {"added": "2026-10-29", "gate": {"night_utilization": 0.41, "nights_covered": 5}, "gate_passed": "2026-10-29", "repo": "kimbk01/samarket", "source": "gharchive", "status": "active", "status_since": "2026-10-29"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.642, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "Kimeiga/perfect-web", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.52, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "kimheeseo/LSCNS", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
@@ -3549,6 +3552,7 @@
 {"added": "2026-10-14", "gate": {"night_utilization": 0.413, "nights_covered": 6}, "gate_passed": "2026-10-14", "repo": "kokokoaaa/chanseo", "source": "gharchive", "status": "active", "status_since": "2026-10-14"}
 {"added": "2026-10-26", "gate": {"night_utilization": 0.426, "nights_covered": 5}, "gate_passed": "2026-10-26", "repo": "Kokushibu74/kokushibu74.github.io", "source": "gharchive", "status": "active", "status_since": "2026-10-26"}
 {"added": "2026-10-14", "gate": {"night_utilization": 0.507, "nights_covered": 6}, "gate_passed": "2026-10-14", "repo": "kolabs-dev/isim", "source": "gharchive", "status": "active", "status_since": "2026-10-14"}
+{"added": "2026-12-23", "gate": {"night_utilization": 0.63, "nights_covered": 5}, "gate_passed": "2026-12-23", "repo": "kollaborai/kollab", "source": "gharchive", "status": "active", "status_since": "2026-12-23"}
 {"added": "2026-10-17", "gate": {"night_utilization": 0.593, "nights_covered": 5}, "gate_passed": "2026-10-17", "repo": "kolrax/colony-mc", "source": "gharchive", "status": "active", "status_since": "2026-10-17"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.414, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "komekome898-web/trade", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-29", "gate": {"night_utilization": 0.625, "nights_covered": 6}, "gate_passed": "2026-10-29", "repo": "komira-ai/buildrules", "source": "gharchive", "status": "active", "status_since": "2026-10-29"}
@@ -6950,6 +6954,7 @@
 {"added": "2026-10-13", "gate": {"night_utilization": 0.796, "nights_covered": 7}, "gate_passed": "2026-10-13", "repo": "wijouyang-lab/us", "source": "gharchive", "status": "active", "status_since": "2026-10-13"}
 {"added": "2026-10-15", "gate": {"night_utilization": 0.481, "nights_covered": 6}, "gate_passed": "2026-10-15", "repo": "Wikid82/Charon", "source": "gharchive", "status": "active", "status_since": "2026-10-15"}
 {"added": "2026-10-25", "gate": {"night_utilization": 0.729, "nights_covered": 6}, "gate_passed": "2026-10-25", "repo": "wildstuff/lakelands", "source": "gharchive", "status": "active", "status_since": "2026-10-25"}
+{"added": "2026-12-23", "gate": {"night_utilization": 0.887, "nights_covered": 7}, "gate_passed": "2026-12-23", "repo": "Wildwavestylez/EuropeExplorer", "source": "gharchive", "status": "active", "status_since": "2026-12-23"}
 {"added": "2026-10-30", "gate": {"night_utilization": 0.538, "nights_covered": 5}, "gate_passed": "2026-10-30", "repo": "will00t-debug/Ua", "source": "gharchive", "status": "active", "status_since": "2026-10-30"}
 {"added": "2026-10-30", "gate": {"night_utilization": 0.727, "nights_covered": 5}, "gate_passed": "2026-10-30", "repo": "will383842/axion-ia", "source": "gharchive", "status": "active", "status_since": "2026-10-30"}
 {"added": "2026-10-16", "gate": {"night_utilization": 0.571, "nights_covered": 6}, "gate_passed": "2026-10-16", "repo": "willemkokke/livery", "source": "gharchive", "status": "active", "status_since": "2026-10-16"}
