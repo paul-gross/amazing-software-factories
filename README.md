@@ -254,7 +254,7 @@ _303 repos, last measured 2026-12-23. Sorted by code lines on the median day. Th
 | [handline-dev/handline](https://github.com/handline-dev/handline) | E F A | 1,434 | 11,329 | 28.2 | 48% | 5% | 99% | 46 KB | 0 (+0) |
 | [ztrange/veri](https://github.com/ztrange/veri) | E D B | 1,370 | 9,683 | 21.8 | 66% | 24% | 98% | 50 KB | 0 (+0) |
 | [curie-eng/curie](https://github.com/curie-eng/curie) | E F B | 1,360 | 17,115 | 11.0 | 0% | 0% | 95% | 949 KB | 54 (+0) |
-| [repairman29/chump](https://github.com/repairman29/chump) | E F E | 1,312 | 3,378 | 14.5 | 16% | 0% | 100% | 711 KB | 0 (+0) |
+| [repairman29/chump](https://github.com/repairman29/chump) | E F E | 1,312 | 2,292 | 14.5 | 0% | 0% | 100% | 711 KB | 0 (+0) |
 | [teststuffstash/homelab](https://github.com/teststuffstash/homelab) | E F C | 1,274 | 3,716 | 23.8 | 36% | 0% | 99% | 617 KB | 0 (+0) |
 | [Simon-McIntosh/reckon](https://github.com/Simon-McIntosh/reckon) | E F D | 1,179 | 3,054 | 0.0 | 44% | 0% | 0% | 3,286 KB | 0 (+0) |
 | [sidorenkoalex/artel](https://github.com/sidorenkoalex/artel) | E F B | 1,095 | 2,922 | 3.9 | 24% | 0% | 100% | 394 KB | 0 (+0) |
@@ -288,7 +288,7 @@ _303 repos, last measured 2026-12-23. Sorted by code lines on the median day. Th
 | [Sharper-Flow/concord](https://github.com/Sharper-Flow/concord) | F F A | 141 | 495 | 4.6 | 41% | 0% | 100% | 226 KB | 2 (+0) |
 | [ijun17/centralu](https://github.com/ijun17/centralu) | F F B | 135 | 2,066 | 8.0 | 37% | 0% | 97% | 628 KB | 1 (+0) |
 | [jonathanbranam/bridle](https://github.com/jonathanbranam/bridle) | F F C | 128 | 545 | 0.0 | 0% | 0% | 98% | 271 KB | 0 (+0) |
-| [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F B | 119 | 440 | 2.1 | 27% | 0% | 98% | 58 KB | 6 (+0) |
+| [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F B | 119 | 380 | 2.6 | 24% | 0% | 97% | 59 KB | 6 (+0) |
 | [renatobardi/oute-agent](https://github.com/renatobardi/oute-agent) | F F D | 102 | 339 | 1.4 | 0% | 0% | – | 56 KB | 0 (+0) |
 | [ShiroDoromoto/amenbo](https://github.com/ShiroDoromoto/amenbo) | F F C | 49 | 1,363 | 9.6 | 0% | 0% | 99% | 1,034 KB | 3 (+0) |
 | [Dicklesworthstone/ntm](https://github.com/Dicklesworthstone/ntm) | F F D | 42 | 2,012 | 0.0 | 9% | 0% | 33% | 1,692 KB | 482 (+2) |
