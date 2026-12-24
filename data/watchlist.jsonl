@@ -786,7 +786,7 @@
 {"added": "2026-10-11", "gate": {"night_utilization": 0.709, "nights_covered": 5}, "gate_passed": "2026-10-11", "repo": "Bewinxed/cawco", "source": "gharchive", "status": "active", "status_since": "2026-10-11"}
 {"added": "2026-10-18", "gate": {"night_utilization": 0.522, "nights_covered": 7}, "gate_passed": "2026-10-18", "repo": "bex-co/beancount-io", "source": "gharchive", "status": "active", "status_since": "2026-10-18"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.409, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "bex-co/bex", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
-{"added": "2026-10-18", "gate": {"night_utilization": 0.594, "nights_covered": 5}, "gate_passed": "2026-10-18", "repo": "beyond10x/conductor", "source": "gharchive", "status": "active", "status_since": "2026-10-18"}
+{"added": "2026-10-18", "gate": {"night_utilization": 0.594, "nights_covered": 5}, "gate_passed": "2026-10-18", "repo": "beyond10x/conductor", "source": "gharchive", "status": "dormant", "status_since": "2026-12-24"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.448, "nights_covered": 7}, "gate_passed": "2026-10-10", "repo": "BFi-AI-247/bfi-ai-247.github.io", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-13", "gate": {"night_utilization": 0.4, "nights_covered": 5}, "gate_passed": "2026-10-13", "repo": "bhaskarprasad386-gif/Algo-trading", "source": "gharchive", "status": "active", "status_since": "2026-10-13"}
 {"added": "2026-12-17", "gate": {"night_utilization": 0.784, "nights_covered": 6}, "gate_passed": "2026-12-17", "repo": "bhedanikhilkumar-code/video-player", "source": "gharchive", "status": "active", "status_since": "2026-12-17"}
