@@ -1682,6 +1682,7 @@
 {"added": "2026-10-17", "gate": {"night_utilization": 0.529, "nights_covered": 5}, "gate_passed": "2026-10-17", "repo": "dino3616/koeru", "source": "gharchive", "status": "active", "status_since": "2026-10-17"}
 {"added": "2026-11-19", "gate": {"night_utilization": 0.623, "nights_covered": 6}, "gate_passed": "2026-11-19", "repo": "dirtymondo-sudo/EntropyWars_Prototype", "source": "gharchive", "status": "active", "status_since": "2026-11-19"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.7, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "Disable-OP/Local-Blockman-GO-1.24.4", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
+{"added": "2026-12-24", "gate": {"night_utilization": 0.492, "nights_covered": 7}, "gate_passed": "2026-12-24", "repo": "discordwell/Hyperdraft", "source": "gharchive", "status": "active", "status_since": "2026-12-24"}
 {"added": "2026-10-25", "dormant_checked": "2026-12-24", "gate": {"night_utilization": 0.416, "nights_covered": 5}, "gate_passed": "2026-10-25", "repo": "Disesfgewu/multiagentSystem", "source": "gharchive", "status": "dormant", "status_since": "2026-11-25"}
 {"added": "2026-10-10", "dormant_checked": "2026-12-24", "gate": {"night_utilization": 0.771, "nights_covered": 7}, "gate_passed": "2026-10-10", "repo": "Disinto/disinto", "source": "gharchive", "status": "dormant", "status_since": "2026-12-08"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.407, "nights_covered": 7}, "gate_passed": "2026-10-10", "repo": "divinedavis/Find-A-Crib", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
@@ -3120,6 +3121,7 @@
 {"added": "2026-10-23", "gate": {"night_utilization": 0.668, "nights_covered": 7}, "gate_passed": "2026-10-23", "repo": "JiangNanGenius/floe-agent", "source": "gharchive", "status": "active", "status_since": "2026-10-23"}
 {"added": "2026-11-14", "gate": {"night_utilization": 0.409, "nights_covered": 6}, "gate_passed": "2026-11-14", "repo": "jig-harness/jig", "source": "gharchive", "status": "active", "status_since": "2026-11-14"}
 {"added": "2026-10-10", "gate_passed": "seeded: known factory", "repo": "jikig-ai/soleur", "source": "manual", "status": "active", "status_since": "2026-10-10"}
+{"added": "2026-12-24", "gate": {"night_utilization": 0.877, "nights_covered": 6}, "gate_passed": "2026-12-24", "repo": "jilieryuyi/go-PostScript", "source": "gharchive", "status": "active", "status_since": "2026-12-24"}
 {"added": "2026-10-18", "gate": {"night_utilization": 0.528, "nights_covered": 7}, "gate_passed": "2026-10-18", "repo": "JILLOnline/Earth-2036", "source": "gharchive", "status": "active", "status_since": "2026-10-18"}
 {"added": "2026-10-16", "gate": {"night_utilization": 0.58, "nights_covered": 7}, "gate_passed": "2026-10-16", "repo": "jimbuschman/cozmo-stack", "source": "gharchive", "status": "active", "status_since": "2026-10-16"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.838, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "jimfangx/chia-firesim-circt", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
@@ -5312,6 +5314,7 @@
 {"added": "2026-10-14", "gate": {"night_utilization": 0.56, "nights_covered": 5}, "gate_passed": "2026-10-14", "repo": "Raikaru/Persona4-Decompilation", "source": "gharchive", "status": "active", "status_since": "2026-10-14"}
 {"added": "2026-10-18", "gate": {"night_utilization": 0.807, "nights_covered": 5}, "gate_passed": "2026-10-18", "repo": "raiki61/works-factory", "source": "gharchive", "status": "archived", "status_since": "2026-12-06"}
 {"added": "2026-10-30", "gate": {"night_utilization": 0.612, "nights_covered": 5}, "gate_passed": "2026-10-30", "repo": "Rain-ziyu/shubian", "source": "gharchive", "status": "active", "status_since": "2026-10-30"}
+{"added": "2026-12-24", "gate": {"night_utilization": 0.548, "nights_covered": 7}, "gate_passed": "2026-12-24", "repo": "rainerp-com/2rain-greenfield", "source": "gharchive", "status": "active", "status_since": "2026-12-24"}
 {"added": "2026-10-20", "gate": {"night_utilization": 0.648, "nights_covered": 5}, "gate_passed": "2026-10-20", "repo": "raiseCatError/notMyShell", "source": "gharchive", "status": "active", "status_since": "2026-10-20"}
 {"added": "2026-10-16", "gate": {"night_utilization": 0.879, "nights_covered": 6}, "gate_passed": "2026-10-16", "repo": "rajazain454/binance", "source": "gharchive", "status": "active", "status_since": "2026-10-16"}
 {"added": "2026-11-24", "gate": {"night_utilization": 0.476, "nights_covered": 6}, "gate_passed": "2026-11-24", "repo": "rajeevp727/turnova-platform", "source": "gharchive", "status": "active", "status_since": "2026-11-24"}
@@ -5693,6 +5696,7 @@
 {"added": "2026-10-20", "gate": {"night_utilization": 0.469, "nights_covered": 5}, "gate_passed": "2026-10-20", "repo": "sbstndalton/noevia-core", "source": "gharchive", "status": "active", "status_since": "2026-10-20"}
 {"added": "2026-10-16", "gate": {"night_utilization": 0.43, "nights_covered": 6}, "gate_passed": "2026-10-16", "repo": "sbstndalton/noevia-rs", "source": "gharchive", "status": "active", "status_since": "2026-10-16"}
 {"added": "2026-10-25", "gate": {"night_utilization": 0.691, "nights_covered": 5}, "gate_passed": "2026-10-25", "repo": "ScaleDockHQ/better-supabase", "source": "gharchive", "status": "active", "status_since": "2026-10-25"}
+{"added": "2026-12-24", "gate": {"night_utilization": 0.862, "nights_covered": 7}, "gate_passed": "2026-12-24", "repo": "scaramalac/truck-provider-lease-purchase-os", "source": "gharchive", "status": "active", "status_since": "2026-12-24"}
 {"added": "2026-10-17", "gate": {"night_utilization": 0.83, "nights_covered": 5}, "gate_passed": "2026-10-17", "repo": "scarf005/bn-client-egui", "source": "gharchive", "status": "active", "status_since": "2026-10-17"}
 {"added": "2026-10-18", "gate": {"night_utilization": 0.631, "nights_covered": 5}, "gate_passed": "2026-10-18", "repo": "scarletnx/ScarletNX", "source": "gharchive", "status": "active", "status_since": "2026-10-18"}
 {"added": "2026-10-22", "gate": {"night_utilization": 0.69, "nights_covered": 5}, "gate_passed": "2026-10-22", "repo": "scbrown/quipu", "source": "gharchive", "status": "active", "status_since": "2026-10-22"}
