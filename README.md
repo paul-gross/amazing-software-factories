@@ -251,7 +251,6 @@ _303 repos, last measured 2026-12-24. Sorted by code lines on the median day. Th
 | [pom11/hscc](https://github.com/pom11/hscc) | E F B | 1,500 | 3,577 | 10.1 | 39% | 0% | 84% | 403 KB | 8 (+0) |
 | [handline-dev/handline](https://github.com/handline-dev/handline) | E F A | 1,434 | 11,329 | 28.2 | 48% | 5% | 99% | 46 KB | 0 (+0) |
 | [mindattic/MindAttic.Orchestrator](https://github.com/mindattic/MindAttic.Orchestrator) | E E D | 1,313 | 7,498 | 0.0 | 55% | 3% | 0% | 388 KB | 0 (+0) |
-| [repairman29/chump](https://github.com/repairman29/chump) | E F E | 1,312 | 2,292 | 14.5 | 0% | 0% | 100% | 711 KB | 0 (+0) |
 | [ztrange/veri](https://github.com/ztrange/veri) | E C B | 1,291 | 9,743 | 21.7 | 71% | 26% | 99% | 50 KB | 0 (+0) |
 | [teststuffstash/homelab](https://github.com/teststuffstash/homelab) | E E C | 1,274 | 3,316 | 25.1 | 53% | 0% | 97% | 613 KB | 0 (+0) |
 | [cLazyZombie/aaa](https://github.com/cLazyZombie/aaa) | E F C | 1,204 | 1,287 | 0.0 | 10% | 0% | 77% | 150 KB | 0 (+0) |
@@ -263,6 +262,7 @@ _303 repos, last measured 2026-12-24. Sorted by code lines on the median day. Th
 | [Cheekyfellastef/stephan-os](https://github.com/Cheekyfellastef/stephan-os) | E F B | 1,002 | 7,694 | 4.6 | 0% | 0% | 94% | 648 KB | 0 (+0) |
 | [verkyyi/claude-fleet](https://github.com/verkyyi/claude-fleet) | F F C | 964 | 4,032 | 12.9 | 66% | 13% | 98% | 660 KB | 2 (+0) |
 | [nikhilsoman/synlynk](https://github.com/nikhilsoman/synlynk) | F E B | 945 | 12,880 | 13.2 | 72% | 0% | 85% | 302 KB | 1 (+0) |
+| [repairman29/chump](https://github.com/repairman29/chump) | F F E | 908 | 1,766 | 14.4 | 0% | 0% | 100% | 711 KB | 0 (+0) |
 | [jordansmall/spindrift](https://github.com/jordansmall/spindrift) | F E B | 880 | 5,015 | 16.0 | 63% | 0% | 91% | 108 KB | 5 (+0) |
 | [takecchi/alteroid](https://github.com/takecchi/alteroid) | F F A | 818 | 3,149 | 3.8 | 24% | 0% | 97% | 378 KB | 1 (+0) |
 | [ptr727/ProjectTemplate](https://github.com/ptr727/ProjectTemplate) | F F B | 809 | 1,722 | 13.6 | 0% | 0% | 98% | 134 KB | 1 (+0) |
@@ -272,6 +272,7 @@ _303 repos, last measured 2026-12-24. Sorted by code lines on the median day. Th
 | [BlueTeam-OU/agent-fabric](https://github.com/BlueTeam-OU/agent-fabric) | F F C | 690 | 4,520 | 8.1 | 48% | 14% | 98% | 211 KB | 1 (+0) |
 | [charlieanna/autocode](https://github.com/charlieanna/autocode) | F F C | 652 | 5,447 | 12.8 | 26% | 0% | 94% | 169 KB | 1 (+0) |
 | [rjwalters/loom](https://github.com/rjwalters/loom) | F F C | 593 | 1,815 | 23.7 | 48% | 0% | 99% | 705 KB | 13 (+0) |
+| [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F B | 477 | 862 | 2.8 | 14% | 0% | 97% | 59 KB | 6 (+0) |
 | [martin-beck/agent-workflow-coordinator](https://github.com/martin-beck/agent-workflow-coordinator) | F F C | 471 | 1,231 | 0.7 | 35% | 0% | 94% | 194 KB | 0 (+0) |
 | [yukimemi/magi](https://github.com/yukimemi/magi) | F F C | 405 | 518 | 8.4 | 0% | 0% | 97% | 1,157 KB | 2 (+0) |
 | [curie-eng/curie](https://github.com/curie-eng/curie) | F F B | 348 | 7,527 | 10.8 | 0% | 0% | 96% | 949 KB | 54 (+0) |
@@ -285,7 +286,6 @@ _303 repos, last measured 2026-12-24. Sorted by code lines on the median day. Th
 | [leshchenko1979/opencrabs-dev-factory](https://github.com/leshchenko1979/opencrabs-dev-factory) | F F D | 204 | 851 | 0.9 | 27% | 0% | – | 181 KB | 0 (+0) |
 | [Userfrom1995/RandomLabs](https://github.com/Userfrom1995/RandomLabs) | F F C | 184 | 335 | 0.8 | 0% | 50% | 90% | 3,845 KB | 1 (+0) |
 | [Sharper-Flow/concord](https://github.com/Sharper-Flow/concord) | F F A | 172 | 495 | 4.6 | 41% | 0% | 100% | 226 KB | 2 (+0) |
-| [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F B | 119 | 380 | 2.6 | 24% | 0% | 97% | 59 KB | 6 (+0) |
 | [renatobardi/oute-agent](https://github.com/renatobardi/oute-agent) | F F D | 102 | 214 | 1.6 | 0% | 0% | – | 56 KB | 0 (+0) |
 | [ijun17/centralu](https://github.com/ijun17/centralu) | F F B | 73 | 1,043 | 7.0 | 0% | 0% | 98% | 629 KB | 1 (+0) |
 | [ShiroDoromoto/amenbo](https://github.com/ShiroDoromoto/amenbo) | F F C | 49 | 1,363 | 9.5 | 0% | 0% | 99% | 1,034 KB | 3 (+0) |
