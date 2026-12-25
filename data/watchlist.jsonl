@@ -5832,7 +5832,7 @@
 {"added": "2026-10-24", "gate": {"night_utilization": 0.833, "nights_covered": 5}, "gate_passed": "2026-10-24", "repo": "shinycake/quill", "source": "gharchive", "status": "active", "status_since": "2026-10-24"}
 {"added": "2026-10-18", "gate": {"night_utilization": 0.693, "nights_covered": 5}, "gate_passed": "2026-10-18", "repo": "ShinyQ/ShinyQ-HQ", "source": "gharchive", "status": "active", "status_since": "2026-10-18"}
 {"added": "2026-11-27", "gate": {"night_utilization": 0.886, "nights_covered": 7}, "gate_passed": "2026-11-27", "repo": "shinyredapples/intakt", "source": "gharchive", "status": "active", "status_since": "2026-11-27"}
-{"added": "2026-10-10", "gate_passed": "seeded: known factory", "repo": "ShipfoxHQ/shipfox", "source": "manual", "status": "dormant", "status_since": "2026-12-25"}
+{"added": "2026-10-10", "dormant_checked": "2026-12-25", "gate_passed": "seeded: known factory", "repo": "ShipfoxHQ/shipfox", "source": "manual", "status": "dormant", "status_since": "2026-12-25"}
 {"added": "2026-12-11", "gate": {"night_utilization": 0.472, "nights_covered": 5}, "gate_passed": "2026-12-11", "repo": "shipmill/shipmill", "source": "gharchive", "status": "active", "status_since": "2026-12-11"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.477, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "ShiroDoromoto/amenbo", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-21", "gate": {"night_utilization": 0.631, "nights_covered": 7}, "gate_passed": "2026-10-21", "repo": "ShivaeDev/platform", "source": "gharchive", "status": "active", "status_since": "2026-10-21"}
