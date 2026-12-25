@@ -125,6 +125,7 @@
 {"added": "2026-10-11", "gate": {"night_utilization": 0.665, "nights_covered": 5}, "gate_passed": "2026-10-11", "repo": "abbyshade111/StackVet", "source": "gharchive", "status": "active", "status_since": "2026-10-11"}
 {"added": "2026-10-16", "gate": {"night_utilization": 0.667, "nights_covered": 5}, "gate_passed": "2026-10-16", "repo": "AbdelmonemAwad/os-xgs-npu", "source": "gharchive", "status": "active", "status_since": "2026-10-16"}
 {"added": "2026-10-18", "gate": {"night_utilization": 0.571, "nights_covered": 5}, "gate_passed": "2026-10-18", "repo": "AbdelrhmanAh7/FlowLine_Web", "source": "gharchive", "status": "active", "status_since": "2026-10-18"}
+{"added": "2026-12-25", "gate": {"night_utilization": 0.731, "nights_covered": 6}, "gate_passed": "2026-12-25", "repo": "Abdes77/System_infra", "source": "gharchive", "status": "active", "status_since": "2026-12-25"}
 {"added": "2026-10-13", "gate": {"night_utilization": 0.554, "nights_covered": 5}, "gate_passed": "2026-10-13", "repo": "abdulrahmanalturify-boop/trading-bot-v5", "source": "gharchive", "status": "active", "status_since": "2026-10-13"}
 {"added": "2026-10-11", "gate": {"night_utilization": 0.679, "nights_covered": 6}, "gate_passed": "2026-10-11", "repo": "AbdulrahmanAmer/matter-of-place", "source": "gharchive", "status": "active", "status_since": "2026-10-11"}
 {"added": "2026-10-16", "gate": {"night_utilization": 0.41, "nights_covered": 5}, "gate_passed": "2026-10-16", "repo": "Abdulrahmanelsayyad/sirati", "source": "gharchive", "status": "active", "status_since": "2026-10-16"}
@@ -2518,6 +2519,7 @@
 {"added": "2026-10-18", "gate": {"night_utilization": 0.42, "nights_covered": 5}, "gate_passed": "2026-10-18", "repo": "GorboGreeblis/GreeblisTown", "source": "gharchive", "status": "active", "status_since": "2026-10-18"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.967, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "gorgo-dotcom/geb", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-27", "gate": {"night_utilization": 0.471, "nights_covered": 5}, "gate_passed": "2026-10-27", "repo": "goslingmanagment/hub", "source": "gharchive", "status": "active", "status_since": "2026-10-27"}
+{"added": "2026-12-25", "gate": {"night_utilization": 0.767, "nights_covered": 7}, "gate_passed": "2026-12-25", "repo": "Gosu1-66/trading-su", "source": "gharchive", "status": "active", "status_since": "2026-12-25"}
 {"added": "2026-10-15", "gate": {"night_utilization": 0.763, "nights_covered": 5}, "gate_passed": "2026-10-15", "repo": "gosuda/dalgona", "source": "gharchive", "status": "active", "status_since": "2026-10-15"}
 {"added": "2026-10-22", "gate": {"night_utilization": 0.471, "nights_covered": 5}, "gate_passed": "2026-10-22", "repo": "GoSync-Inc/deedkit", "source": "gharchive", "status": "active", "status_since": "2026-10-22"}
 {"added": "2026-10-14", "gate": {"night_utilization": 0.553, "nights_covered": 5}, "gate_passed": "2026-10-14", "repo": "gotempsh/temps", "source": "gharchive", "status": "active", "status_since": "2026-10-14"}
@@ -3669,6 +3671,7 @@
 {"added": "2026-10-10", "gate": {"night_utilization": 0.52, "nights_covered": 7}, "gate_passed": "2026-10-10", "repo": "labombademario/Dehesa-Index", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-16", "gate": {"night_utilization": 0.839, "nights_covered": 7}, "gate_passed": "2026-10-16", "repo": "LACALUT-AUSTRALIA/lacalut-australia.github.io", "source": "gharchive", "status": "active", "status_since": "2026-10-16"}
 {"added": "2026-10-23", "gate": {"night_utilization": 0.863, "nights_covered": 6}, "gate_passed": "2026-10-23", "repo": "laceyenterprises/adversarial-review", "source": "gharchive", "status": "active", "status_since": "2026-10-23"}
+{"added": "2026-12-25", "gate": {"night_utilization": 0.779, "nights_covered": 7}, "gate_passed": "2026-12-25", "repo": "lachupe/indemma", "source": "gharchive", "status": "active", "status_since": "2026-12-25"}
 {"added": "2026-10-28", "gate": {"night_utilization": 0.424, "nights_covered": 7}, "gate_passed": "2026-10-28", "repo": "LAERCIOREHEM/formuladogol", "source": "gharchive", "status": "active", "status_since": "2026-10-28"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.517, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "lagz0ne/tinkered", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-16", "gate": {"night_utilization": 0.528, "nights_covered": 5}, "gate_passed": "2026-10-16", "repo": "LAIxai/MeOS", "source": "gharchive", "status": "active", "status_since": "2026-10-16"}
@@ -6598,6 +6601,7 @@
 {"added": "2026-10-10", "gate": {"night_utilization": 0.756, "nights_covered": 7}, "gate_passed": "2026-10-10", "repo": "trevorotts1/openclaw-onboarding", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.593, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "TriliumNext/Trilium", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-11-23", "gate": {"night_utilization": 0.807, "nights_covered": 6}, "gate_passed": "2026-11-23", "repo": "Trillion-X/trillion-workshop", "source": "gharchive", "status": "active", "status_since": "2026-11-23"}
+{"added": "2026-12-25", "gate": {"night_utilization": 0.686, "nights_covered": 5}, "gate_passed": "2026-12-25", "repo": "TrillionniumFoundation/HeptaKernel", "source": "gharchive", "status": "active", "status_since": "2026-12-25"}
 {"added": "2026-11-23", "gate": {"night_utilization": 0.636, "nights_covered": 7}, "gate_passed": "2026-11-23", "repo": "trina-app/trina-ax", "source": "gharchive", "status": "active", "status_since": "2026-11-23"}
 {"added": "2026-10-26", "gate": {"night_utilization": 0.459, "nights_covered": 6}, "gate_passed": "2026-10-26", "repo": "Trinity-S-AI-DNA/t27", "source": "gharchive", "status": "active", "status_since": "2026-10-26"}
 {"added": "2026-10-30", "gate": {"night_utilization": 0.418, "nights_covered": 5}, "gate_passed": "2026-10-30", "repo": "TriplexCorp/XMesh-Nexus", "source": "gharchive", "status": "active", "status_since": "2026-10-30"}
