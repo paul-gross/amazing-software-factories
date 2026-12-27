@@ -481,7 +481,7 @@
 {"added": "2026-10-28", "gate": {"night_utilization": 0.818, "nights_covered": 6}, "gate_passed": "2026-10-28", "repo": "aomukai/UO-Sanctuary", "source": "gharchive", "status": "active", "status_since": "2026-10-28"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.623, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "aosama/astronomical", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.529, "nights_covered": 5}, "gate_passed": "2026-10-10", "repo": "aowvn-10diem/aowvn-monika", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
-{"added": "2026-10-10", "gate_passed": "seeded: known factory", "repo": "Apeloff1/Skeleton", "source": "manual", "status": "active", "status_since": "2026-10-10"}
+{"added": "2026-10-10", "gate_passed": "seeded: known factory", "repo": "Apeloff1/Skeleton", "source": "manual", "status": "dormant", "status_since": "2026-12-27"}
 {"added": "2026-10-15", "gate": {"night_utilization": 0.558, "nights_covered": 5}, "gate_passed": "2026-10-15", "repo": "apexearth/bar-ai", "source": "gharchive", "status": "active", "status_since": "2026-10-15"}
 {"added": "2026-10-11", "gate": {"night_utilization": 0.409, "nights_covered": 6}, "gate_passed": "2026-10-11", "repo": "apextrader01/shortmarket", "source": "gharchive", "status": "active", "status_since": "2026-10-11"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.73, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "aphrollo/aphrollo-tools", "source": "gharchive", "status": "archived", "status_since": "2026-11-05"}
