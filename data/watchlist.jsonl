@@ -2743,7 +2743,7 @@
 {"added": "2026-11-23", "gate": {"night_utilization": 0.687, "nights_covered": 7}, "gate_passed": "2026-11-23", "repo": "HivemindOS-Agents/hivepunk-632", "source": "gharchive", "status": "active", "status_since": "2026-11-23"}
 {"added": "2026-10-14", "gate": {"night_utilization": 0.634, "nights_covered": 5}, "gate_passed": "2026-10-14", "repo": "hizbyavuz/-avci2-v2", "source": "gharchive", "status": "active", "status_since": "2026-10-14"}
 {"added": "2026-10-29", "gate": {"night_utilization": 0.449, "nights_covered": 5}, "gate_passed": "2026-10-29", "repo": "HJeon139/postbox", "source": "gharchive", "status": "active", "status_since": "2026-10-29"}
-{"added": "2026-10-16", "gate": {"night_utilization": 0.726, "nights_covered": 5}, "gate_passed": "2026-10-16", "repo": "HJewkes/agent-chat", "source": "gharchive", "status": "active", "status_since": "2026-10-16"}
+{"added": "2026-10-16", "gate": {"night_utilization": 0.726, "nights_covered": 5}, "gate_passed": "2026-10-16", "repo": "HJewkes/agent-chat", "source": "gharchive", "status": "dormant", "status_since": "2026-12-27"}
 {"added": "2026-10-13", "gate": {"night_utilization": 0.481, "nights_covered": 6}, "gate_passed": "2026-10-13", "repo": "HJewkes/titan-design", "source": "gharchive", "status": "active", "status_since": "2026-10-13"}
 {"added": "2026-10-16", "gate": {"night_utilization": 0.759, "nights_covered": 7}, "gate_passed": "2026-10-16", "repo": "HJewkes/titan-platform", "source": "gharchive", "status": "active", "status_since": "2026-10-16"}
 {"added": "2026-10-27", "gate": {"night_utilization": 0.526, "nights_covered": 7}, "gate_passed": "2026-10-27", "repo": "hjung3113/analytics-platform", "source": "gharchive", "status": "active", "status_since": "2026-10-27"}
