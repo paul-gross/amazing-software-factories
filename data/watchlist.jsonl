@@ -6960,7 +6960,7 @@
 {"added": "2026-10-26", "gate": {"night_utilization": 0.466, "nights_covered": 5}, "gate_passed": "2026-10-26", "repo": "webgrip/homelab-cluster", "source": "gharchive", "status": "active", "status_since": "2026-10-26"}
 {"added": "2026-10-26", "gate": {"night_utilization": 0.434, "nights_covered": 5}, "gate_passed": "2026-10-26", "repo": "webunclogmecom/supabase", "source": "gharchive", "status": "active", "status_since": "2026-10-26"}
 {"added": "2026-10-20", "gate": {"night_utilization": 0.417, "nights_covered": 5}, "gate_passed": "2026-10-20", "repo": "wecreates/content-control", "source": "gharchive", "status": "active", "status_since": "2026-10-20"}
-{"added": "2026-10-22", "gate": {"night_utilization": 0.712, "nights_covered": 6}, "gate_passed": "2026-10-22", "repo": "wecreates/Money-factory", "source": "gharchive", "status": "active", "status_since": "2026-10-22"}
+{"added": "2026-10-22", "gate": {"night_utilization": 0.712, "nights_covered": 6}, "gate_passed": "2026-10-22", "repo": "wecreates/Money-factory", "source": "gharchive", "status": "dormant", "status_since": "2026-12-27"}
 {"added": "2026-10-15", "gate": {"night_utilization": 0.512, "nights_covered": 5}, "gate_passed": "2026-10-15", "repo": "weekssa/OPRA-EQ-for-UAPP", "source": "gharchive", "status": "active", "status_since": "2026-10-15"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.779, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "Weichwolf/outshine", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
 {"added": "2026-10-10", "gate": {"night_utilization": 0.734, "nights_covered": 6}, "gate_passed": "2026-10-10", "repo": "Weichwolf/wasm-fist", "source": "gharchive", "status": "active", "status_since": "2026-10-10"}
