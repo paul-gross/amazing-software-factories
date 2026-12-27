@@ -248,7 +248,7 @@ _294 repos, last measured 2026-12-27. Sorted by code lines on the median day. Th
 | [TrebuchetDynamics/autowork](https://github.com/TrebuchetDynamics/autowork) | E F D | 1,741 | 10,006 | 0.0 | 17% | 7% | 0% | 535 KB | 1 (+0) |
 | [dronrider/devkit](https://github.com/dronrider/devkit) | E F D | 1,688 | 18,304 | 0.0 | 0% | 0% | 0% | 1,322 KB | 0 (+0) |
 | [lukemcqueen/hermes-cortex](https://github.com/lukemcqueen/hermes-cortex) | E F D | 1,649 | 4,309 | 0.0 | 47% | 15% | 0% | 474 KB | 4 (+0) |
-| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | E F B | 1,610 | 10,613 | 0.0 | 66% | 0% | 97% | 1,025 KB | 0 (+0) |
+| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | E F B | 1,610 | 10,626 | 0.0 | 69% | 0% | 97% | 1,025 KB | 0 (+0) |
 | [jordansmall/spindrift](https://github.com/jordansmall/spindrift) | E E B | 1,469 | 5,231 | 14.2 | 51% | 0% | 79% | 108 KB | 5 (+0) |
 | [handline-dev/handline](https://github.com/handline-dev/handline) | E F A | 1,434 | 11,329 | 28.2 | 48% | 5% | 99% | 46 KB | 0 (+0) |
 | [ztrange/veri](https://github.com/ztrange/veri) | E C B | 1,414 | 18,605 | 24.5 | 82% | 11% | 98% | 37 KB | 0 (+0) |
@@ -267,7 +267,7 @@ _294 repos, last measured 2026-12-27. Sorted by code lines on the median day. Th
 | [Egoushka/chargehand](https://github.com/Egoushka/chargehand) | F F A | 820 | 1,273 | 8.9 | 12% | 0% | 92% | 83 KB | 1 (+0) |
 | [takecchi/alteroid](https://github.com/takecchi/alteroid) | F F A | 818 | 3,163 | 4.3 | 50% | 0% | 98% | 378 KB | 1 (+0) |
 | [zajca/pohunek](https://github.com/zajca/pohunek) | F F B | 794 | 17,092 | 7.4 | 62% | 0% | 86% | 1,237 KB | 11 (+0) |
-| [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F B | 792 | 1,868 | 3.4 | 30% | 0% | 97% | 59 KB | 7 (+1) |
+| [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F B | 792 | 1,903 | 3.4 | 29% | 0% | 97% | 59 KB | 7 (+0) |
 | [JacobStephens2/thirdshift](https://github.com/JacobStephens2/thirdshift) | F F B | 705 | 2,422 | 5.4 | 11% | 19% | 100% | 688 KB | 6 (+0) |
 | [sainteye/clawdline](https://github.com/sainteye/clawdline) | F F C | 696 | 855 | 0.0 | 0% | 0% | 56% | 20,387 KB | 4 (+0) |
 | [charlieanna/autocode](https://github.com/charlieanna/autocode) | F E C | 652 | 1,338 | 11.3 | 42% | 0% | 94% | 169 KB | 1 (+0) |
@@ -292,7 +292,7 @@ _294 repos, last measured 2026-12-27. Sorted by code lines on the median day. Th
 | [Sharper-Flow/concord](https://github.com/Sharper-Flow/concord) | F F A | 140 | 1,403 | 5.2 | 29% | 0% | 100% | 226 KB | 2 (+0) |
 | [kurone-kito/idd-skill](https://github.com/kurone-kito/idd-skill) | F F E | 122 | 1,593 | 5.0 | 33% | 0% | 85% | 657 KB | 12 (+0) |
 | [yogata/agent-dev-flow](https://github.com/yogata/agent-dev-flow) | F F C | 116 | 3,311 | 5.4 | 0% | 0% | 100% | 100 KB | 0 (+0) |
-| [repairman29/chump](https://github.com/repairman29/chump) | F F E | 99 | 1,359 | 14.1 | 0% | 0% | 100% | 711 KB | 0 (+0) |
+| [repairman29/chump](https://github.com/repairman29/chump) | F F E | 99 | 3,169 | 14.0 | 0% | 0% | 100% | 711 KB | 0 (+0) |
 | [ijun17/centralu](https://github.com/ijun17/centralu) | F F B | 73 | 8,281 | 9.0 | 27% | 0% | 96% | 629 KB | 1 (+0) |
 | [jonathanbranam/bridle](https://github.com/jonathanbranam/bridle) | F F C | 61 | 908 | 0.0 | 31% | 0% | 92% | 276 KB | 0 (+0) |
 | [leshchenko1979/opencrabs-dev-factory](https://github.com/leshchenko1979/opencrabs-dev-factory) | F F D | 42 | 931 | 0.5 | 0% | 0% | – | 181 KB | 0 (+0) |
