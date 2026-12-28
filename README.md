@@ -184,9 +184,9 @@ _295 repos, last measured 2026-12-28. Sorted by code lines on the median day. Th
 | [Small-Tale/hotsheet2](https://github.com/Small-Tale/hotsheet2) | D F B | 8,782 | 14,181 | 0.0 | 61% | 0% | 76% | 572 KB | 0 (+0) |
 | [picoduck/wollipog](https://github.com/picoduck/wollipog) | D D B | 8,397 | 10,625 | 11.7 | 60% | 33% | 100% | 2,055 KB | 3 (+0) |
 | [dmlguq456/hearting](https://github.com/dmlguq456/hearting) | D E C | 8,265 | 18,116 | 33.1 | 44% | 2% | 99% | 630 KB | 10 (+0) |
+| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | D F B | 8,178 | 15,678 | 0.0 | 73% | 5% | 97% | 1,039 KB | 0 (+0) |
 | [medici-finance/assay](https://github.com/medici-finance/assay) | D F A | 8,042 | 31,290 | 23.5 | 12% | 11% | 94% | 242 KB | 7 (+0) |
 | [taneliang/farcooler](https://github.com/taneliang/farcooler) | D F C | 7,916 | 20,348 | 0.0 | 79% | 0% | 84% | 590 KB | 1 (+0) |
-| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | D F B | 7,873 | 15,404 | 0.0 | 69% | 5% | 97% | 1,039 KB | 0 (+0) |
 | [arul28/ADE](https://github.com/arul28/ADE) | D F C | 7,543 | 11,184 | 17.2 | 32% | 14% | 99% | 8,727 KB | 147 (+0) |
 | [Eden-Sun/agents-manager](https://github.com/Eden-Sun/agents-manager) | D D A | 7,540 | 10,681 | 2.9 | 66% | 0% | 86% | 249 KB | 2 (+0) |
 | [favcrm/cadence](https://github.com/favcrm/cadence) | D F C | 7,481 | 8,202 | 20.4 | 30% | 0% | 100% | 562 KB | 1 (+0) |
@@ -268,7 +268,7 @@ _295 repos, last measured 2026-12-28. Sorted by code lines on the median day. Th
 | [ptr727/ProjectTemplate](https://github.com/ptr727/ProjectTemplate) | F F B | 884 | 2,220 | 13.1 | 0% | 11% | 100% | 134 KB | 1 (+0) |
 | [takecchi/alteroid](https://github.com/takecchi/alteroid) | F F A | 818 | 3,209 | 4.1 | 48% | 0% | 98% | 378 KB | 1 (+0) |
 | [zajca/pohunek](https://github.com/zajca/pohunek) | F F B | 794 | 17,167 | 7.1 | 64% | 0% | 88% | 1,236 KB | 11 (+0) |
-| [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F B | 792 | 1,903 | 3.4 | 29% | 0% | 97% | 59 KB | 7 (+0) |
+| [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F D | 770 | 1,783 | 3.4 | 30% | 0% | – | 59 KB | 7 (+0) |
 | [vtmocanu/uzi](https://github.com/vtmocanu/uzi) | F F B | 758 | 7,812 | 9.6 | 55% | 16% | 97% | 2,296 KB | 263 (+1) |
 | [dreadnought-foundry/bureau-pipeline](https://github.com/dreadnought-foundry/bureau-pipeline) | F F B | 660 | 5,839 | 13.2 | 43% | 0% | 100% | 1,277 KB | 0 (+0) |
 | [G-Eskayo/marvin](https://github.com/G-Eskayo/marvin) | F F B | 635 | 2,423 | 6.4 | 19% | 0% | 97% | 140 KB | 3 (+0) |
@@ -283,6 +283,7 @@ _295 repos, last measured 2026-12-28. Sorted by code lines on the median day. Th
 | [sainteye/clawdline](https://github.com/sainteye/clawdline) | F F C | 386 | 777 | 0.0 | 0% | 0% | 56% | 20,387 KB | 4 (+0) |
 | [Sharper-Flow/concord](https://github.com/Sharper-Flow/concord) | F F A | 366 | 1,630 | 5.4 | 25% | 0% | 100% | 226 KB | 2 (+0) |
 | [andromarces/agent-loops](https://github.com/andromarces/agent-loops) | F F D | 362 | 3,800 | 10.1 | 25% | 0% | – | 128 KB | 3 (+0) |
+| [repairman29/chump](https://github.com/repairman29/chump) | F F E | 338 | 3,313 | 13.9 | 0% | 0% | 100% | 722 KB | 0 (+0) |
 | [charlieanna/autocode](https://github.com/charlieanna/autocode) | F F C | 298 | 496 | 10.9 | 48% | 0% | 96% | 169 KB | 1 (+0) |
 | [jonathanbranam/bridle](https://github.com/jonathanbranam/bridle) | F F C | 275 | 991 | 0.0 | 22% | 0% | 92% | 276 KB | 0 (+0) |
 | [serious-alchemy/arbiter](https://github.com/serious-alchemy/arbiter) | F F B | 244 | 895 | 9.4 | 0% | 0% | 90% | 459 KB | 0 (+0) |
@@ -292,7 +293,6 @@ _295 repos, last measured 2026-12-28. Sorted by code lines on the median day. Th
 | [ShiroDoromoto/amenbo](https://github.com/ShiroDoromoto/amenbo) | F F C | 207 | 2,698 | 9.7 | 26% | 0% | 99% | 1,043 KB | 3 (+0) |
 | [kurone-kito/idd-skill](https://github.com/kurone-kito/idd-skill) | F F E | 187 | 1,897 | 5.4 | 27% | 0% | 85% | 657 KB | 12 (+0) |
 | [AnEntrypoint/gm](https://github.com/AnEntrypoint/gm) | F F E | 103 | 620 | 0.0 | 61% | 0% | 88% | 209 KB | 2 (+0) |
-| [repairman29/chump](https://github.com/repairman29/chump) | F F E | 99 | 3,169 | 14.0 | 0% | 0% | 100% | 711 KB | 0 (+0) |
 | [nexus-substrate/nexus-agents](https://github.com/nexus-substrate/nexus-agents) | F F A | 29 | 867 | 1.1 | 0% | 0% | 100% | 127 KB | 27 (+0) |
 | [drmoisan/drm-copilot](https://github.com/drmoisan/drm-copilot) | F F C | 22 | 16,416 | 2.6 | 11% | 0% | 99% | 24 KB | 0 (+0) |
 | [Minntooos/Compounding-Loop](https://github.com/Minntooos/Compounding-Loop) | F F B | 17 | 3,424 | 0.0 | 54% | 0% | 96% | 70 KB | 0 (+0) |
