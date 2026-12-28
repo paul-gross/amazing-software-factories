@@ -111,7 +111,7 @@ _294 repos, last measured 2026-12-28. Sorted by code lines on the median day. Th
 | [jeong-sik/masc](https://github.com/jeong-sik/masc) | A B B | 89,444 | 236,912 | 233 | 86% | 66% | 100% | 2,294 KB | 5 (+0) |
 | [sjawhar/legion](https://github.com/sjawhar/legion) | A C A | 71,140 | 100,410 | 24.2 | 78% | 60% | 92% | 225 KB | 8 (+0) |
 | [GoogleCloudPlatform/scion](https://github.com/GoogleCloudPlatform/scion) | A E B | 61,867 | 96,027 | 73.6 | 59% | 55% | 93% | 7,061 KB | 2,264 (+3) |
-| [rrnewton/agent-utils](https://github.com/rrnewton/agent-utils) | A D C | 54,347 | 83,911 | 0.5 | 70% | 4% | 50% | 5,659 KB | 3 (+0) |
+| [rrnewton/agent-utils](https://github.com/rrnewton/agent-utils) | A C C | 54,347 | 90,433 | 1.1 | 72% | 4% | 64% | 5,682 KB | 3 (+0) |
 | [atomantic/PortOS](https://github.com/atomantic/PortOS) | A F B | 52,916 | 76,225 | 130 | 39% | 14% | 84% | 149 KB | 79 (+0) |
 | [OmniNode-ai/omnimarket](https://github.com/OmniNode-ai/omnimarket) | A C B | 46,594 | 57,549 | 71.2 | 73% | 23% | 90% | 377 KB | 2 (+0) |
 | [cdknorow/coral](https://github.com/cdknorow/coral) | A D B | 45,551 | 51,954 | 0.2 | 60% | 21% | 97% | 140 KB | 81 (+14) |
@@ -125,12 +125,12 @@ _294 repos, last measured 2026-12-28. Sorted by code lines on the median day. Th
 | [hornjason/pai-harness](https://github.com/hornjason/pai-harness) | B F B | 30,140 | 39,726 | 28.2 | 39% | 5% | 97% | 597 KB | 0 (+0) |
 | [chnlich/charlie-bot](https://github.com/chnlich/charlie-bot) | B B B | 27,541 | 37,847 | 74.7 | 80% | 15% | 99% | 351 KB | 9 (+0) |
 | [ifdotpy/codex-studio](https://github.com/ifdotpy/codex-studio) | B D D | 27,437 | 116,913 | 14.7 | 69% | 49% | 6% | 246 KB | 4 (+0) |
-| [yotamleo-org/Himmel](https://github.com/yotamleo-org/Himmel) | B E C | 27,042 | 34,059 | 19.9 | 47% | 25% | 100% | 394 KB | 16 (+0) |
 | [bllshttng/fno](https://github.com/bllshttng/fno) | B D C | 26,047 | 37,585 | 41.7 | 66% | 38% | 96% | 546 KB | 2 (+0) |
 | [Synapsium-Labs/ccrc-pwa](https://github.com/Synapsium-Labs/ccrc-pwa) | B C B | 25,909 | 44,353 | 37.2 | 79% | 60% | 96% | 904 KB | 6 (+0) |
 | [preloop/preloop](https://github.com/preloop/preloop) | B F B | 24,939 | 128,653 | 22.6 | 31% | 10% | 98% | 667 KB | 105 (+1) |
 | [loopx-project/loopx](https://github.com/loopx-project/loopx) | B F B | 24,314 | 39,011 | 86.2 | 36% | 30% | 93% | 2,374 KB | 6,910 (+1) |
 | [AndrewDryga/coop](https://github.com/AndrewDryga/coop) | B F B | 23,191 | 33,907 | 0.1 | 24% | 22% | 90% | 870 KB | 101 (+0) |
+| [yotamleo-org/Himmel](https://github.com/yotamleo-org/Himmel) | B E C | 23,079 | 34,250 | 0.0 | 45% | 24% | 100% | 391 KB | 16 (+0) |
 | [bllshttng/footnote](https://github.com/bllshttng/footnote) | B C B | 22,596 | 27,897 | 44.1 | 77% | 40% | 97% | 552 KB | 2 (+0) |
 | [natepiano/claude_commands](https://github.com/natepiano/claude_commands) | B E D | 21,905 | 49,365 | 0.0 | 48% | 60% | – | 575 KB | 2 (+0) |
 | [kryptobaseddev/cleo](https://github.com/kryptobaseddev/cleo) | B B A | 21,853 | 34,778 | 19.6 | 81% | 61% | 100% | 362 KB | 161 (+0) |
@@ -169,7 +169,7 @@ _294 repos, last measured 2026-12-28. Sorted by code lines on the median day. Th
 | [ThomasMichon/copilot-extensions](https://github.com/ThomasMichon/copilot-extensions) | C C D | 11,678 | 41,547 | 69.9 | 71% | 67% | 58% | 317 KB | 4 (+0) |
 | [subgentic/coral](https://github.com/subgentic/coral) | C C B | 11,396 | 13,825 | 0.0 | 72% | 58% | 88% | 268 KB | 137 (+0) |
 | [Richards-LLC/cassy](https://github.com/Richards-LLC/cassy) | C F C | 11,280 | 23,565 | 10.8 | 55% | 0% | 95% | 2,284 KB | 0 (+0) |
-| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | C F B | 10,741 | 16,999 | 0.0 | 72% | 4% | 97% | 1,039 KB | 0 (+0) |
+| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | C F B | 10,928 | 17,177 | 0.0 | 72% | 4% | 97% | 1,039 KB | 0 (+0) |
 | [schiste/Aethyme](https://github.com/schiste/Aethyme) | C E C | 10,720 | 100,630 | 19.8 | 43% | 0% | 96% | 307 KB | 0 (+0) |
 | [minhtri2710/munsu](https://github.com/minhtri2710/munsu) | C F D | 10,560 | 22,287 | 0.0 | 38% | 20% | 0% | 266 KB | 1 (+0) |
 | [JosiahAllard/Agentic-Project_Manager-Kit](https://github.com/JosiahAllard/Agentic-Project_Manager-Kit) | C B D | 10,464 | 18,086 | 0.0 | 84% | 11% | – | 443 KB | 0 |
@@ -336,7 +336,7 @@ _294 repos, last measured 2026-12-28. Sorted by code lines on the median day. Th
 | [orbi-build/orbi](https://github.com/orbi-build/orbi) | F F B | 0 | 463 | 4.6 | 29% | 0% | 100% | 103 KB | 276 (+1) |
 | [sidorenkoalex/artel](https://github.com/sidorenkoalex/artel) | F F B | 0 | 1,495 | 3.9 | 8% | 0% | 100% | 394 KB | 0 (+0) |
 | [upyoke/yoke](https://github.com/upyoke/yoke) | F F B | 0 | 35 | 3.8 | 0% | 0% | 100% | 605 KB | 0 (+0) |
-| [buildd-ai/buildd](https://github.com/buildd-ai/buildd) | F F B | 0 | 40 | 3.7 | 0% | 0% | 96% | 644 KB | 2 (+0) |
+| [buildd-ai/buildd](https://github.com/buildd-ai/buildd) | F F B | 0 | 39 | 3.7 | 0% | 0% | 96% | 644 KB | 2 (+0) |
 | [maba-pag/owlbear](https://github.com/maba-pag/owlbear) | F F B | 0 | 2 | 3.7 | 0% | 0% | 100% | 261 KB | 3 (+0) |
 | [rick-dev-creator/avala](https://github.com/rick-dev-creator/avala) | F F B | 0 | 692 | 3.1 | 0% | 0% | 83% | 1,423 KB | 1 (+0) |
 | [raiki61/works-factory](https://github.com/raiki61/works-factory) | F F C | – | – | 3.0 | – | – | 100% | 180 KB | 1 (+0) |
@@ -353,8 +353,8 @@ _294 repos, last measured 2026-12-28. Sorted by code lines on the median day. Th
 | [aphrollo/aphrollo-tools](https://github.com/aphrollo/aphrollo-tools) | F F A | – | – | 1.9 | – | – | 98% | 149 KB | 0 (+0) |
 | [bogdan-alexandrescu/SwarmCloud](https://github.com/bogdan-alexandrescu/SwarmCloud) | F F B | 0 | 79 | 1.8 | 0% | 0% | 79% | 2,702 KB | 0 (+0) |
 | [kasofsk/chuggy](https://github.com/kasofsk/chuggy) | F F D | 0 | 179 | 1.8 | 0% | 0% | – | 101 KB | 2 (+0) |
-| [chetwerikoff/orchestrator-pack](https://github.com/chetwerikoff/orchestrator-pack) | F F B | – | – | 1.7 | – | – | 99% | 755 KB | 1 (+0) |
 | [timerloggedout-spec/termux-monorepo](https://github.com/timerloggedout-spec/termux-monorepo) | F F C | 0 | 169,627 | 1.7 | 0% | 0% | 84% | 378 KB | 3 (+0) |
+| [chetwerikoff/orchestrator-pack](https://github.com/chetwerikoff/orchestrator-pack) | F F B | – | – | 1.6 | – | – | 99% | 755 KB | 1 (+0) |
 | [creedants/pstack-t3](https://github.com/creedants/pstack-t3) | F F C | 0 | 0 | 1.6 | 0% | 0% | 99% | 57 KB | 25 (+0) |
 | [renatobardi/oute-agent](https://github.com/renatobardi/oute-agent) | F F D | 0 | 125 | 1.6 | 0% | 0% | – | 56 KB | 0 (+0) |
 | [syntropic137/syntropic137](https://github.com/syntropic137/syntropic137) | F F A | 0 | 41 | 1.6 | 0% | 0% | 99% | 236 KB | 6 (+0) |
