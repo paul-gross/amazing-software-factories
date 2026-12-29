@@ -172,13 +172,13 @@ _295 repos, last measured 2026-12-29. Sorted by code lines on the median day. Th
 | [Richards-LLC/cassy](https://github.com/Richards-LLC/cassy) | C F C | 11,280 | 24,516 | 10.8 | 52% | 0% | 95% | 2,284 KB | 0 (+0) |
 | [rimio-ai/rimz](https://github.com/rimio-ai/rimz) | C F C | 10,876 | 20,427 | 15.2 | 46% | 0% | 96% | 644 KB | 39 (+0) |
 | [schiste/Aethyme](https://github.com/schiste/Aethyme) | C E C | 10,720 | 100,630 | 19.8 | 43% | 0% | 96% | 307 KB | 0 (+0) |
-| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | C E B | 10,604 | 18,623 | 0.0 | 72% | 4% | 97% | 1,042 KB | 0 (+0) |
 | [JosiahAllard/Agentic-Project_Manager-Kit](https://github.com/JosiahAllard/Agentic-Project_Manager-Kit) | C B D | 10,464 | 18,086 | 0.0 | 84% | 11% | – | 443 KB | 0 |
 | [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw) | C E B | 10,026 | 17,977 | 14.3 | 76% | 8% | 100% | 1,106 KB | 15 (+0) |
 | [Sfaiug/agentkit](https://github.com/Sfaiug/agentkit) | D C C | 9,867 | 10,971 | 62.5 | 83% | 5% | 99% | 662 KB | 3 (+0) |
 | [mobasak/fabrik](https://github.com/mobasak/fabrik) | D F C | 9,648 | 40,290 | 0.0 | 40% | 25% | 100% | 550 KB | 1 (+0) |
 | [diy-agent/diy](https://github.com/diy-agent/diy) | D F C | 9,619 | 14,858 | 22.4 | 13% | 32% | 99% | 365 KB | 0 (+0) |
 | [platform-q-ai/quecto](https://github.com/platform-q-ai/quecto) | D D C | 9,286 | 14,960 | 9.0 | 68% | 5% | 100% | 49 KB | 3 (+0) |
+| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | D E B | 9,074 | 18,623 | 0.0 | 72% | 4% | 97% | 1,042 KB | 0 (+0) |
 | [mrinaldi2/gravity](https://github.com/mrinaldi2/gravity) | D E D | 9,059 | 11,177 | 0.3 | 68% | 0% | 30% | 17 KB | 0 (+0) |
 | [apiad/aegis](https://github.com/apiad/aegis) | D C B | 9,043 | 10,188 | 10.6 | 78% | 4% | 72% | 343 KB | 22 (+0) |
 | [Small-Tale/hotsheet2](https://github.com/Small-Tale/hotsheet2) | D F B | 8,782 | 54,929 | 0.0 | 45% | 0% | 79% | 572 KB | 0 (+0) |
@@ -266,7 +266,7 @@ _295 repos, last measured 2026-12-29. Sorted by code lines on the median day. Th
 | [martin-beck/agent-workflow-coordinator](https://github.com/martin-beck/agent-workflow-coordinator) | F F C | 889 | 1,966 | 1.1 | 43% | 0% | 94% | 194 KB | 0 (+0) |
 | [ptr727/ProjectTemplate](https://github.com/ptr727/ProjectTemplate) | F F B | 884 | 2,291 | 13.4 | 0% | 11% | 100% | 134 KB | 1 (+0) |
 | [popcre/ai-devops](https://github.com/popcre/ai-devops) | F F B | 800 | 2,740 | 22.6 | 25% | 7% | 100% | 126 KB | 0 (+0) |
-| [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F D | 770 | 1,783 | 3.4 | 30% | 0% | – | 59 KB | 7 (+0) |
+| [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F B | 770 | 1,710 | 3.4 | 34% | 0% | 97% | 59 KB | 7 (+0) |
 | [vtmocanu/uzi](https://github.com/vtmocanu/uzi) | F F B | 758 | 1,986 | 9.0 | 0% | 18% | 97% | 2,296 KB | 264 (+1) |
 | [mssoka/gru-command](https://github.com/mssoka/gru-command) | F F B | 705 | 6,268 | 5.3 | 4% | 0% | 82% | 1,042 KB | 0 (+0) |
 | [takecchi/alteroid](https://github.com/takecchi/alteroid) | F F A | 690 | 3,189 | 4.1 | 50% | 0% | 98% | 383 KB | 1 (+0) |
@@ -274,10 +274,10 @@ _295 repos, last measured 2026-12-29. Sorted by code lines on the median day. Th
 | [andromarces/agent-loops](https://github.com/andromarces/agent-loops) | F F D | 526 | 7,502 | 11.8 | 77% | 0% | – | 128 KB | 3 (+0) |
 | [nikhilsoman/synlynk](https://github.com/nikhilsoman/synlynk) | F F B | 520 | 2,969 | 13.8 | 67% | 0% | 89% | 306 KB | 1 (+0) |
 | [JacobStephens2/thirdshift](https://github.com/JacobStephens2/thirdshift) | F F B | 498 | 2,164 | 5.4 | 11% | 19% | 100% | 688 KB | 6 (+0) |
+| [repairman29/chump](https://github.com/repairman29/chump) | F F E | 482 | 3,337 | 13.9 | 0% | 0% | 100% | 722 KB | 0 (+0) |
 | [yogata/agent-dev-flow](https://github.com/yogata/agent-dev-flow) | F F C | 434 | 4,080 | 5.6 | 0% | 0% | 100% | 100 KB | 0 (+0) |
 | [Sharper-Flow/concord](https://github.com/Sharper-Flow/concord) | F F A | 407 | 1,877 | 5.1 | 21% | 0% | 100% | 227 KB | 2 (+0) |
 | [nexus-substrate/nexus-agents](https://github.com/nexus-substrate/nexus-agents) | F F A | 344 | 1,975 | 1.7 | 17% | 0% | 100% | 127 KB | 27 (+0) |
-| [repairman29/chump](https://github.com/repairman29/chump) | F F E | 338 | 3,313 | 13.9 | 0% | 0% | 100% | 722 KB | 0 (+0) |
 | [a3ka/dev-harness](https://github.com/a3ka/dev-harness) | F F E | 326 | 38,861 | 10.4 | 61% | 0% | 58% | 192 KB | 0 (+0) |
 | [sainteye/clawdline](https://github.com/sainteye/clawdline) | F F C | 325 | 373 | 0.0 | 0% | 0% | 56% | 20,387 KB | 4 (+0) |
 | [charlieanna/autocode](https://github.com/charlieanna/autocode) | F F C | 298 | 531 | 10.3 | 62% | 0% | 96% | 169 KB | 1 (+0) |
