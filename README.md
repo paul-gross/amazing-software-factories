@@ -112,9 +112,9 @@ _294 repos, last measured 2026-12-30. Sorted by code lines on the median day. Th
 | [sjawhar/legion](https://github.com/sjawhar/legion) | A C A | 71,140 | 100,410 | 24.2 | 78% | 60% | 92% | 225 KB | 8 (+0) |
 | [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | A E B | 66,798 | 241,072 | 33.6 | 52% | 8% | 92% | 16,431 KB | 41,476 (+10) |
 | [OmniNode-ai/omnimarket](https://github.com/OmniNode-ai/omnimarket) | A C B | 62,149 | 69,326 | 74.7 | 73% | 49% | 91% | 378 KB | 2 (+0) |
-| [rrnewton/agent-utils](https://github.com/rrnewton/agent-utils) | A E C | 54,347 | 83,697 | 1.2 | 58% | 4% | 65% | 5,798 KB | 3 (+0) |
 | [GoogleCloudPlatform/scion](https://github.com/GoogleCloudPlatform/scion) | A B B | 54,295 | 86,764 | 69.0 | 89% | 47% | 92% | 7,388 KB | 2,267 (+2) |
 | [atomantic/PortOS](https://github.com/atomantic/PortOS) | A F B | 52,916 | 74,577 | 130 | 43% | 16% | 98% | 149 KB | 80 (+0) |
+| [rrnewton/agent-utils](https://github.com/rrnewton/agent-utils) | A C C | 47,440 | 81,872 | 1.4 | 80% | 6% | 67% | 5,798 KB | 3 (+0) |
 | [cdknorow/coral](https://github.com/cdknorow/coral) | A D B | 45,551 | 51,954 | 0.2 | 60% | 21% | 97% | 140 KB | 81 (+14) |
 | [itismyfield/AgentDesk](https://github.com/itismyfield/AgentDesk) | A B C | 44,937 | 90,928 | 65.5 | 82% | 57% | 99% | 218 KB | 11 (+0) |
 | [sbluemin/fleet-harness](https://github.com/sbluemin/fleet-harness) | B F C | 39,879 | 70,244 | 49.8 | 30% | 27% | 98% | 810 KB | 19 (+1) |
@@ -126,9 +126,9 @@ _294 repos, last measured 2026-12-30. Sorted by code lines on the median day. Th
 | [deeeed/farmslot](https://github.com/deeeed/farmslot) | B E C | 29,472 | 38,780 | 26.2 | 47% | 32% | 88% | 3,196 KB | 6 (+0) |
 | [hivecommons/hive](https://github.com/hivecommons/hive) | B D B | 29,467 | 42,361 | 143 | 68% | 53% | 82% | 8,775 KB | 110 (+0) |
 | [jikig-ai/soleur](https://github.com/jikig-ai/soleur) | B F C | 28,240 | 55,796 | 18.9 | 30% | 39% | 95% | 568 KB | 23 (+0) |
+| [yotamleo-org/Himmel](https://github.com/yotamleo-org/Himmel) | B D C | 27,695 | 34,045 | 0.0 | 61% | 45% | 100% | 384 KB | 16 (+0) |
 | [chnlich/charlie-bot](https://github.com/chnlich/charlie-bot) | B B B | 27,541 | 49,668 | 75.2 | 83% | 58% | 99% | 359 KB | 9 (+0) |
 | [ifdotpy/codex-studio](https://github.com/ifdotpy/codex-studio) | B D D | 27,437 | 116,913 | 14.7 | 69% | 49% | 6% | 246 KB | 4 (+0) |
-| [yotamleo-org/Himmel](https://github.com/yotamleo-org/Himmel) | B F C | 26,954 | 34,763 | 24.3 | 39% | 44% | 99% | 391 KB | 16 (+0) |
 | [bllshttng/fno](https://github.com/bllshttng/fno) | B D C | 26,047 | 37,585 | 41.7 | 66% | 38% | 96% | 546 KB | 2 (+0) |
 | [Synapsium-Labs/ccrc-pwa](https://github.com/Synapsium-Labs/ccrc-pwa) | B C B | 25,909 | 44,353 | 37.2 | 79% | 60% | 96% | 904 KB | 6 (+0) |
 | [preloop/preloop](https://github.com/preloop/preloop) | B D B | 24,939 | 42,263 | 21.9 | 67% | 8% | 99% | 681 KB | 106 (+0) |
@@ -166,9 +166,9 @@ _294 repos, last measured 2026-12-30. Sorted by code lines on the median day. Th
 | [euron8/ai-dlc](https://github.com/euron8/ai-dlc) | C D D | 13,169 | 84,749 | 8.1 | 63% | 0% | 100% | 90 KB | 0 (+0) |
 | [yotamleo/Himmel](https://github.com/yotamleo/Himmel) | C C C | 13,125 | 20,524 | 68.5 | 72% | 67% | 100% | 4,357 KB | 15 (+0) |
 | [thewoolleyman/livespec-orchestrator-beads-fabro](https://github.com/thewoolleyman/livespec-orchestrator-beads-fabro) | C B A | 12,909 | 217,522 | 61.1 | 90% | 42% | 100% | 158 KB | 0 (+0) |
-| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | C E B | 11,980 | 22,359 | 0.0 | 72% | 30% | 97% | 1,055 KB | 0 (+0) |
 | [kuhlman-labs/fishhawk](https://github.com/kuhlman-labs/fishhawk) | C F B | 11,948 | 13,813 | 8.4 | 27% | 0% | 92% | 807 KB | 9 (+0) |
 | [developmentconexus-ops/conexus](https://github.com/developmentconexus-ops/conexus) | C E B | 11,943 | 83,536 | 19.1 | 42% | 8% | 84% | 41 KB | 0 (+0) |
+| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | C E B | 11,918 | 22,558 | 0.0 | 72% | 30% | 97% | 1,055 KB | 0 (+0) |
 | [dimipaun/fugaro](https://github.com/dimipaun/fugaro) | C F A | 11,856 | 17,331 | 78.8 | 60% | 24% | 90% | 430 KB | 1 (+0) |
 | [subgentic/coral](https://github.com/subgentic/coral) | C C B | 11,396 | 13,825 | 0.0 | 72% | 58% | 88% | 268 KB | 137 (+0) |
 | [Richards-LLC/cassy](https://github.com/Richards-LLC/cassy) | C F C | 11,280 | 24,075 | 9.8 | 52% | 0% | 95% | 2,284 KB | 0 (+0) |
@@ -336,7 +336,7 @@ _294 repos, last measured 2026-12-30. Sorted by code lines on the median day. Th
 | [manuel-alvarez-alvarez/ariadne](https://github.com/manuel-alvarez-alvarez/ariadne) | F F B | 0 | 0 | 4.4 | 0% | 0% | 85% | 405 KB | 3 (+0) |
 | [ellmos-ai/bach](https://github.com/ellmos-ai/bach) | F F B | 0 | 61 | 4.3 | 0% | 0% | 96% | 6,579 KB | 9 (+0) |
 | [newsdayads/tigeriq-ai-lab](https://github.com/newsdayads/tigeriq-ai-lab) | F F C | 0 | 8 | 4.3 | 0% | 0% | 99% | 578 KB | 2 (+0) |
-| [buildd-ai/buildd](https://github.com/buildd-ai/buildd) | F F B | 0 | 38 | 3.7 | 0% | 0% | 98% | 644 KB | 2 (+0) |
+| [buildd-ai/buildd](https://github.com/buildd-ai/buildd) | F F B | 0 | 42 | 3.6 | 0% | 0% | 99% | 644 KB | 2 (+0) |
 | [maba-pag/owlbear](https://github.com/maba-pag/owlbear) | F F B | 0 | 0 | 3.4 | 0% | 0% | 100% | 261 KB | 3 (+0) |
 | [orbi-build/orbi](https://github.com/orbi-build/orbi) | F F B | 0 | 463 | 3.4 | 29% | 0% | 100% | 103 KB | 276 (+0) |
 | [sidorenkoalex/artel](https://github.com/sidorenkoalex/artel) | F F B | 0 | 0 | 3.4 | – | – | 100% | 394 KB | 0 (+0) |
@@ -354,8 +354,8 @@ _294 repos, last measured 2026-12-30. Sorted by code lines on the median day. Th
 | [timerloggedout-spec/termux-monorepo](https://github.com/timerloggedout-spec/termux-monorepo) | F F C | 0 | 162,092 | 1.9 | 0% | 0% | 88% | 378 KB | 3 (+0) |
 | [upyoke/yoke](https://github.com/upyoke/yoke) | F F B | 0 | 0 | 1.9 | 0% | 0% | 100% | 605 KB | 0 (+0) |
 | [renatobardi/oute-agent](https://github.com/renatobardi/oute-agent) | F F D | 0 | 30 | 1.8 | 0% | 0% | – | 56 KB | 0 (+0) |
-| [chetwerikoff/orchestrator-pack](https://github.com/chetwerikoff/orchestrator-pack) | F F B | – | – | 1.6 | – | – | 99% | 755 KB | 1 (+0) |
 | [HJewkes/titan-platform](https://github.com/HJewkes/titan-platform) | F F A | 0 | 45 | 1.5 | 0% | 0% | 96% | 29 KB | 0 (+0) |
+| [chetwerikoff/orchestrator-pack](https://github.com/chetwerikoff/orchestrator-pack) | F F B | – | – | 1.4 | – | – | 99% | 755 KB | 1 (+0) |
 | [creedants/pstack-t3](https://github.com/creedants/pstack-t3) | F F C | – | – | 1.4 | – | – | 99% | 57 KB | 26 (+1) |
 | [syntropic137/syntropic137](https://github.com/syntropic137/syntropic137) | F F A | 0 | 1,066 | 1.4 | 0% | 0% | 100% | 236 KB | 6 (+0) |
 | [GCamposGit/DarkFactory](https://github.com/GCamposGit/DarkFactory) | F F B | 0 | 3,177 | 1.3 | 0% | 0% | 94% | 1,116 KB | 0 (+0) |
