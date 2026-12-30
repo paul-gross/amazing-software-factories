@@ -2731,6 +2731,7 @@
 {"added": "2026-10-29", "gate": {"night_utilization": 0.541, "nights_covered": 6}, "gate_passed": "2026-10-29", "repo": "herougan/bramblewood-arena-game", "source": "gharchive", "status": "active", "status_since": "2026-10-29"}
 {"added": "2026-10-21", "gate": {"night_utilization": 0.413, "nights_covered": 7}, "gate_passed": "2026-10-21", "repo": "HerringtonDarkholme/hd-lang", "source": "gharchive", "status": "active", "status_since": "2026-10-21"}
 {"added": "2026-10-14", "gate": {"night_utilization": 0.499, "nights_covered": 5}, "gate_passed": "2026-10-14", "repo": "hestia-sr/hestia-bridge", "source": "gharchive", "status": "active", "status_since": "2026-10-14"}
+{"added": "2026-12-30", "gate": {"night_utilization": 0.719, "nights_covered": 7}, "gate_passed": "2026-12-30", "repo": "hetarho/gusta", "source": "gharchive", "status": "active", "status_since": "2026-12-30"}
 {"added": "2026-10-13", "gate": {"night_utilization": 0.701, "nights_covered": 5}, "gate_passed": "2026-10-13", "repo": "heukshow/aicity-os", "source": "gharchive", "status": "active", "status_since": "2026-10-13"}
 {"added": "2026-10-16", "gate": {"night_utilization": 0.448, "nights_covered": 7}, "gate_passed": "2026-10-16", "repo": "Hexpy-Games/butler", "source": "gharchive", "status": "active", "status_since": "2026-10-16"}
 {"added": "2026-10-10", "gate_passed": "seeded: known factory", "repo": "heygen-com/hyperframes", "source": "manual", "status": "active", "status_since": "2026-10-10"}
