@@ -171,9 +171,9 @@ _294 repos, last measured 2026-12-31. Sorted by code lines on the median day. Th
 | [dimipaun/fugaro](https://github.com/dimipaun/fugaro) | C F A | 11,856 | 17,331 | 78.8 | 60% | 24% | 90% | 430 KB | 1 (+0) |
 | [subgentic/coral](https://github.com/subgentic/coral) | C C B | 11,396 | 13,825 | 0.0 | 72% | 58% | 88% | 268 KB | 137 (+0) |
 | [Richards-LLC/cassy](https://github.com/Richards-LLC/cassy) | C F C | 11,280 | 24,075 | 9.8 | 52% | 0% | 95% | 2,284 KB | 0 (+0) |
-| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | C E B | 11,115 | 22,826 | 0.0 | 71% | 47% | 97% | 1,055 KB | 0 (+0) |
 | [ThomasMichon/copilot-extensions](https://github.com/ThomasMichon/copilot-extensions) | C C C | 10,920 | 55,743 | 69.8 | 73% | 59% | 58% | 318 KB | 5 (+1) |
 | [rimio-ai/rimz](https://github.com/rimio-ai/rimz) | C F C | 10,876 | 21,962 | 14.0 | 43% | 0% | 96% | 644 KB | 39 (+0) |
+| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | C E B | 10,758 | 22,821 | 0.0 | 71% | 44% | 97% | 1,058 KB | 0 (+0) |
 | [andromarces/agent-loops](https://github.com/andromarces/agent-loops) | C C D | 10,749 | 17,459 | 13.1 | 79% | 0% | – | 144 KB | 3 (+0) |
 | [schiste/Aethyme](https://github.com/schiste/Aethyme) | C E C | 10,720 | 105,010 | 21.6 | 56% | 0% | 97% | 307 KB | 0 (+0) |
 | [medici-finance/assay](https://github.com/medici-finance/assay) | C F D | 10,523 | 44,399 | 22.9 | 36% | 8% | – | 249 KB | 7 (+0) |
@@ -218,12 +218,13 @@ _294 repos, last measured 2026-12-31. Sorted by code lines on the median day. Th
 | [noahdgrant/nightshift](https://github.com/noahdgrant/nightshift) | E F C | 4,387 | 11,610 | 7.8 | 50% | 0% | 99% | 134 KB | 1 (+0) |
 | [taskqorg/taskq](https://github.com/taskqorg/taskq) | E C C | 4,306 | 50,938 | 31.0 | 75% | 0% | 95% | 538 KB | 0 (+0) |
 | [dreadnought-foundry/bureau-pipeline](https://github.com/dreadnought-foundry/bureau-pipeline) | E E B | 4,266 | 8,197 | 13.9 | 52% | 9% | 100% | 1,281 KB | 0 (+0) |
-| [pom11/hscc](https://github.com/pom11/hscc) | E E C | 4,170 | 7,691 | 8.1 | 49% | 6% | 65% | 423 KB | 8 (+0) |
+| [pom11/hscc](https://github.com/pom11/hscc) | E E B | 4,170 | 11,832 | 9.2 | 46% | 3% | 76% | 423 KB | 9 (+1) |
 | [stranske/Orchestrator](https://github.com/stranske/Orchestrator) | E D B | 4,101 | 7,022 | 15.9 | 62% | 6% | 100% | 513 KB | 0 (+0) |
 | [joemooney/aida](https://github.com/joemooney/aida) | E A B | 3,953 | 5,814 | 35.1 | 92% | 42% | 98% | 646 KB | 8 (+0) |
 | [dronrider/devkit](https://github.com/dronrider/devkit) | E F D | 3,302 | 60,277 | 0.0 | 14% | 0% | 0% | 1,323 KB | 0 (+0) |
 | [rxm7706/local-recipes](https://github.com/rxm7706/local-recipes) | E F B | 3,277 | 73,053 | 2.1 | 69% | 0% | 96% | 907 KB | 1 (+1) |
 | [platypeeps/sd-ai-command-pack](https://github.com/platypeeps/sd-ai-command-pack) | E E C | 2,935 | 3,350 | 14.1 | 59% | 41% | 100% | 252 KB | 1 (+0) |
+| [nikhilsoman/synlynk](https://github.com/nikhilsoman/synlynk) | E E B | 2,906 | 3,968 | 14.7 | 74% | 20% | 85% | 308 KB | 1 (+0) |
 | [scbrown/shantytown](https://github.com/scbrown/shantytown) | E F B | 2,866 | 3,948 | 8.9 | 72% | 0% | 100% | 716 KB | 0 (+0) |
 | [hcipengm/cogneva](https://github.com/hcipengm/cogneva) | E F D | 2,864 | 9,103 | 0.0 | 22% | 59% | 17% | 1,648 KB | 39 (+0) |
 | [Cheekyfellastef/stephan-os](https://github.com/Cheekyfellastef/stephan-os) | E F B | 2,841 | 3,040 | 6.8 | 5% | 0% | 98% | 663 KB | 0 (+0) |
@@ -249,6 +250,7 @@ _294 repos, last measured 2026-12-31. Sorted by code lines on the median day. Th
 | [Consiliency/agent-harness](https://github.com/Consiliency/agent-harness) | E F B | 1,606 | 5,269 | 9.8 | 29% | 0% | 98% | 1,512 KB | 1 (+0) |
 | [griffinwork40/agent-afk](https://github.com/griffinwork40/agent-afk) | E F A | 1,561 | 2,039 | 16.6 | 0% | 0% | 100% | 67 KB | 72 (+1) |
 | [verkyyi/claude-fleet](https://github.com/verkyyi/claude-fleet) | E F C | 1,553 | 3,556 | 12.1 | 22% | 0% | 98% | 660 KB | 2 (+0) |
+| [tale-project/tale](https://github.com/tale-project/tale) | E F B | 1,516 | 8,184 | 0.2 | 5% | 0% | 83% | 2,662 KB | 55 (+0) |
 | [handline-dev/handline](https://github.com/handline-dev/handline) | E F A | 1,434 | 11,329 | 28.2 | 48% | 5% | 99% | 46 KB | 0 (+0) |
 | [gbvraju/agk](https://github.com/gbvraju/agk) | E D A | 1,333 | 2,729 | 6.1 | 62% | 31% | 100% | 302 KB | 1 (+0) |
 | [takecchi/alteroid](https://github.com/takecchi/alteroid) | E F A | 1,259 | 2,707 | 4.0 | 33% | 0% | 98% | 384 KB | 1 (+0) |
@@ -262,7 +264,6 @@ _294 repos, last measured 2026-12-31. Sorted by code lines on the median day. Th
 | [fullsend-ai/fullsend](https://github.com/fullsend-ai/fullsend) | E F B | 1,098 | 1,949 | 10.0 | 28% | 0% | 95% | 446 KB | 201 (+0) |
 | [daintreehq/daintree](https://github.com/daintreehq/daintree) | E F A | 1,041 | 3,584 | 5.2 | 23% | 0% | 97% | 437 KB | 94 (+0) |
 | [BlueTeam-OU/agent-fabric](https://github.com/BlueTeam-OU/agent-fabric) | E F C | 1,034 | 1,664 | 7.4 | 38% | 21% | 98% | 228 KB | 1 (+0) |
-| [nikhilsoman/synlynk](https://github.com/nikhilsoman/synlynk) | E E B | 1,006 | 3,686 | 14.3 | 80% | 23% | 85% | 307 KB | 1 (+0) |
 | [Khyretos/kreative-kompanion](https://github.com/Khyretos/kreative-kompanion) | F F D | 882 | 3,237 | 0.0 | 23% | 0% | – | 184 KB | 0 (+0) |
 | [ptr727/ProjectTemplate](https://github.com/ptr727/ProjectTemplate) | F F B | 830 | 1,971 | 13.6 | 0% | 16% | 100% | 134 KB | 1 (+0) |
 | [popcre/ai-devops](https://github.com/popcre/ai-devops) | F F B | 800 | 2,667 | 22.5 | 22% | 8% | 100% | 126 KB | 0 (+0) |
@@ -283,7 +284,7 @@ _294 repos, last measured 2026-12-31. Sorted by code lines on the median day. Th
 | [rafalpodles/board-planner](https://github.com/rafalpodles/board-planner) | F F C | 200 | 2,500 | 2.6 | 0% | 0% | 74% | 107 KB | 4 (+0) |
 | [mssoka/gru-command](https://github.com/mssoka/gru-command) | F F B | 187 | 1,583 | 4.2 | 13% | 0% | 82% | 1,042 KB | 0 (+0) |
 | [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F B | 180 | 1,568 | 3.4 | 28% | 0% | 97% | 59 KB | 7 (+0) |
-| [AnEntrypoint/gm](https://github.com/AnEntrypoint/gm) | F F E | 129 | 626 | 0.0 | 51% | 0% | 88% | 209 KB | 2 (+0) |
+| [AnEntrypoint/gm](https://github.com/AnEntrypoint/gm) | F F E | 103 | 567 | 0.0 | 57% | 0% | 88% | 210 KB | 2 (+0) |
 | [henningfutrell/hopper](https://github.com/henningfutrell/hopper) | F F D | 100 | 929 | 12.3 | 13% | 0% | 22% | 143 KB | 1 (+0) |
 | [kasofsk/chuggy](https://github.com/kasofsk/chuggy) | F F D | 85 | 506 | 1.9 | 0% | 0% | – | 101 KB | 2 (+0) |
 | [sainteye/clawdline](https://github.com/sainteye/clawdline) | F F C | 67 | 205 | 0.0 | 0% | 0% | 56% | 20,387 KB | 4 (+0) |
@@ -373,7 +374,6 @@ _294 repos, last measured 2026-12-31. Sorted by code lines on the median day. Th
 | [jianghailong-xy/orbit](https://github.com/jianghailong-xy/orbit) | F D B | – | – | 0.4 | 62% | 22% | 89% | 1,457 KB | 24 (+0) |
 | [AutoDevJapan/cc-pc-tools-rs](https://github.com/AutoDevJapan/cc-pc-tools-rs) | F F A | – | – | 0.3 | – | – | 97% | 370 KB | 0 (+0) |
 | [sourabhJainR/AUREN](https://github.com/sourabhJainR/AUREN) | F F B | – | – | 0.3 | – | – | 100% | 360 KB | 1 (+0) |
-| [tale-project/tale](https://github.com/tale-project/tale) | F F B | – | – | 0.2 | – | – | 90% | 2,641 KB | 55 (+0) |
 | [bajoicheg/g-cdc](https://github.com/bajoicheg/g-cdc) | F F D | – | – | 0.1 | – | – | 20% | 154 KB | 0 (+0) |
 | [bwsalmon/silo](https://github.com/bwsalmon/silo) | F F A | – | – | 0.1 | – | – | 100% | 28 KB | 0 (+0) |
 | [CodySwannGT/lisa](https://github.com/CodySwannGT/lisa) | F F B | – | – | 0.1 | – | – | 99% | 339 KB | 6 (+0) |
