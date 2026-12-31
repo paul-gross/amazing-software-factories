@@ -172,9 +172,9 @@ _294 repos, last measured 2026-12-31. Sorted by code lines on the median day. Th
 | [subgentic/coral](https://github.com/subgentic/coral) | C C B | 11,396 | 13,825 | 0.0 | 72% | 58% | 88% | 268 KB | 137 (+0) |
 | [ThomasMichon/copilot-extensions](https://github.com/ThomasMichon/copilot-extensions) | C C C | 10,920 | 55,743 | 69.8 | 73% | 59% | 58% | 318 KB | 5 (+1) |
 | [rimio-ai/rimz](https://github.com/rimio-ai/rimz) | C F C | 10,876 | 21,962 | 14.0 | 43% | 0% | 96% | 644 KB | 39 (+0) |
-| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | C C B | 10,763 | 22,821 | 0.0 | 71% | 44% | 97% | 1,058 KB | 0 (+0) |
 | [andromarces/agent-loops](https://github.com/andromarces/agent-loops) | C C D | 10,749 | 17,459 | 13.1 | 79% | 0% | – | 144 KB | 3 (+0) |
 | [schiste/Aethyme](https://github.com/schiste/Aethyme) | C E C | 10,720 | 105,010 | 21.6 | 56% | 0% | 97% | 307 KB | 0 (+0) |
+| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | C C B | 10,532 | 22,821 | 0.0 | 71% | 47% | 97% | 1,067 KB | 0 (+0) |
 | [medici-finance/assay](https://github.com/medici-finance/assay) | C F D | 10,523 | 44,399 | 22.9 | 36% | 8% | – | 249 KB | 7 (+0) |
 | [JosiahAllard/Agentic-Project_Manager-Kit](https://github.com/JosiahAllard/Agentic-Project_Manager-Kit) | C B D | 10,464 | 18,086 | 0.0 | 84% | 11% | – | 443 KB | 0 |
 | [AndrewDryga/coop](https://github.com/AndrewDryga/coop) | C E C | 10,400 | 25,383 | 0.1 | 41% | 45% | 91% | 883 KB | 101 (+0) |
@@ -272,7 +272,7 @@ _294 repos, last measured 2026-12-31. Sorted by code lines on the median day. Th
 | [rjwalters/loom](https://github.com/rjwalters/loom) | F F C | 593 | 1,815 | 23.7 | 48% | 0% | 99% | 705 KB | 13 (+0) |
 | [vtmocanu/uzi](https://github.com/vtmocanu/uzi) | F F B | 517 | 1,467 | 8.3 | 0% | 35% | 98% | 2,296 KB | 267 (+1) |
 | [8007342/tillandsias](https://github.com/8007342/tillandsias) | F F E | 486 | 1,774 | 33.7 | 40% | 0% | 76% | 1,934 KB | 6 (+0) |
-| [repairman29/chump](https://github.com/repairman29/chump) | F F E | 482 | 3,105 | 14.0 | 53% | 0% | 99% | 722 KB | 0 (+0) |
+| [repairman29/chump](https://github.com/repairman29/chump) | F F E | 482 | 4,997 | 13.9 | 53% | 0% | 97% | 722 KB | 0 (+0) |
 | [curie-eng/curie](https://github.com/curie-eng/curie) | F F B | 459 | 17,103 | 9.9 | 32% | 0% | 91% | 957 KB | 54 (+0) |
 | [yogata/agent-dev-flow](https://github.com/yogata/agent-dev-flow) | F F C | 434 | 4,473 | 5.7 | 60% | 0% | 100% | 100 KB | 0 (+0) |
 | [JacobStephens2/thirdshift](https://github.com/JacobStephens2/thirdshift) | F F B | 399 | 2,125 | 5.4 | 10% | 18% | 100% | 688 KB | 6 (+0) |
@@ -284,7 +284,6 @@ _294 repos, last measured 2026-12-31. Sorted by code lines on the median day. Th
 | [kurone-kito/idd-skill](https://github.com/kurone-kito/idd-skill) | F F E | 216 | 1,811 | 6.2 | 34% | 0% | 85% | 657 KB | 12 (+0) |
 | [rafalpodles/board-planner](https://github.com/rafalpodles/board-planner) | F F C | 200 | 2,500 | 2.6 | 0% | 0% | 74% | 107 KB | 4 (+0) |
 | [mssoka/gru-command](https://github.com/mssoka/gru-command) | F F B | 187 | 1,583 | 4.2 | 13% | 0% | 82% | 1,042 KB | 0 (+0) |
-| [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F B | 180 | 1,568 | 3.4 | 28% | 0% | 97% | 59 KB | 7 (+0) |
 | [AnEntrypoint/gm](https://github.com/AnEntrypoint/gm) | F F E | 103 | 567 | 0.0 | 57% | 0% | 88% | 210 KB | 2 (+0) |
 | [sainteye/clawdline](https://github.com/sainteye/clawdline) | F F C | 67 | 205 | 0.0 | 0% | 0% | 56% | 20,387 KB | 4 (+0) |
 | [djimit/djimitflo](https://github.com/djimit/djimitflo) | F F A | 61 | 448 | 3.0 | 0% | 0% | 100% | 386 KB | 2 (+0) |
@@ -337,6 +336,7 @@ _294 repos, last measured 2026-12-31. Sorted by code lines on the median day. Th
 | [manuel-alvarez-alvarez/ariadne](https://github.com/manuel-alvarez-alvarez/ariadne) | F F B | 0 | 0 | 4.4 | 0% | 0% | 85% | 405 KB | 3 (+0) |
 | [newsdayads/tigeriq-ai-lab](https://github.com/newsdayads/tigeriq-ai-lab) | F F C | 0 | 43 | 3.7 | 0% | 0% | 99% | 578 KB | 3 (+1) |
 | [buildd-ai/buildd](https://github.com/buildd-ai/buildd) | F F B | 0 | 42 | 3.6 | 0% | 0% | 99% | 644 KB | 2 (+0) |
+| [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F B | 0 | 1,075 | 3.4 | 0% | 0% | 97% | 59 KB | 7 (+0) |
 | [orbi-build/orbi](https://github.com/orbi-build/orbi) | F F B | 0 | 463 | 3.4 | 29% | 0% | 100% | 103 KB | 276 (+0) |
 | [sidorenkoalex/artel](https://github.com/sidorenkoalex/artel) | F F B | 0 | 0 | 3.4 | – | – | 100% | 394 KB | 0 (+0) |
 | [maba-pag/owlbear](https://github.com/maba-pag/owlbear) | F F B | 0 | 0 | 3.2 | 0% | 0% | 100% | 261 KB | 3 (+0) |
