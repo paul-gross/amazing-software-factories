@@ -173,9 +173,9 @@ _295 repos, last measured 2027-01-01. Sorted by code lines on the median day. Th
 | [subgentic/coral](https://github.com/subgentic/coral) | C C B | 11,396 | 13,825 | 0.0 | 72% | 58% | 88% | 268 KB | 137 (+0) |
 | [SimulatorLife/AutoDev](https://github.com/SimulatorLife/AutoDev) | C F D | 11,161 | 16,603 | 0.1 | 53% | 0% | 29% | 1,285 KB | 1 (+0) |
 | [rimio-ai/rimz](https://github.com/rimio-ai/rimz) | C F C | 10,876 | 17,831 | 13.0 | 15% | 0% | 96% | 644 KB | 39 (+0) |
-| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | C E B | 10,763 | 22,216 | 0.0 | 81% | 16% | 97% | 1,092 KB | 0 (+0) |
 | [andromarces/agent-loops](https://github.com/andromarces/agent-loops) | C C D | 10,749 | 18,073 | 13.8 | 86% | 0% | – | 144 KB | 3 (+0) |
 | [schiste/Aethyme](https://github.com/schiste/Aethyme) | C E C | 10,720 | 104,635 | 21.3 | 58% | 0% | 97% | 307 KB | 0 (+0) |
+| [ShiftLead/shiftlead](https://github.com/ShiftLead/shiftlead) | C E B | 10,532 | 22,595 | 0.0 | 83% | 16% | 97% | 1,092 KB | 0 (+0) |
 | [JosiahAllard/Agentic-Project_Manager-Kit](https://github.com/JosiahAllard/Agentic-Project_Manager-Kit) | C B D | 10,464 | 18,086 | 0.0 | 84% | 11% | – | 443 KB | 0 |
 | [volkb79-2/vbpub](https://github.com/volkb79-2/vbpub) | D E D | 9,989 | 16,991 | 0.0 | 51% | 16% | – | 1,269 KB | 0 (+0) |
 | [mobasak/fabrik](https://github.com/mobasak/fabrik) | D F C | 9,648 | 40,290 | 0.0 | 40% | 25% | 100% | 550 KB | 1 (+0) |
@@ -268,7 +268,7 @@ _295 repos, last measured 2027-01-01. Sorted by code lines on the median day. Th
 | [rjwalters/loom](https://github.com/rjwalters/loom) | F F C | 593 | 1,815 | 23.7 | 48% | 0% | 99% | 705 KB | 13 (+0) |
 | [HJewkes/agent-chat](https://github.com/HJewkes/agent-chat) | F F C | 552 | 1,182 | 0.9 | 0% | 0% | 98% | 278 KB | 0 (+0) |
 | [vtmocanu/uzi](https://github.com/vtmocanu/uzi) | F F B | 517 | 1,442 | 8.0 | 0% | 33% | 97% | 2,296 KB | 267 (+0) |
-| [repairman29/chump](https://github.com/repairman29/chump) | F F E | 482 | 4,997 | 13.9 | 53% | 0% | 97% | 722 KB | 0 (+0) |
+| [repairman29/chump](https://github.com/repairman29/chump) | F F E | 482 | 5,105 | 13.8 | 50% | 0% | 100% | 722 KB | 0 (+0) |
 | [jacobhausler/hermes-workflows](https://github.com/jacobhausler/hermes-workflows) | F F C | 467 | 2,645 | 7.8 | 56% | 19% | 100% | 1,172 KB | 12 (+0) |
 | [yogata/agent-dev-flow](https://github.com/yogata/agent-dev-flow) | F F C | 434 | 5,089 | 5.2 | 73% | 0% | 100% | 100 KB | 0 (+0) |
 | [JacobStephens2/thirdshift](https://github.com/JacobStephens2/thirdshift) | F F B | 396 | 1,801 | 5.4 | 11% | 19% | 100% | 690 KB | 6 (+0) |
@@ -335,7 +335,7 @@ _295 repos, last measured 2027-01-01. Sorted by code lines on the median day. Th
 | [ellmos-ai/bach](https://github.com/ellmos-ai/bach) | F F B | 0 | 210 | 4.1 | 0% | 0% | 96% | 6,579 KB | 9 (+0) |
 | [mssoka/gru-command](https://github.com/mssoka/gru-command) | F F B | 0 | 308 | 4.1 | 0% | 0% | 82% | 1,042 KB | 0 (+0) |
 | [buildd-ai/buildd](https://github.com/buildd-ai/buildd) | F F B | 0 | 36 | 3.4 | 0% | 0% | 98% | 644 KB | 2 (+0) |
-| [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F B | 0 | 1,075 | 3.4 | 0% | 0% | 97% | 59 KB | 7 (+0) |
+| [cristiangirlea/harness](https://github.com/cristiangirlea/harness) | F F B | 0 | 273 | 3.4 | 0% | 0% | 97% | 59 KB | 7 (+0) |
 | [maba-pag/owlbear](https://github.com/maba-pag/owlbear) | F F B | 0 | 0 | 3.1 | – | – | 100% | 261 KB | 3 (+0) |
 | [rick-dev-creator/avala](https://github.com/rick-dev-creator/avala) | F F B | 0 | 692 | 3.1 | 0% | 0% | 83% | 1,423 KB | 1 (+0) |
 | [raiki61/works-factory](https://github.com/raiki61/works-factory) | F F C | – | – | 3.0 | – | – | 100% | 180 KB | 1 (+0) |
